@@ -1,0 +1,251 @@
+{
+  "profile": "full",
+  "root": "/home/tahiti/CLFS_Revision",
+  "sources": [
+    "/home/tahiti/CLFS_Revision/V2/STATS/full/certificates.csv",
+    "/home/tahiti/CLFS_Revision/V2/STATS/full/downstream.csv",
+    "/home/tahiti/CLFS_Revision/V2/STATS/full/landmark_coverage.csv",
+    "/home/tahiti/CLFS_Revision/V2/STATS/full/proxy.csv",
+    "/home/tahiti/CLFS_Revision/V2/STATS/full/runs.csv",
+    "/home/tahiti/CLFS_Revision/V2/STATS/full/trajectories.csv",
+    "/home/tahiti/CLFS_Revision/V2/queue.sqlite",
+    "/home/tahiti/CLFS_Revision/V3/STATS/full/downstream.csv",
+    "/home/tahiti/CLFS_Revision/V3/STATS/full/refinement_history.csv",
+    "/home/tahiti/CLFS_Revision/V3/STATS/full/runs.csv",
+    "/home/tahiti/CLFS_Revision/V3/queue.sqlite",
+    "/home/tahiti/CLFS_Revision/V4/STATS/full/certificate_history.csv",
+    "/home/tahiti/CLFS_Revision/V4/STATS/full/downstream.csv",
+    "/home/tahiti/CLFS_Revision/V4/STATS/full/factor_history.csv",
+    "/home/tahiti/CLFS_Revision/V4/STATS/full/runs.csv",
+    "/home/tahiti/CLFS_Revision/V4/queue.sqlite",
+    "/home/tahiti/CLFS_Revision/V5/STATS/full/certificate_history.csv",
+    "/home/tahiti/CLFS_Revision/V5/STATS/full/downstream.csv",
+    "/home/tahiti/CLFS_Revision/V5/STATS/full/factor_history.csv",
+    "/home/tahiti/CLFS_Revision/V5/STATS/full/runs.csv",
+    "/home/tahiti/CLFS_Revision/V5/queue.sqlite"
+  ],
+  "figures": [
+    {
+      "figure": "01_experimental_coverage",
+      "caption": "Counts from read-only queues when available; pending and capacity-limited configurations are retained. Smoke tests excluded by default.",
+      "pdf": "01_experimental_coverage.pdf",
+      "png": "01_experimental_coverage.png"
+    },
+    {
+      "figure": "02_benchmark_atlas",
+      "caption": "CC18 benchmark only. Each cell averages available seeds within a dataset; gray = no finite result. Dataset order and IDs in source tables; no cross-study pooling.",
+      "pdf": "02_benchmark_atlas.pdf",
+      "png": "02_benchmark_atlas.png"
+    },
+    {
+      "figure": "03_matched_ranking_effects",
+      "caption": "Matched dataset/seed/shape cases only; mean of within-dataset differences with dataset bootstrap 95% intervals. Numbers in parentheses: matched datasets, not runs.",
+      "pdf": "03_matched_ranking_effects.pdf",
+      "png": "03_matched_ranking_effects.png"
+    },
+    {
+      "figure": "04_accuracy_resource_frontier",
+      "caption": "Each point is a dataset-balanced mean over common successful cases with all displayed metrics. Dashed line = non-dominated frontier of the plotted means, not a significance claim.",
+      "pdf": "04_accuracy_resource_frontier.pdf",
+      "png": "04_accuracy_resource_frontier.png"
+    },
+    {
+      "figure": "05_landmark_selection",
+      "caption": "Matched seeds/datasets; the coverage measure uses the largest class-specific 90th-percentile nearest-landmark distance in each run, not class labels for selection.",
+      "pdf": "05_landmark_selection.pdf",
+      "png": "05_landmark_selection.png"
+    },
+    {
+      "figure": "06_graph_component_ablation",
+      "caption": "Separate graph and probe-refinement studies. Reference is the corresponding fixed graph; all deltas use common dataset/seed cases.",
+      "pdf": "06_graph_component_ablation.pdf",
+      "png": "06_graph_component_ablation.png"
+    },
+    {
+      "figure": "07_refinement_and_optimization",
+      "caption": "Trajectory uses matched cases at a given connection count. Scatter points are dataset means. Audit MSE is interpreted relative to the diagonal, not as a cross-method comparison.",
+      "pdf": "07_refinement_and_optimization.pdf",
+      "png": "07_refinement_and_optimization.png"
+    },
+    {
+      "figure": "08_parameter_sensitivity",
+      "caption": "One-at-a-time sweep of the sensitivity-refined projection. Dashed lines are the nominal defaults. Dataset-balanced means and 95% bootstrap bands; no post-hoc optimal configuration selection.",
+      "pdf": "08_parameter_sensitivity.pdf",
+      "png": "08_parameter_sensitivity.png"
+    },
+    {
+      "figure": "09_joint_design_and_bandwidth",
+      "caption": "Joint grid, kernel sensitivity and allocation tuning are separate experiments. The tuning panel is explicitly not confirmation evidence; invalid rank/landmark cells remain blank.",
+      "pdf": "09_joint_design_and_bandwidth.pdf",
+      "png": "09_joint_design_and_bandwidth.png"
+    },
+    {
+      "figure": "10_equal_storage_tradeoffs",
+      "caption": "Only budget-compliant successful runs. Common dataset/seed/shape support within each budget and protocol; n is the number of matched datasets. Budget is a representation cap, not peak memory.",
+      "pdf": "10_equal_storage_tradeoffs.pdf",
+      "png": "10_equal_storage_tradeoffs.png"
+    },
+    {
+      "figure": "11_runtime_scaling",
+      "caption": "Observed medians and interquartile ranges on each dataset/device; no extrapolation or matching across hardware. Dense/blocked references end at measured feasible sizes.",
+      "pdf": "11_runtime_scaling.pdf",
+      "png": "11_runtime_scaling.png"
+    },
+    {
+      "figure": "12_full_dataset_resources",
+      "caption": "Largest completed full-data cases, kept separate by dataset/device. Markers = median, bars = IQR across seeds. Missing or CPU-only VRAM is not interpreted as zero; storage and peak memory are different metrics.",
+      "pdf": "12_full_dataset_resources.pdf",
+      "png": "12_full_dataset_resources.png"
+    },
+    {
+      "figure": "13_high_dimensional_robustness",
+      "caption": "Different synthetic designs are not pooled. All shown methods share matched successful seeds at each dimension. Single synthetic dataset: shading shows the observed seed range.",
+      "pdf": "13_high_dimensional_robustness.pdf",
+      "png": "13_high_dimensional_robustness.png"
+    },
+    {
+      "figure": "14_noise_and_clean_reference",
+      "caption": "The perturbed-reference metric measures graph fidelity after corruption; the clean-reference metric measures preservation of the original ordering. Common cases within each noise level and protocol; bands = dataset-bootstrap intervals, or seed range for one dataset.",
+      "pdf": "14_noise_and_clean_reference.pdf",
+      "png": "14_noise_and_clean_reference.png"
+    },
+    {
+      "figure": "15_irregular_geometry",
+      "caption": "Four separately controlled geometries and score-aware outlier confirmation. Broad, positive-factor and score-aware protocols are separate. Lines summarize matched synthetic seeds; shading = observed seed range.",
+      "pdf": "15_irregular_geometry.pdf",
+      "png": "15_irregular_geometry.png"
+    },
+    {
+      "figure": "16_downstream_classifier_effects",
+      "caption": "Mean paired macro-F1 difference from exact LS using identical train/test seeds and feature fractions. Positive = higher F1. Gray = unavailable comparison. Each protocol remains separate.",
+      "pdf": "16_downstream_classifier_effects.pdf",
+      "png": "16_downstream_classifier_effects.png"
+    },
+    {
+      "figure": "17_clustering_and_multilabel",
+      "caption": "K-means NMI and RCV1 chronological multilabel micro-F1 are distinct downstream tasks. Matching is within protocol/fraction; RCV1 sample budgets differ between protocols. Full-feature point is matched to the largest subset fraction. For RCV1, shading is the seed range.",
+      "pdf": "17_clustering_and_multilabel.pdf",
+      "png": "17_clustering_and_multilabel.png"
+    },
+    {
+      "figure": "18_minority_class_utility",
+      "caption": "Random forest on a held-out partition using 25% of features. Each class ratio is matched separately; real and synthetic protocols are never pooled. Single-dataset bands = seed range; one measured ratio is displayed as points.",
+      "pdf": "18_minority_class_utility.pdf",
+      "png": "18_minority_class_utility.png"
+    },
+    {
+      "figure": "19_bounds_proxies_reference_audit",
+      "caption": "Dashed lines at one mark the relative-bound applicability threshold; both conditions must hold. Proxy scatter is descriptive (feature observations are dependent), with zeros shown at 10⁻¹⁴. Exact-reference audits are numerical, not interval arithmetic.",
+      "pdf": "19_bounds_proxies_reference_audit.pdf",
+      "png": "19_bounds_proxies_reference_audit.png"
+    },
+    {
+      "figure": "20_certification_budget_and_abstention",
+      "caption": "Actual evaluated pair fraction, averaged by requested checkpoint; no assumption that bounds are always decisive. Hierarchical/static numerical bounds and nominal 95% sampling intervals are different guarantees; large feasibility does not validate coverage.",
+      "pdf": "20_certification_budget_and_abstention.pdf",
+      "png": "20_certification_budget_and_abstention.png"
+    }
+  ],
+  "source_tables": [
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/01_execution_coverage.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/01_protocol_counts.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/02_atlas_spearman.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/02_atlas_jaccard_frac_0.2.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/03_panel_1.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/03_panel_2.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/03_panel_3.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/03_panel_4.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/04_frontier_1.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/04_frontier_2.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/05_landmark_quality.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/05_worst_class_distance.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/06_graph_ablation.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/06_probe_ablation.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/07_refinement_trajectory.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/07_initial_final_clfs_score.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/07_initial_final_clfs_rank.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/07_audit_clfs_score.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/07_audit_clfs_rank.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/08_landmarks.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/08_rank.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/08_k0.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/08_kmax.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/08_bandwidth_multiplier.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/08_tolerance.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/09_joint_spearman.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/09_joint_jaccard_frac_0.2.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/09_bandwidth.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/09_allocation_tuning.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/10_budget_0_jaccard_frac_0.2.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/10_budget_0_score_mae.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/10_budget_1_jaccard_frac_0.2.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/10_budget_1_score_mae.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/10_budget_2_jaccard_frac_0.2.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/10_budget_2_score_mae.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/11_scaling_0_554.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/11_scaling_0_covertype.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/11_scaling_0_rcv1.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/11_scaling_1_554.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/11_scaling_1_covertype.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/11_scaling_1_rcv1.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/11_scaling_2_554.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/11_scaling_2_covertype.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/11_scaling_2_rcv1.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/12_full_data_resources.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/13_dimensionality_0.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/13_dimensionality_1.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/13_dimensionality_2.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/13_dimensionality_3.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/13_dimensionality_4.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/13_dimensionality_5.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/14_noise_0_0.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/14_noise_0_1.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/14_noise_0_2.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/14_noise_0_3.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/14_noise_1_0.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/14_noise_1_1.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/14_noise_1_2.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/14_noise_1_3.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/15_geometry_0_density.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/15_geometry_0_moons.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/15_geometry_0_anisotropic.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/15_geometry_0_outliers.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/15_geometry_1_density.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/15_geometry_1_moons.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/15_geometry_1_anisotropic.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/15_geometry_1_outliers.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/15_geometry_score_outliers.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/16_downstream_0.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/16_downstream_1.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/16_downstream_2.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/16_downstream_3.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/17_cluster_0.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/17_cluster_full_0.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/17_cluster_1.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/17_cluster_full_1.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/17_rcv1_0.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/17_rcv1_1.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/18_imbalance_0_0.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/18_imbalance_1_0.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/18_imbalance_0_1.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/18_imbalance_1_1.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/18_imbalance_0_2.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/18_imbalance_1_2.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/18_imbalance_0_3.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/18_imbalance_1_3.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/19_bounds_0.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/19_bounds_1.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/19_proxy_calibration.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/19_reference_audit.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/20_certification_0.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/20_certification_1.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/20_certification_2.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/20_certification_3.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/20_certification_4.csv",
+    "/home/tahiti/CLFS_Revision/FIGURES/overview_tables/20_certification_5.csv"
+  ],
+  "notes": [
+    "Layout warning 19_bounds_proxies_reference_audit: crowded x ticks, crowded y ticks"
+  ],
+  "errors": []
+}

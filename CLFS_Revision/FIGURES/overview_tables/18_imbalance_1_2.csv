@@ -1,0 +1,10 @@
+x,method,mean,lo,hi,datasets,matched_runs,metric,band,method_name
+1.0,nystrom,0.847,0.8360000000000001,0.858,1,2,balanced_accuracy,seed range,Nyström
+1.0,v3_nmf,0.8480000000000001,0.8380000000000001,0.858,1,2,balanced_accuracy,seed range,CLFS-Positive
+1.0,v4_score,0.8480000000000001,0.8380000000000001,0.858,1,2,balanced_accuracy,seed range,CLFS-Score
+10.0,nystrom,0.5877899877899878,0.5533577533577534,0.6222222222222222,1,2,balanced_accuracy,seed range,Nyström
+10.0,v3_nmf,0.5872405372405373,0.5644688644688645,0.6100122100122101,1,2,balanced_accuracy,seed range,CLFS-Positive
+10.0,v4_score,0.6144688644688645,0.6100122100122101,0.618925518925519,1,2,balanced_accuracy,seed range,CLFS-Score
+50.0,nystrom,0.5,0.5,0.5,1,2,balanced_accuracy,seed range,Nyström
+50.0,v3_nmf,0.525,0.5,0.55,1,2,balanced_accuracy,seed range,CLFS-Positive
+50.0,v4_score,0.5,0.5,0.5,1,2,balanced_accuracy,seed range,CLFS-Score

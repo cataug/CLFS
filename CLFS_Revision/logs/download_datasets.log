@@ -1,0 +1,311 @@
+[17:28:28] ======================================================================
+[17:28:28] CLFS REVISION — DATASET ACQUISITION
+[17:28:28] ======================================================================
+[17:28:28] Fetching official OpenML-CC18 suite
+[17:28:33] Official suite: 72 tasks
+[17:28:51] Unique OpenML datasets to download: 72
+[17:28:51] DOWNLOAD https://openml.org/data/v1/download/12/mfeat-factors.arff
+[17:28:51] DOWNLOAD https://openml.org/data/v1/download/3/kr-vs-kp.arff
+[17:28:51] DOWNLOAD https://openml.org/data/v1/download/6/letter.arff
+[17:28:51] DOWNLOAD https://openml.org/data/v1/download/11/balance-scale.arff
+[17:28:52] OK OpenML 11 | balance-scale | N=625.0 | size=0.01 MiB | downloaded
+[17:28:52] OpenML progress: 1/72
+[17:28:52] OK OpenML 3 | kr-vs-kp | N=3196.0 | size=0.47 MiB | downloaded
+[17:28:52] OpenML progress: 2/72
+[17:28:52] OK OpenML 6 | letter | N=20000.0 | size=0.69 MiB | downloaded
+[17:28:52] OpenML progress: 3/72
+[17:28:52] DOWNLOAD https://openml.org/data/v1/download/14/mfeat-fourier.arff
+[17:28:52] OK OpenML 12 | mfeat-factors | N=2000.0 | size=1.41 MiB | downloaded
+[17:28:52] OpenML progress: 4/72
+[17:28:52] DOWNLOAD https://openml.org/data/v1/download/52350/breast-w.arff
+[17:28:52] DOWNLOAD https://openml.org/data/v1/download/18/mfeat-morphological.arff
+[17:28:52] DOWNLOAD https://openml.org/data/v1/download/16/mfeat-karhunen.arff
+[17:28:53] OK OpenML 15 | breast-w | N=699.0 | size=0.02 MiB | downloaded
+[17:28:53] OpenML progress: 5/72
+[17:28:53] OK OpenML 18 | mfeat-morphological | N=2000.0 | size=0.14 MiB | downloaded
+[17:28:53] OpenML progress: 6/72
+[17:28:53] DOWNLOAD https://openml.org/data/v1/download/23/cmc.arff
+[17:28:53] OK OpenML 14 | mfeat-fourier | N=2000.0 | size=1.60 MiB | downloaded
+[17:28:53] OpenML progress: 7/72
+[17:28:54] OK OpenML 16 | mfeat-karhunen | N=2000.0 | size=1.41 MiB | downloaded
+[17:28:54] OpenML progress: 8/72
+[17:28:54] DOWNLOAD https://openml.org/data/v1/download/22/mfeat-zernike.arff
+[17:28:54] DOWNLOAD https://openml.org/data/v1/download/28/optdigits.arff
+[17:28:54] DOWNLOAD https://openml.org/data/v1/download/29/credit-approval.arff
+[17:28:55] OK OpenML 23 | cmc | N=1473.0 | size=0.03 MiB | downloaded
+[17:28:55] OpenML progress: 9/72
+[17:28:55] OK OpenML 29 | credit-approval | N=690.0 | size=0.03 MiB | downloaded
+[17:28:55] OpenML progress: 10/72
+[17:28:55] OK OpenML 22 | mfeat-zernike | N=2000.0 | size=1.08 MiB | downloaded
+[17:28:55] OpenML progress: 11/72
+[17:28:55] DOWNLOAD https://openml.org/data/v1/download/32/pendigits.arff
+[17:28:55] OK OpenML 28 | optdigits | N=5620.0 | size=0.79 MiB | downloaded
+[17:28:55] OpenML progress: 12/72
+[17:28:55] DOWNLOAD https://openml.org/data/v1/download/37/diabetes.arff
+[17:28:56] DOWNLOAD https://openml.org/data/v1/download/31/credit-g.arff
+[17:28:56] DOWNLOAD https://openml.org/data/v1/download/44/spambase.arff
+[17:28:56] OK OpenML 37 | diabetes | N=768.0 | size=0.04 MiB | downloaded
+[17:28:56] OpenML progress: 13/72
+[17:28:56] OK OpenML 32 | pendigits | N=10992.0 | size=0.71 MiB | downloaded
+[17:28:56] OpenML progress: 14/72
+[17:28:57] DOWNLOAD https://openml.org/data/v1/download/2419/electricity.arff
+[17:28:57] DOWNLOAD https://openml.org/data/v1/download/46/splice.arff
+[17:28:57] OK OpenML 31 | credit-g | N=1000.0 | size=0.15 MiB | downloaded
+[17:28:57] OpenML progress: 15/72
+[17:28:57] DOWNLOAD https://openml.org/data/v1/download/54/vehicle.arff
+[17:28:57] OK OpenML 44 | spambase | N=4601.0 | size=0.67 MiB | downloaded
+[17:28:57] OpenML progress: 16/72
+[17:28:57] DOWNLOAD https://openml.org/data/v1/download/50/tic-tac-toe.arff
+[17:28:58] OK OpenML 46 | splice | N=3190.0 | size=0.50 MiB | downloaded
+[17:28:58] OpenML progress: 17/72
+[17:29:03] DOWNLOAD https://openml.org/data/v1/download/38/sick.arff
+[17:29:03] OK OpenML 151 | electricity | N=45312.0 | size=2.95 MiB | downloaded
+[17:29:03] OpenML progress: 18/72
+[17:29:03] OK OpenML 54 | vehicle | N=846.0 | size=0.06 MiB | downloaded
+[17:29:03] OpenML progress: 19/72
+[17:29:03] OK OpenML 50 | tic-tac-toe | N=958.0 | size=0.03 MiB | downloaded
+[17:29:03] OpenML progress: 20/72
+[17:29:03] DOWNLOAD https://openml.org/data/v1/download/3619/satimage.arff
+[17:29:03] DOWNLOAD https://openml.org/data/v1/download/3625/eucalyptus.arff
+[17:29:03] DOWNLOAD https://openml.org/data/v1/download/52210/vowel.arff
+[17:29:04] OK OpenML 38 | sick | N=3772.0 | size=0.29 MiB | downloaded
+[17:29:04] OpenML progress: 21/72
+[17:29:04] DOWNLOAD https://openml.org/data/v1/download/52570/analcatdata_authorship.arff
+[17:29:04] OK OpenML 188 | eucalyptus | N=736.0 | size=0.08 MiB | downloaded
+[17:29:04] OpenML progress: 22/72
+[17:29:05] OK OpenML 307 | vowel | N=990.0 | size=0.08 MiB | downloaded
+[17:29:05] OpenML progress: 23/72
+[17:29:05] DOWNLOAD https://openml.org/data/v1/download/52581/analcatdata_dmft.arff
+[17:29:05] OK OpenML 182 | satimage | N=6430.0 | size=2.12 MiB | downloaded
+[17:29:05] OpenML progress: 24/72
+[17:29:05] DOWNLOAD https://openml.org/data/v1/download/52405/isolet.arff
+[17:29:05] DOWNLOAD https://openml.org/data/v1/download/52667/mnist_784.arff
+[17:29:05] OK OpenML 458 | analcatdata_authorship | N=841.0 | size=0.14 MiB | downloaded
+[17:29:05] OpenML progress: 25/72
+[17:29:06] OK OpenML 469 | analcatdata_dmft | N=797.0 | size=0.02 MiB | downloaded
+[17:29:06] OpenML progress: 26/72
+[17:29:06] DOWNLOAD https://openml.org/data/v1/download/53936/jm1.arff
+[17:29:06] DOWNLOAD https://openml.org/data/v1/download/53932/pc4.arff
+[17:29:07] OK OpenML 1049 | pc4 | N=1458.0 | size=0.18 MiB | downloaded
+[17:29:07] OpenML progress: 27/72
+[17:29:07] OK OpenML 1053 | jm1 | N=10885.0 | size=0.82 MiB | downloaded
+[17:29:07] OpenML progress: 28/72
+[17:29:07] DOWNLOAD https://openml.org/data/v1/download/53933/pc3.arff
+[17:29:07] DOWNLOAD https://openml.org/data/v1/download/53946/kc2.arff
+[17:29:10] OK OpenML 1063 | kc2 | N=522.0 | size=0.05 MiB | downloaded
+[17:29:10] OpenML progress: 29/72
+[17:29:11] OK OpenML 1050 | pc3 | N=1563.0 | size=0.19 MiB | downloaded
+[17:29:11] OpenML progress: 30/72
+[17:29:11] DOWNLOAD https://openml.org/data/v1/download/1595261/adult.arff
+[17:29:15] DOWNLOAD https://openml.org/data/v1/download/53951/pc1.arff
+[17:29:27] OK OpenML 300 | isolet | N=7797.0 | size=30.03 MiB | downloaded
+[17:29:27] OpenML progress: 31/72
+[17:29:29] DOWNLOAD https://openml.org/data/v1/download/53950/kc1.arff
+[17:29:29] OK OpenML 1068 | pc1 | N=1109.0 | size=0.10 MiB | downloaded
+[17:29:29] OpenML progress: 32/72
+[17:29:29] OK OpenML 1590 | adult | N=48842.0 | size=5.69 MiB | downloaded
+[17:29:29] OpenML progress: 33/72
+[17:29:32] DOWNLOAD https://openml.org/data/v1/download/1592281/phoneme.arff
+[17:29:32] DOWNLOAD https://openml.org/data/v1/download/1681097/Bioresponse.arff
+[17:29:32] OK OpenML 1067 | kc1 | N=2109.0 | size=0.16 MiB | downloaded
+[17:29:32] OpenML progress: 34/72
+[17:29:33] DOWNLOAD https://openml.org/data/v1/download/1592318/wdbc.arff
+[17:29:33] OK OpenML 1489 | phoneme | N=5404.0 | size=0.26 MiB | downloaded
+[17:29:33] OpenML progress: 35/72
+[17:29:33] DOWNLOAD https://openml.org/data/v1/download/1592286/qsar-biodeg.arff
+[17:29:34] OK OpenML 1510 | wdbc | N=569.0 | size=0.12 MiB | downloaded
+[17:29:34] OpenML progress: 36/72
+[17:29:34] OK OpenML 1494 | qsar-biodeg | N=1055.0 | size=0.15 MiB | downloaded
+[17:29:34] OpenML progress: 37/72
+[17:29:34] DOWNLOAD https://openml.org/data/v1/download/1592289/wall-robot-navigation.arff
+[17:29:34] DOWNLOAD https://openml.org/data/v1/download/1590986/madelon.arff
+[17:29:35] OK OpenML 1497 | wall-robot-navigation | N=5456.0 | size=0.68 MiB | downloaded
+[17:29:35] OpenML progress: 38/72
+[17:29:36] DOWNLOAD https://openml.org/data/v1/download/1592293/semeion.arff
+[17:29:37] OK OpenML 1501 | semeion | N=1593.0 | size=0.79 MiB | downloaded
+[17:29:37] OpenML progress: 39/72
+[17:29:37] DOWNLOAD https://openml.org/data/v1/download/1590565/ilpd.arff
+[17:29:37] OK OpenML 1485 | madelon | N=2600.0 | size=4.98 MiB | downloaded
+[17:29:37] OpenML progress: 40/72
+[17:29:37] DOWNLOAD https://openml.org/data/v1/download/1592278/nomao.arff
+[17:29:38] OK OpenML 1480 | ilpd | N=583.0 | size=0.02 MiB | downloaded
+[17:29:38] OpenML progress: 41/72
+[17:29:38] DOWNLOAD https://openml.org/data/v1/download/1592279/ozone-level-8hr.arff
+[17:29:40] OK OpenML 1487 | ozone-level-8hr | N=2534.0 | size=0.86 MiB | downloaded
+[17:29:40] OpenML progress: 42/72
+[17:29:40] DOWNLOAD https://openml.org/data/v1/download/1586233/cnae-9.arff
+[17:29:41] OK OpenML 4134 | Bioresponse | N=3751.0 | size=28.82 MiB | downloaded
+[17:29:41] OpenML progress: 43/72
+[17:29:41] DOWNLOAD https://openml.org/data/v1/download/1587932/first-order-theorem-proving.arff
+[17:29:41] OK OpenML 1468 | cnae-9 | N=1080.0 | size=1.78 MiB | downloaded
+[17:29:41] OpenML progress: 44/72
+[17:29:41] DOWNLOAD https://openml.org/data/v1/download/1586223/banknote-authentication.arff
+[17:29:42] OK OpenML 1462 | banknote-authentication | N=1372.0 | size=0.04 MiB | downloaded
+[17:29:42] OpenML progress: 45/72
+[17:29:42] OK OpenML 1475 | first-order-theorem-proving | N=6118.0 | size=2.56 MiB | downloaded
+[17:29:42] OpenML progress: 46/72
+[17:29:43] DOWNLOAD https://openml.org/data/v1/download/1798106/PhishingWebsites.arff
+[17:29:43] DOWNLOAD https://openml.org/data/v1/download/1586225/blood-transfusion-service-center.arff
+[17:29:44] OK OpenML 1464 | blood-transfusion-service-center | N=748.0 | size=0.01 MiB | downloaded
+[17:29:44] OpenML progress: 47/72
+[17:29:44] DOWNLOAD https://openml.org/data/v1/download/1854224/cylinder-bands.arff
+[17:29:44] OK OpenML 4534 | PhishingWebsites | N=11055.0 | size=0.76 MiB | downloaded
+[17:29:44] OpenML progress: 48/72
+[17:29:44] OK OpenML 1486 | nomao | N=34465.0 | size=19.26 MiB | downloaded
+[17:29:44] OpenML progress: 49/72
+[17:29:45] DOWNLOAD https://openml.org/data/v1/download/1589271/har.arff
+[17:29:45] DOWNLOAD https://openml.org/data/v1/download/1586218/bank-marketing.arff
+[17:29:45] OK OpenML 6332 | cylinder-bands | N=540.0 | size=0.11 MiB | downloaded
+[17:29:45] OpenML progress: 50/72
+[17:29:45] DOWNLOAD https://openml.org/data/v1/download/1798765/GesturePhaseSegmentationProcessed.arff
+[17:29:46] OK OpenML 1461 | bank-marketing | N=45211.0 | size=3.49 MiB | downloaded
+[17:29:46] OpenML progress: 51/72
+[17:29:47] DOWNLOAD https://openml.org/data/v1/download/1910507/dresses-sales.arff
+[17:29:47] OK OpenML 4538 | GesturePhaseSegmentationProcessed | N=9873.0 | size=3.34 MiB | downloaded
+[17:29:47] OpenML progress: 52/72
+[17:29:59] DOWNLOAD https://openml.org/data/v1/download/4535764/texture.arff
+[17:29:59] OK OpenML 23381 | dresses-sales | N=500.0 | size=0.04 MiB | downloaded
+[17:29:59] OpenML progress: 53/72
+[17:29:59] DOWNLOAD https://openml.org/data/v1/download/17928620/MiceProtein.arff
+[17:30:00] OK OpenML 40499 | texture | N=5500.0 | size=1.45 MiB | downloaded
+[17:30:00] OpenML progress: 54/72
+[17:30:00] DOWNLOAD https://openml.org/data/v1/download/4965243/connect-4.arff
+[17:30:00] OK OpenML 40966 | MiceProtein | N=1080.0 | size=0.99 MiB | downloaded
+[17:30:00] OpenML progress: 55/72
+[17:30:00] DOWNLOAD https://openml.org/data/v1/download/18151921/steel-plates-fault.arff
+[17:30:02] OK OpenML 40982 | steel-plates-fault | N=1941.0 | size=0.28 MiB | downloaded
+[17:30:02] OpenML progress: 56/72
+[17:30:02] DOWNLOAD https://openml.org/data/v1/download/18237248/climate-model-simulation-crashes.arff
+[17:30:03] OK OpenML 40994 | climate-model-simulation-crashes | N=540.0 | size=0.17 MiB | downloaded
+[17:30:03] OpenML progress: 57/72
+[17:30:03] DOWNLOAD https://openml.org/data/v1/download/18116966/car.arff
+[17:30:04] OK OpenML 40975 | car | N=1728.0 | size=0.07 MiB | downloaded
+[17:30:04] OpenML progress: 58/72
+[17:30:06] DOWNLOAD https://openml.org/data/v1/download/18151926/wilt.arff
+[17:30:08] OK OpenML 40983 | wilt | N=4839.0 | size=0.24 MiB | downloaded
+[17:30:08] OpenML progress: 59/72
+[17:30:08] DOWNLOAD https://openml.org/data/v1/download/18151937/segment.arff
+[17:30:08] OK OpenML 40668 | connect-4 | N=67557.0 | size=5.54 MiB | downloaded
+[17:30:08] OpenML progress: 60/72
+[17:30:08] DOWNLOAD https://openml.org/data/v1/download/18142224/mfeat-pixel.arff
+[17:30:13] OK OpenML 40984 | segment | N=2310.0 | size=0.29 MiB | downloaded
+[17:30:13] OpenML progress: 61/72
+[17:30:13] DOWNLOAD https://openml.org/data/v1/download/18238735/Fashion-MNIST.arff
+[17:30:14] OK OpenML 40979 | mfeat-pixel | N=2000.0 | size=0.93 MiB | downloaded
+[17:30:14] OpenML progress: 62/72
+[17:30:14] DOWNLOAD https://openml.org/data/v1/download/18631418/jungle_chess_2pcs_raw_endgame_complete.arff
+[17:30:14] OK OpenML 554 | mnist_784 | N=70000.0 | size=121.96 MiB | downloaded
+[17:30:14] OpenML progress: 63/72
+[17:30:15] DOWNLOAD https://openml.org/data/v1/download/2160285/numerai28.6.arff
+[17:30:15] OK OpenML 41027 | jungle_chess_2pcs_raw_endgame_complete | N=44819.0 | size=0.60 MiB | downloaded
+[17:30:15] OpenML progress: 64/72
+[17:30:16] DOWNLOAD https://openml.org/data/v1/download/16789311/Devnagari-Script.arff
+[17:30:24] OK OpenML 1478 | har | N=10299.0 | size=52.80 MiB | downloaded
+[17:30:24] OpenML progress: 65/72
+[17:30:24] DOWNLOAD https://openml.org/data/v1/download/16797613/CIFAR_10.arff
+[17:30:44] OK OpenML 23517 | numerai28.6 | N=96320.0 | size=34.89 MiB | downloaded
+[17:30:44] OpenML progress: 66/72
+[17:30:44] DOWNLOAD https://openml.org/data/v1/download/18140371/Internet-Advertisements.arff
+[17:30:50] OK OpenML 40978 | Internet-Advertisements | N=3279.0 | size=19.56 MiB | downloaded
+[17:30:50] OpenML progress: 67/72
+[17:30:50] DOWNLOAD https://openml.org/data/v1/download/4965245/dna.arff
+[17:30:53] OK OpenML 40670 | dna | N=3186.0 | size=1.10 MiB | downloaded
+[17:30:53] OpenML progress: 68/72
+[17:30:54] DOWNLOAD https://openml.org/data/v1/download/4965302/churn.arff
+[17:30:57] OK OpenML 40701 | churn | N=5000.0 | size=0.39 MiB | downloaded
+[17:30:57] OpenML progress: 69/72
+[17:32:05] OK OpenML 40996 | Fashion-MNIST | N=70000.0 | size=148.03 MiB | downloaded
+[17:32:05] OpenML progress: 70/72
+[17:32:46] OK OpenML 40923 | Devnagari-Script | N=92000.0 | size=235.12 MiB | downloaded
+[17:32:46] OpenML progress: 71/72
+[17:36:26] OK OpenML 40927 | CIFAR_10 | N=60000.0 | size=628.79 MiB | downloaded
+[17:36:26] OpenML progress: 72/72
+[17:36:26] LINK mnist -> OpenML 554
+[17:36:26] LINK fashion_mnist -> OpenML 40996
+[17:36:26] START Covertype
+[17:37:27] OK Covertype: X=(581012, 54), y=(581012,)
+[17:37:27] START RCV1 — preserving sparse representation
+[17:40:45] OK RCV1: X=(804414, 47236), y=(804414, 103), nnz=60,915,113
+[17:40:45] ======================================================================
+[17:40:45] FINAL DATASET SUMMARY
+[17:40:45] ======================================================================
+[17:40:45] kr-vs-kp                         | N=   3196.0 | status=downloaded
+[17:40:45] letter                           | N=  20000.0 | status=downloaded
+[17:40:45] balance-scale                    | N=    625.0 | status=downloaded
+[17:40:45] mfeat-factors                    | N=   2000.0 | status=downloaded
+[17:40:45] mfeat-fourier                    | N=   2000.0 | status=downloaded
+[17:40:45] breast-w                         | N=    699.0 | status=downloaded
+[17:40:45] mfeat-karhunen                   | N=   2000.0 | status=downloaded
+[17:40:45] mfeat-morphological              | N=   2000.0 | status=downloaded
+[17:40:45] mfeat-zernike                    | N=   2000.0 | status=downloaded
+[17:40:45] cmc                              | N=   1473.0 | status=downloaded
+[17:40:45] optdigits                        | N=   5620.0 | status=downloaded
+[17:40:45] credit-approval                  | N=    690.0 | status=downloaded
+[17:40:45] credit-g                         | N=   1000.0 | status=downloaded
+[17:40:45] pendigits                        | N=  10992.0 | status=downloaded
+[17:40:45] diabetes                         | N=    768.0 | status=downloaded
+[17:40:45] sick                             | N=   3772.0 | status=downloaded
+[17:40:45] spambase                         | N=   4601.0 | status=downloaded
+[17:40:45] splice                           | N=   3190.0 | status=downloaded
+[17:40:45] tic-tac-toe                      | N=    958.0 | status=downloaded
+[17:40:45] vehicle                          | N=    846.0 | status=downloaded
+[17:40:45] electricity                      | N=  45312.0 | status=downloaded
+[17:40:45] satimage                         | N=   6430.0 | status=downloaded
+[17:40:45] eucalyptus                       | N=    736.0 | status=downloaded
+[17:40:45] isolet                           | N=   7797.0 | status=downloaded
+[17:40:45] vowel                            | N=    990.0 | status=downloaded
+[17:40:45] analcatdata_authorship           | N=    841.0 | status=downloaded
+[17:40:45] analcatdata_dmft                 | N=    797.0 | status=downloaded
+[17:40:45] mnist_784                        | N=  70000.0 | status=downloaded
+[17:40:45] pc4                              | N=   1458.0 | status=downloaded
+[17:40:45] pc3                              | N=   1563.0 | status=downloaded
+[17:40:45] jm1                              | N=  10885.0 | status=downloaded
+[17:40:45] kc2                              | N=    522.0 | status=downloaded
+[17:40:45] kc1                              | N=   2109.0 | status=downloaded
+[17:40:45] pc1                              | N=   1109.0 | status=downloaded
+[17:40:45] bank-marketing                   | N=  45211.0 | status=downloaded
+[17:40:45] banknote-authentication          | N=   1372.0 | status=downloaded
+[17:40:45] blood-transfusion-service-center | N=    748.0 | status=downloaded
+[17:40:45] cnae-9                           | N=   1080.0 | status=downloaded
+[17:40:45] first-order-theorem-proving      | N=   6118.0 | status=downloaded
+[17:40:45] har                              | N=  10299.0 | status=downloaded
+[17:40:45] ilpd                             | N=    583.0 | status=downloaded
+[17:40:45] madelon                          | N=   2600.0 | status=downloaded
+[17:40:45] nomao                            | N=  34465.0 | status=downloaded
+[17:40:45] ozone-level-8hr                  | N=   2534.0 | status=downloaded
+[17:40:45] phoneme                          | N=   5404.0 | status=downloaded
+[17:40:45] qsar-biodeg                      | N=   1055.0 | status=downloaded
+[17:40:45] wall-robot-navigation            | N=   5456.0 | status=downloaded
+[17:40:45] semeion                          | N=   1593.0 | status=downloaded
+[17:40:45] wdbc                             | N=    569.0 | status=downloaded
+[17:40:45] adult                            | N=  48842.0 | status=downloaded
+[17:40:45] Bioresponse                      | N=   3751.0 | status=downloaded
+[17:40:45] PhishingWebsites                 | N=  11055.0 | status=downloaded
+[17:40:45] GesturePhaseSegmentationProcessed | N=   9873.0 | status=downloaded
+[17:40:45] cylinder-bands                   | N=    540.0 | status=downloaded
+[17:40:45] dresses-sales                    | N=    500.0 | status=downloaded
+[17:40:45] numerai28.6                      | N=  96320.0 | status=downloaded
+[17:40:45] texture                          | N=   5500.0 | status=downloaded
+[17:40:45] connect-4                        | N=  67557.0 | status=downloaded
+[17:40:45] dna                              | N=   3186.0 | status=downloaded
+[17:40:45] churn                            | N=   5000.0 | status=downloaded
+[17:40:45] Devnagari-Script                 | N=  92000.0 | status=downloaded
+[17:40:45] CIFAR_10                         | N=  60000.0 | status=downloaded
+[17:40:45] MiceProtein                      | N=   1080.0 | status=downloaded
+[17:40:45] car                              | N=   1728.0 | status=downloaded
+[17:40:45] Internet-Advertisements          | N=   3279.0 | status=downloaded
+[17:40:45] mfeat-pixel                      | N=   2000.0 | status=downloaded
+[17:40:45] steel-plates-fault               | N=   1941.0 | status=downloaded
+[17:40:45] wilt                             | N=   4839.0 | status=downloaded
+[17:40:45] segment                          | N=   2310.0 | status=downloaded
+[17:40:45] climate-model-simulation-crashes | N=    540.0 | status=downloaded
+[17:40:45] Fashion-MNIST                    | N=  70000.0 | status=downloaded
+[17:40:45] jungle_chess_2pcs_raw_endgame_complete | N=  44819.0 | status=downloaded
+[17:40:45] rcv1                             | N=   804414 | status=downloaded
+[17:40:45] covertype                        | N=   581012 | status=downloaded
+[17:40:45] Official CC18 tasks: 72
+[17:40:45] Resolved CC18 tasks: 72
+[17:40:45] Resolved CC18 datasets: 72
+[17:40:45] Available datasets: 74
+[17:40:45] Failures: 0
+[17:40:45] Manifest: /home/tahiti/CLFS_Revision/reports/dataset_manifest.json

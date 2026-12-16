@@ -1,0 +1,32 @@
+[08:13:33] STATS /home/tahiti/CLFS_Revision/V3/STATS/smoke (31 completed)
+[08:13:33] FIGURES /home/tahiti/CLFS_Revision/V3/FIGURES/smoke
+                spearman  jaccard_frac_0.2  score_mae
+method                                               
+exact_block     1.000000               1.0   0.000000
+exact_dense     1.000000               1.0   0.000000
+nystrom         0.863158               0.6   0.027645
+v2_fixed        0.846617               1.0   0.059714
+v2_nonnegative  0.846617               1.0   0.059714
+v2_anchor       0.825564               1.0   0.118296
+v3_clipped      0.824060               1.0   0.054213
+v2_clfs         0.818045               1.0   0.062854
+v3_adaptive     0.818045               0.6   0.069718
+v3_full         0.816541               1.0   0.052165
+v3_nmf          0.815789               0.6   0.068497
+v3_rbf_factor   0.754887               0.6   0.071594
+[17:43:41] STATS /home/tahiti/CLFS_Revision/V3/STATS/smoke (31 completed)
+[17:43:41] FIGURES /home/tahiti/CLFS_Revision/V3/FIGURES/smoke
+                spearman  jaccard_frac_0.2  score_mae
+method                                               
+exact_block     1.000000               1.0   0.000000
+exact_dense     1.000000               1.0   0.000000
+nystrom         0.863158               0.6   0.027645
+v2_fixed        0.846617               1.0   0.059714
+v2_nonnegative  0.846617               1.0   0.059714
+v2_anchor       0.825564               1.0   0.118296
+v3_clipped      0.824060               1.0   0.054213
+v2_clfs         0.818045               1.0   0.062854
+v3_adaptive     0.818045               0.6   0.069718
+v3_full         0.816541               1.0   0.052165
+v3_nmf          0.815789               0.6   0.068497
+v3_rbf_factor   0.754887               0.6   0.071594

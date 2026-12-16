@@ -1,0 +1,10 @@
+x,method,mean,lo,hi,datasets,matched_runs,metric,band,method_name
+0.5,nystrom,0.7777777777777777,0.3333333333333333,1.0,3,9,jaccard_frac_0.2,dataset bootstrap 95%,Nyström
+0.5,v3_nmf,0.5555555555555555,0.3333333333333333,1.0,3,9,jaccard_frac_0.2,dataset bootstrap 95%,CLFS-Positive
+0.5,v3_adaptive,0.5555555555555555,0.3333333333333333,1.0,3,9,jaccard_frac_0.2,dataset bootstrap 95%,CLFS-Probe
+1.0,nystrom,0.95,0.8500000000000001,1.0,4,11,jaccard_frac_0.2,dataset bootstrap 95%,Nyström
+1.0,v3_nmf,0.8845238095238095,0.769047619047619,1.0,4,11,jaccard_frac_0.2,dataset bootstrap 95%,CLFS-Positive
+1.0,v3_adaptive,0.8845238095238095,0.769047619047619,1.0,4,11,jaccard_frac_0.2,dataset bootstrap 95%,CLFS-Probe
+2.0,nystrom,1.0,1.0,1.0,4,12,jaccard_frac_0.2,dataset bootstrap 95%,Nyström
+2.0,v3_nmf,0.9166666666666666,0.7499999999999999,1.0,4,12,jaccard_frac_0.2,dataset bootstrap 95%,CLFS-Positive
+2.0,v3_adaptive,0.9166666666666666,0.7499999999999999,1.0,4,12,jaccard_frac_0.2,dataset bootstrap 95%,CLFS-Probe

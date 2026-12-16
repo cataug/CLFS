@@ -1,0 +1,56 @@
+protocol,status,registered
+Bandwidth sensitivity,done,104
+Bandwidth sensitivity,failed,4
+Broad downstream evaluation,done,3243
+Broad downstream evaluation,failed,12
+CC18 ranking,done,11499
+CC18 ranking,failed,21
+Class imbalance,done,678
+Class imbalance,failed,42
+Class imbalance,skipped,20
+Exact-reference audit,done,144
+Feature-dimension scaling,done,144
+Full-data spectral scaling,done,36
+Full-data spectral scaling,failed,4
+Graph components,done,960
+Hierarchical/residual certification,done,264
+Irregular geometry,done,240
+Noise sensitivity,done,1256
+Noise sensitivity,failed,24
+Operator-bound assessment,done,443
+Operator-bound assessment,failed,7
+Paired-gap certification,done,36
+Parameter sensitivity,done,1885
+Parameter sensitivity,failed,5
+Positive-factor confirmation,done,2992
+Positive-factor confirmation,failed,8
+Positive-factor downstream,done,553
+Positive-factor downstream,failed,5
+Positive-factor robustness,done,625
+Positive-factor robustness,failed,11
+Positive-factor scaling,done,362
+Positive-factor scaling,failed,12
+Positive-factor scaling,skipped,172
+Positive-factor storage budget,done,271
+Positive-factor storage budget,failed,17
+Probe-gated refinement,done,200
+Rank-aware confirmation,done,168
+Rank-aware downstream,done,96
+Rank-aware robustness,done,30
+Rank-aware storage budget,done,214
+Rank-aware storage budget,failed,10
+Refinement policies,done,240
+Representative selection,done,840
+Sample-size scaling,done,1219
+Sample-size scaling,failed,26
+Sample-size scaling,skipped,582
+Score-aware confirmation,done,476
+Score-aware confirmation,failed,4
+Score-aware downstream,done,174
+Score-aware robustness,done,90
+Score-aware scaling,done,138
+Score-aware scaling,failed,6
+Score-aware storage budget,done,271
+Score-aware storage budget,failed,17
+Static interval certification,done,198
+Tuning,done,948

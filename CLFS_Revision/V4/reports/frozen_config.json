@@ -1,0 +1,28 @@
+{
+  "policies": {
+    "64": 1,
+    "128": 3,
+    "256": 2,
+    "512": 3
+  },
+  "policy_definitions": [
+    [
+      128,
+      0.25
+    ],
+    [
+      256,
+      0.5
+    ],
+    [
+      512,
+      0.25
+    ],
+    [
+      512,
+      0.75
+    ]
+  ],
+  "validation_runs_per_candidate": 12,
+  "selection": "penalized Jaccard, then penalized Spearman, then storage; >=80% finite coverage; fixed per budget before confirmation"
+}

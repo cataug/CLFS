@@ -1,0 +1,121 @@
+==========================================================================================
+CLFS REVISION — FULL DATA AND ENVIRONMENT AUDIT
+==========================================================================================
+
+[LIBRARIES]
+  OK      numpy                1.26.4
+  OK      scipy                1.14.1
+  OK      pandas               2.2.3
+  OK      sklearn              1.5.2
+  OK      torch                2.6.0+cu124
+  MISSING cupy                 not installed
+  MISSING cuml                 not installed
+  MISSING faiss                not installed
+  OK      joblib               1.5.3
+  OK      psutil               7.2.2
+  OK      threadpoolctl        3.6.0
+  OK      matplotlib           3.9.2
+  OK      statsmodels          0.14.6
+  OK      pyarrow              17.0.0
+  MISSING openml               not installed
+  MISSING arff                 not installed
+  MISSING liac_arff            not installed
+  OK      networkx             3.6.1
+  OK      numba                0.65.1
+  MISSING h5py                 not installed
+
+[GPU]
+{'index': 0, 'name': 'NVIDIA A100-PCIE-40GB', 'total_gib': 39.3812255859375, 'free_gib': 38.9549560546875}
+
+[DOWNLOAD MANIFEST]
+Tasks: 72
+Datasets: 74
+Download failures: []
+
+[OPENML DATASETS]
+     3 kr-vs-kp                         N=    3196 attributes=    37 types={'nominal': 37} sparse=0 missing_rows=0
+     6 letter                           N=   20000 attributes=    17 types={'numeric': 16, 'nominal': 1} sparse=0 missing_rows=0
+    11 balance-scale                    N=     625 attributes=     5 types={'numeric': 4, 'nominal': 1} sparse=0 missing_rows=0
+    12 mfeat-factors                    N=    2000 attributes=   217 types={'numeric': 216, 'nominal': 1} sparse=0 missing_rows=0
+    14 mfeat-fourier                    N=    2000 attributes=    77 types={'numeric': 76, 'nominal': 1} sparse=0 missing_rows=0
+    15 breast-w                         N=     699 attributes=    10 types={'numeric': 9, 'nominal': 1} sparse=0 missing_rows=16
+    16 mfeat-karhunen                   N=    2000 attributes=    65 types={'numeric': 64, 'nominal': 1} sparse=0 missing_rows=0
+    18 mfeat-morphological              N=    2000 attributes=     7 types={'numeric': 6, 'nominal': 1} sparse=0 missing_rows=0
+    22 mfeat-zernike                    N=    2000 attributes=    48 types={'numeric': 47, 'nominal': 1} sparse=0 missing_rows=0
+    23 cmc                              N=    1473 attributes=    10 types={'numeric': 2, 'nominal': 8} sparse=0 missing_rows=0
+    28 optdigits                        N=    5620 attributes=    65 types={'numeric': 64, 'nominal': 1} sparse=0 missing_rows=0
+    29 credit-approval                  N=     690 attributes=    16 types={'nominal': 10, 'numeric': 6} sparse=0 missing_rows=37
+    31 credit-g                         N=    1000 attributes=    21 types={'nominal': 14, 'numeric': 7} sparse=0 missing_rows=0
+    32 pendigits                        N=   10992 attributes=    17 types={'numeric': 16, 'nominal': 1} sparse=0 missing_rows=0
+    37 diabetes                         N=     768 attributes=     9 types={'numeric': 8, 'nominal': 1} sparse=0 missing_rows=0
+    38 sick                             N=    3772 attributes=    30 types={'numeric': 7, 'nominal': 23} sparse=0 missing_rows=3772
+    44 spambase                         N=    4601 attributes=    58 types={'numeric': 57, 'nominal': 1} sparse=0 missing_rows=0
+    46 splice                           N=    3190 attributes=    62 types={'nominal': 62} sparse=0 missing_rows=0
+    50 tic-tac-toe                      N=     958 attributes=    10 types={'nominal': 10} sparse=0 missing_rows=0
+    54 vehicle                          N=     846 attributes=    19 types={'numeric': 18, 'nominal': 1} sparse=0 missing_rows=0
+   151 electricity                      N=   45312 attributes=     9 types={'numeric': 7, 'nominal': 2} sparse=0 missing_rows=0
+   182 satimage                         N=    6430 attributes=    37 types={'numeric': 36, 'nominal': 1} sparse=0 missing_rows=0
+   188 eucalyptus                       N=     736 attributes=    20 types={'nominal': 6, 'numeric': 14} sparse=0 missing_rows=95
+   300 isolet                           N=    7797 attributes=   618 types={'numeric': 617, 'nominal': 1} sparse=0 missing_rows=0
+   307 vowel                            N=     990 attributes=    13 types={'nominal': 3, 'numeric': 10} sparse=0 missing_rows=0
+   458 analcatdata_authorship           N=     841 attributes=    71 types={'numeric': 70, 'nominal': 1} sparse=0 missing_rows=0
+   469 analcatdata_dmft                 N=     797 attributes=     5 types={'nominal': 5} sparse=0 missing_rows=0
+   554 mnist_784                        N=   70000 attributes=   785 types={'numeric': 784, 'nominal': 1} sparse=0 missing_rows=0
+  1049 pc4                              N=    1458 attributes=    38 types={'numeric': 37, 'nominal': 1} sparse=0 missing_rows=0
+  1050 pc3                              N=    1563 attributes=    38 types={'numeric': 37, 'nominal': 1} sparse=0 missing_rows=0
+  1053 jm1                              N=   10885 attributes=    22 types={'numeric': 21, 'nominal': 1} sparse=0 missing_rows=5
+  1063 kc2                              N=     522 attributes=    22 types={'numeric': 21, 'nominal': 1} sparse=0 missing_rows=0
+  1067 kc1                              N=    2109 attributes=    22 types={'numeric': 21, 'nominal': 1} sparse=0 missing_rows=0
+  1068 pc1                              N=    1109 attributes=    22 types={'numeric': 21, 'nominal': 1} sparse=0 missing_rows=0
+  1461 bank-marketing                   N=   45211 attributes=    17 types={'numeric': 7, 'nominal': 10} sparse=0 missing_rows=0
+  1462 banknote-authentication          N=    1372 attributes=     5 types={'numeric': 4, 'nominal': 1} sparse=0 missing_rows=0
+  1464 blood-transfusion-service-center N=     748 attributes=     5 types={'numeric': 4, 'nominal': 1} sparse=0 missing_rows=0
+  1468 cnae-9                           N=    1080 attributes=   857 types={'numeric': 856, 'nominal': 1} sparse=0 missing_rows=0
+  1475 first-order-theorem-proving      N=    6118 attributes=    52 types={'numeric': 51, 'nominal': 1} sparse=0 missing_rows=0
+  1478 har                              N=   10299 attributes=   562 types={'numeric': 561, 'nominal': 1} sparse=0 missing_rows=0
+  1480 ilpd                             N=     583 attributes=    11 types={'numeric': 9, 'nominal': 2} sparse=0 missing_rows=0
+  1485 madelon                          N=    2600 attributes=   501 types={'numeric': 500, 'nominal': 1} sparse=0 missing_rows=0
+  1486 nomao                            N=   34465 attributes=   119 types={'numeric': 89, 'nominal': 30} sparse=0 missing_rows=0
+  1487 ozone-level-8hr                  N=    2534 attributes=    73 types={'numeric': 72, 'nominal': 1} sparse=0 missing_rows=0
+  1489 phoneme                          N=    5404 attributes=     6 types={'numeric': 5, 'nominal': 1} sparse=0 missing_rows=0
+  1494 qsar-biodeg                      N=    1055 attributes=    42 types={'numeric': 41, 'nominal': 1} sparse=0 missing_rows=0
+  1497 wall-robot-navigation            N=    5456 attributes=    25 types={'numeric': 24, 'nominal': 1} sparse=0 missing_rows=0
+  1501 semeion                          N=    1593 attributes=   257 types={'numeric': 256, 'nominal': 1} sparse=0 missing_rows=0
+  1510 wdbc                             N=     569 attributes=    31 types={'numeric': 30, 'nominal': 1} sparse=0 missing_rows=0
+  1590 adult                            N=   48842 attributes=    15 types={'numeric': 6, 'nominal': 9} sparse=0 missing_rows=3620
+  4134 Bioresponse                      N=    3751 attributes=  1777 types={'numeric': 1776, 'nominal': 1} sparse=0 missing_rows=0
+  4534 PhishingWebsites                 N=   11055 attributes=    31 types={'nominal': 31} sparse=0 missing_rows=0
+  4538 GesturePhaseSegmentationProcessed N=    9873 attributes=    33 types={'numeric': 32, 'nominal': 1} sparse=0 missing_rows=0
+  6332 cylinder-bands                   N=     540 attributes=    40 types={'nominal': 22, 'numeric': 18} sparse=0 missing_rows=263
+ 23381 dresses-sales                    N=     500 attributes=    13 types={'nominal': 12, 'numeric': 1} sparse=0 missing_rows=401
+ 23517 numerai28.6                      N=   96320 attributes=    22 types={'numeric': 21, 'nominal': 1} sparse=0 missing_rows=0
+ 40499 texture                          N=    5500 attributes=    41 types={'numeric': 40, 'nominal': 1} sparse=0 missing_rows=0
+ 40668 connect-4                        N=   67557 attributes=    43 types={'nominal': 43} sparse=0 missing_rows=0
+ 40670 dna                              N=    3186 attributes=   181 types={'nominal': 181} sparse=0 missing_rows=0
+ 40701 churn                            N=    5000 attributes=    21 types={'numeric': 16, 'nominal': 5} sparse=0 missing_rows=0
+ 40923 Devnagari-Script                 N=   92000 attributes=  1025 types={'numeric': 1024, 'nominal': 1} sparse=0 missing_rows=0
+ 40927 CIFAR_10                         N=   60000 attributes=  3073 types={'numeric': 3072, 'nominal': 1} sparse=0 missing_rows=0
+ 40966 MiceProtein                      N=    1080 attributes=    82 types={'nominal': 5, 'numeric': 77} sparse=0 missing_rows=528
+ 40975 car                              N=    1728 attributes=     7 types={'nominal': 7} sparse=0 missing_rows=0
+ 40978 Internet-Advertisements          N=    3279 attributes=  1559 types={'numeric': 3, 'nominal': 1556} sparse=0 missing_rows=0
+ 40979 mfeat-pixel                      N=    2000 attributes=   241 types={'nominal': 1, 'numeric': 240} sparse=0 missing_rows=0
+ 40982 steel-plates-fault               N=    1941 attributes=    28 types={'numeric': 27, 'nominal': 1} sparse=0 missing_rows=0
+ 40983 wilt                             N=    4839 attributes=     6 types={'numeric': 5, 'nominal': 1} sparse=0 missing_rows=0
+ 40984 segment                          N=    2310 attributes=    20 types={'numeric': 19, 'nominal': 1} sparse=0 missing_rows=0
+ 40994 climate-model-simulation-crashes N=     540 attributes=    21 types={'numeric': 20, 'nominal': 1} sparse=0 missing_rows=0
+ 40996 Fashion-MNIST                    N=   70000 attributes=   785 types={'numeric': 784, 'nominal': 1} sparse=0 missing_rows=0
+ 41027 jungle_chess_2pcs_raw_endgame_complete N=   44819 attributes=     7 types={'numeric': 6, 'nominal': 1} sparse=0 missing_rows=0
+
+[COVERTYPE]
+{'name': 'covertype', 'source': 'large', 'rows': 581012, 'features': 54, 'dtype': 'float64', 'class_counts': {'1': 211840, '2': 283301, '3': 35754, '4': 2747, '5': 9493, '6': 17367, '7': 20510}, 'finite': True, 'path': '/home/tahiti/CLFS_Revision/datasets/large/covertype/data.npz'}
+
+[RCV1]
+{'name': 'rcv1', 'source': 'large', 'rows': 804414, 'features': 47236, 'labels': 103, 'multilabel': True, 'nnz': 60915113, 'density': 0.0016031432095051593, 'csr_bytes': 734199016, 'dense_float32_gib': 141.55097195506096, 'finite': True, 'path': '/home/tahiti/CLFS_Revision/datasets/large/rcv1'}
+
+==========================================================================================
+AUDIT SUMMARY
+Datasets: 74
+Errors: 0
+RAM: {'total_gib': 62.78839111328125, 'available_gib': 59.80059814453125}
+Disk: {'total_gib': 11086.20643234253, 'free_gib': 5220.28950881958}
+Report: /home/tahiti/CLFS_Revision/reports/benchmark_audit.json

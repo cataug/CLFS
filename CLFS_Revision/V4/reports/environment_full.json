@@ -1,0 +1,31 @@
+{
+  "version": "4.0.0",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "platform": "Linux-6.8.0-110-generic-x86_64-with-glibc2.39",
+  "cpu_count": 32,
+  "ram": 67418521600,
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.14.1",
+    "scikit-learn": "1.5.2",
+    "pandas": "2.2.3",
+    "joblib": "1.5.3",
+    "psutil": "7.2.2",
+    "matplotlib": "3.9.2",
+    "torch": "2.6.0+cu124"
+  },
+  "script_sha256": {
+    "clfs_v4_report_fixed.py": "cb3ef80e51cfd9043d57990d77a315675ff6be062d08cde34976e0432bea03d0",
+    "selftest_v4.py": "a9391fbb1c726020256d9022cb63afb235bd3584d39df5196b3dec6b94cd0b9d",
+    "cert_v4.py": "12bd8da93f813b1ebcd3c69025728ab201045ac06e46db315847cdb52d70237a",
+    "core_v4.py": "5b73d01bdc5b6ed6f2fbffec44b781412f1ccaef122964a747dfaf5c2266733b",
+    "v2_core_snapshot.py": "c019c3e2855083807c7d43abfba3b96582003d2561418809bffd2165ec0a519a",
+    "clfs_v4.py": "5dd75f7a0e336ff48d44e658f19c5eff1a2ff6af7946a399ec3c5da084bbc849",
+    "core_v3.py": "d933bb4a65cf128ce251dbf62b49b405febf1d2a25a7a278576b9d0b61613bc2",
+    "data_v3.py": "bd6e6ad126bce69bd3b8f948a3bdbf2ba5ac50de58980fd1df40a0183e102fd2",
+    "plan_v4.py": "9700fffb7b67d83f59148b93c59ae7a35148d5bd957523ba02f524be620462d0"
+  },
+  "certificate": "hierarchical real-arithmetic bounds, floating point guards; probabilistic simultaneous empirical Bernstein, not deterministic; separate diagnostic full-pair runs",
+  "evaluation": "new seeds; V3-exposed tuning/confirmation partitions; exact reference only post-hoc except policy tuning",
+  "profiling": "full method wall time synchronized; scale isolated fresh workers; storage excludes candidates, RSS/VRAM separate"
+}

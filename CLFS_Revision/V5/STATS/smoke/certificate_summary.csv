@@ -1,0 +1,7 @@
+method,n,cert_large,cert_fraction,cert_pairs_evaluated,cert_exact_fraction,cert_unique_fraction,cert_all_covered,gap_pair_coverage,cert_mean_width,cert_applicable,independent_cert_top20,gap_cert_top20,independent_identified_top20,gap_identified_top20,independent_decision_fraction,gap_decision_fraction,gap_new_forward_edges,gap_new_reverse_edges,gap_tested_edges,gap_membership_count,gap_exclusion_count,gap_violation,independent_violation,gap_membership_violation,independent_membership_violation,cert_runtime,runs
+v5_hybrid,96,False,0.02,182.0,0.019956140350877193,0.019517543859649124,1.0,1.0,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0014368242118507624,1
+v5_hybrid,96,False,0.1,912.0,0.1,0.09385964912280702,1.0,1.0,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.003184366039931774,1
+v5_hybrid,96,False,0.2,1800.0,0.19736842105263158,0.1788377192982456,1.0,1.0,1.986195440286773,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.004803429124876857,1
+v5_rank,96,False,0.02,182.0,0.019956140350877193,0.019517543859649124,1.0,1.0,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0013734048698097467,1
+v5_rank,96,False,0.1,912.0,0.1,0.09385964912280702,1.0,1.0,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.003314045025035739,1
+v5_rank,96,False,0.2,1800.0,0.19736842105263158,0.1788377192982456,1.0,1.0,1.9875466338446977,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,0.004914597840979695,1

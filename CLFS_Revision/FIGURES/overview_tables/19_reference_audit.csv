@@ -1,0 +1,145 @@
+dataset,seed,method,exact_reference_max_abs,method_name
+1053,31001,exact_dense,3.3306690738754696e-16,Exact dense
+1053,31001,exact_block,0.0,Exact LS
+1053,31001,legacy_exact_dense,7.105427357601002e-15,Dense LS (legacy)
+1053,31001,legacy_exact_block,5.9952043329758445e-15,Blocked LS (legacy)
+1053,31002,exact_dense,9.15933995315754e-16,Exact dense
+1053,31002,exact_block,0.0,Exact LS
+1053,31002,legacy_exact_dense,9.353628982466944e-15,Dense LS (legacy)
+1053,31002,legacy_exact_block,4.773959005888173e-15,Blocked LS (legacy)
+1053,31003,exact_dense,2.220446049250313e-16,Exact dense
+1053,31003,exact_block,0.0,Exact LS
+1053,31003,legacy_exact_dense,1.1102230246251564e-14,Dense LS (legacy)
+1053,31003,legacy_exact_block,8.215650382226158e-15,Blocked LS (legacy)
+54,31001,exact_dense,1.1102230246251563e-16,Exact dense
+54,31001,exact_block,0.0,Exact LS
+54,31001,legacy_exact_dense,8.881784197001252e-16,Dense LS (legacy)
+54,31001,legacy_exact_block,1.2212453270876722e-15,Blocked LS (legacy)
+54,31002,exact_dense,2.220446049250313e-16,Exact dense
+54,31002,exact_block,0.0,Exact LS
+54,31002,legacy_exact_dense,1.2212453270876722e-15,Dense LS (legacy)
+54,31002,legacy_exact_block,1.4432899320127037e-15,Blocked LS (legacy)
+54,31003,exact_dense,1.1102230246251563e-16,Exact dense
+54,31003,exact_block,0.0,Exact LS
+54,31003,legacy_exact_dense,1.5543122344752194e-15,Dense LS (legacy)
+54,31003,legacy_exact_block,1.1102230246251563e-15,Blocked LS (legacy)
+40701,31001,exact_dense,1.7763568394002505e-15,Exact dense
+40701,31001,exact_block,0.0,Exact LS
+40701,31001,legacy_exact_dense,5.9952043329758445e-15,Dense LS (legacy)
+40701,31001,legacy_exact_block,3.6637359812630166e-15,Blocked LS (legacy)
+40701,31002,exact_dense,1.887379141862766e-15,Exact dense
+40701,31002,exact_block,0.0,Exact LS
+40701,31002,legacy_exact_dense,2.8421709430404014e-14,Dense LS (legacy)
+40701,31002,legacy_exact_block,3.219646771412954e-15,Blocked LS (legacy)
+40701,31003,exact_dense,2.220446049250313e-16,Exact dense
+40701,31003,exact_block,0.0,Exact LS
+40701,31003,legacy_exact_dense,8.770761894538737e-15,Dense LS (legacy)
+40701,31003,legacy_exact_block,5.551115123125783e-15,Blocked LS (legacy)
+1480,31001,exact_dense,2.220446049250313e-16,Exact dense
+1480,31001,exact_block,0.0,Exact LS
+1480,31001,legacy_exact_dense,1.4432899320127037e-15,Dense LS (legacy)
+1480,31001,legacy_exact_block,1.4432899320127037e-15,Blocked LS (legacy)
+1480,31002,exact_dense,6.661338147750939e-16,Exact dense
+1480,31002,exact_block,0.0,Exact LS
+1480,31002,legacy_exact_dense,1.9984014443252818e-15,Dense LS (legacy)
+1480,31002,legacy_exact_block,1.3322676295501878e-15,Blocked LS (legacy)
+1480,31003,exact_dense,0.0,Exact dense
+1480,31003,exact_block,0.0,Exact LS
+1480,31003,legacy_exact_dense,1.5543122344752194e-15,Dense LS (legacy)
+1480,31003,legacy_exact_block,1.3322676295501878e-15,Blocked LS (legacy)
+4538,31001,exact_dense,2.220446049250313e-16,Exact dense
+4538,31001,exact_block,0.0,Exact LS
+4538,31001,legacy_exact_dense,5.3290705182007506e-15,Dense LS (legacy)
+4538,31001,legacy_exact_block,4.884981308350689e-15,Blocked LS (legacy)
+4538,31002,exact_dense,2.220446049250313e-16,Exact dense
+4538,31002,exact_block,0.0,Exact LS
+4538,31002,legacy_exact_dense,3.552713678800501e-15,Dense LS (legacy)
+4538,31002,legacy_exact_block,3.552713678800501e-15,Blocked LS (legacy)
+4538,31003,exact_dense,2.220446049250313e-16,Exact dense
+4538,31003,exact_block,0.0,Exact LS
+4538,31003,legacy_exact_dense,2.997602166487923e-15,Dense LS (legacy)
+4538,31003,legacy_exact_block,3.3306690738754696e-15,Blocked LS (legacy)
+32,31001,exact_dense,1.1102230246251563e-16,Exact dense
+32,31001,exact_block,0.0,Exact LS
+32,31001,legacy_exact_dense,4.6629367034256575e-15,Dense LS (legacy)
+32,31001,legacy_exact_block,4.773959005888173e-15,Blocked LS (legacy)
+32,31002,exact_dense,2.220446049250313e-16,Exact dense
+32,31002,exact_block,0.0,Exact LS
+32,31002,legacy_exact_dense,1.887379141862766e-15,Dense LS (legacy)
+32,31002,legacy_exact_block,1.7763568394002505e-15,Blocked LS (legacy)
+32,31003,exact_dense,1.1102230246251563e-16,Exact dense
+32,31003,exact_block,0.0,Exact LS
+32,31003,legacy_exact_dense,2.7755575615628917e-15,Dense LS (legacy)
+32,31003,legacy_exact_block,2.664535259100376e-15,Blocked LS (legacy)
+1510,31001,exact_dense,2.220446049250313e-16,Exact dense
+1510,31001,exact_block,0.0,Exact LS
+1510,31001,legacy_exact_dense,1.2212453270876722e-15,Dense LS (legacy)
+1510,31001,legacy_exact_block,1.2212453270876722e-15,Blocked LS (legacy)
+1510,31002,exact_dense,1.1102230246251563e-16,Exact dense
+1510,31002,exact_block,0.0,Exact LS
+1510,31002,legacy_exact_dense,1.9984014443252818e-15,Dense LS (legacy)
+1510,31002,legacy_exact_block,1.7763568394002505e-15,Blocked LS (legacy)
+1510,31003,exact_dense,1.1102230246251563e-16,Exact dense
+1510,31003,exact_block,0.0,Exact LS
+1510,31003,legacy_exact_dense,2.3314683517128287e-15,Dense LS (legacy)
+1510,31003,legacy_exact_block,2.220446049250313e-15,Blocked LS (legacy)
+40923,31001,exact_dense,4.440892098500626e-16,Exact dense
+40923,31001,exact_block,0.0,Exact LS
+40923,31001,legacy_exact_dense,5.218048215738236e-15,Dense LS (legacy)
+40923,31001,legacy_exact_block,5.218048215738236e-15,Blocked LS (legacy)
+40923,31002,exact_dense,4.440892098500626e-16,Exact dense
+40923,31002,exact_block,0.0,Exact LS
+40923,31002,legacy_exact_dense,5.218048215738236e-15,Dense LS (legacy)
+40923,31002,legacy_exact_block,5.218048215738236e-15,Blocked LS (legacy)
+40923,31003,exact_dense,5.551115123125784e-16,Exact dense
+40923,31003,exact_block,0.0,Exact LS
+40923,31003,legacy_exact_dense,4.773959005888173e-15,Dense LS (legacy)
+40923,31003,legacy_exact_block,4.773959005888173e-15,Blocked LS (legacy)
+1497,31001,exact_dense,1.1102230246251563e-16,Exact dense
+1497,31001,exact_block,0.0,Exact LS
+1497,31001,legacy_exact_dense,3.3306690738754696e-15,Dense LS (legacy)
+1497,31001,legacy_exact_block,3.3306690738754696e-15,Blocked LS (legacy)
+1497,31002,exact_dense,1.1102230246251563e-16,Exact dense
+1497,31002,exact_block,0.0,Exact LS
+1497,31002,legacy_exact_dense,3.774758283725532e-15,Dense LS (legacy)
+1497,31002,legacy_exact_block,3.885780586188048e-15,Blocked LS (legacy)
+1497,31003,exact_dense,2.220446049250313e-16,Exact dense
+1497,31003,exact_block,0.0,Exact LS
+1497,31003,legacy_exact_dense,1.887379141862766e-15,Dense LS (legacy)
+1497,31003,legacy_exact_block,1.9984014443252818e-15,Blocked LS (legacy)
+31,31001,exact_dense,3.3306690738754696e-16,Exact dense
+31,31001,exact_block,0.0,Exact LS
+31,31001,legacy_exact_dense,5.406786129924512e-14,Dense LS (legacy)
+31,31001,legacy_exact_block,7.316369732279783e-14,Blocked LS (legacy)
+31,31002,exact_dense,1.1102230246251563e-16,Exact dense
+31,31002,exact_block,0.0,Exact LS
+31,31002,legacy_exact_dense,4.1189274213593314e-14,Dense LS (legacy)
+31,31002,legacy_exact_block,6.006306563222097e-14,Blocked LS (legacy)
+31,31003,exact_dense,4.440892098500626e-16,Exact dense
+31,31003,exact_block,0.0,Exact LS
+31,31003,legacy_exact_dense,2.220446049250313e-14,Dense LS (legacy)
+31,31003,legacy_exact_block,3.219646771412954e-15,Blocked LS (legacy)
+23381,31001,exact_dense,0.0,Exact dense
+23381,31001,exact_block,0.0,Exact LS
+23381,31001,legacy_exact_dense,7.216449660063518e-15,Dense LS (legacy)
+23381,31001,legacy_exact_block,7.216449660063518e-15,Blocked LS (legacy)
+23381,31002,exact_dense,0.0,Exact dense
+23381,31002,exact_block,0.0,Exact LS
+23381,31002,legacy_exact_dense,7.216449660063518e-15,Dense LS (legacy)
+23381,31002,legacy_exact_block,7.216449660063518e-15,Blocked LS (legacy)
+23381,31003,exact_dense,0.0,Exact dense
+23381,31003,exact_block,0.0,Exact LS
+23381,31003,legacy_exact_dense,7.216449660063518e-15,Dense LS (legacy)
+23381,31003,legacy_exact_block,7.216449660063518e-15,Blocked LS (legacy)
+1486,31001,exact_dense,7.216449660063518e-15,Exact dense
+1486,31001,exact_block,0.0,Exact LS
+1486,31001,legacy_exact_dense,4.696243394164412e-14,Dense LS (legacy)
+1486,31001,legacy_exact_block,4.8294701571194316e-14,Blocked LS (legacy)
+1486,31002,exact_dense,3.885780586188048e-15,Exact dense
+1486,31002,exact_block,0.0,Exact LS
+1486,31002,legacy_exact_dense,6.94999613415348e-14,Dense LS (legacy)
+1486,31002,legacy_exact_block,4.3520742565306136e-14,Blocked LS (legacy)
+1486,31003,exact_dense,7.771561172376096e-15,Exact dense
+1486,31003,exact_block,0.0,Exact LS
+1486,31003,legacy_exact_dense,1.2823075934420558e-13,Dense LS (legacy)
+1486,31003,legacy_exact_block,6.250555628639631e-14,Blocked LS (legacy)

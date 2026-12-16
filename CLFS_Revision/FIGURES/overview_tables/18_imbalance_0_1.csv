@@ -1,0 +1,17 @@
+x,method,mean,lo,hi,datasets,matched_runs,metric,band,method_name
+1.0,nystrom,0.8933333333333334,0.864,0.92,1,3,minority_recall,seed range,Nyström
+1.0,v2_nonnegative,0.9053333333333334,0.884,0.92,1,3,minority_recall,seed range,CLFS-Clip
+1.0,v3_nmf,0.8853333333333334,0.852,0.908,1,3,minority_recall,seed range,CLFS-Positive
+1.0,v3_adaptive,0.8853333333333334,0.852,0.908,1,3,minority_recall,seed range,CLFS-Probe
+5.0,nystrom,0.4859437751004016,0.4216867469879518,0.5180722891566265,1,3,minority_recall,seed range,Nyström
+5.0,v2_nonnegative,0.465863453815261,0.3975903614457831,0.5421686746987951,1,3,minority_recall,seed range,CLFS-Clip
+5.0,v3_nmf,0.465863453815261,0.3734939759036144,0.5542168674698795,1,3,minority_recall,seed range,CLFS-Positive
+5.0,v3_adaptive,0.465863453815261,0.3734939759036144,0.5542168674698795,1,3,minority_recall,seed range,CLFS-Probe
+10.0,nystrom,0.22962962962962963,0.1333333333333333,0.3333333333333333,1,3,minority_recall,seed range,Nyström
+10.0,v2_nonnegative,0.24444444444444438,0.1555555555555555,0.2888888888888888,1,3,minority_recall,seed range,CLFS-Clip
+10.0,v3_nmf,0.26666666666666666,0.2222222222222222,0.3555555555555555,1,3,minority_recall,seed range,CLFS-Positive
+10.0,v3_adaptive,0.26666666666666666,0.2222222222222222,0.3555555555555555,1,3,minority_recall,seed range,CLFS-Probe
+50.0,nystrom,0.0,0.0,0.0,1,3,minority_recall,seed range,Nyström
+50.0,v2_nonnegative,0.0,0.0,0.0,1,3,minority_recall,seed range,CLFS-Clip
+50.0,v3_nmf,0.0,0.0,0.0,1,3,minority_recall,seed range,CLFS-Positive
+50.0,v3_adaptive,0.0,0.0,0.0,1,3,minority_recall,seed range,CLFS-Probe

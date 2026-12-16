@@ -1,0 +1,2 @@
+dataset,n_actual,device,method,runtime_method,stored_graph_MiB,peak_rss_MiB,peak_vram_MiB,peak_rss_increment_bytes,raw_nonpositive_degrees,invalid_score_range,runs
+synthetic,96,cuda,v5_hybrid,0.014031352940946817,0.005496978759765625,918.92578125,8.1708984375,4096.0,,0.0,1

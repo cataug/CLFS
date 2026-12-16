@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/home/tahiti/CLFS_Revision/scripts/clfs_v2.py", line 599, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/home/tahiti/CLFS_Revision/scripts/clfs_v2.py", line 595, in main
+    elif a.command=='report':statistics(a.profile);figures(a.profile);reproducibility()
+                             ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tahiti/CLFS_Revision/scripts/clfs_v2.py", line 468, in statistics
+    frames=collect(profile); r=frames['runs']; folder=STATS/profile
+           ^^^^^^^^^^^^^^^^
+  File "/home/tahiti/CLFS_Revision/scripts/clfs_v2.py", line 457, in collect
+    for x in row.get(rk,[]): groups[k].append(base|flatten(x))
+TypeError: 'bool' object is not iterable

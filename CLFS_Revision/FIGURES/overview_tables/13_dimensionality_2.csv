@@ -1,0 +1,21 @@
+x,method,mean,lo,hi,datasets,matched_runs,metric,band,method_name
+16,nystrom,1.0,1.0,1.0,1,3,jaccard_frac_0.2,seed range,Nyström
+16,v2_nonnegative,0.8333333333333334,0.5,1.0,1,3,jaccard_frac_0.2,seed range,CLFS-Clip
+16,v3_nmf,1.0,1.0,1.0,1,3,jaccard_frac_0.2,seed range,CLFS-Positive
+16,v3_adaptive,1.0,1.0,1.0,1,3,jaccard_frac_0.2,seed range,CLFS-Probe
+64,nystrom,0.8974358974358975,0.8461538461538461,1.0,1,3,jaccard_frac_0.2,seed range,Nyström
+64,v2_nonnegative,0.8021978021978021,0.7142857142857143,0.8461538461538461,1,3,jaccard_frac_0.2,seed range,CLFS-Clip
+64,v3_nmf,0.7582417582417582,0.7142857142857143,0.8461538461538461,1,3,jaccard_frac_0.2,seed range,CLFS-Positive
+64,v3_adaptive,0.7582417582417582,0.7142857142857143,0.8461538461538461,1,3,jaccard_frac_0.2,seed range,CLFS-Probe
+256,nystrom,0.8107769423558896,0.7894736842105263,0.8214285714285714,1,3,jaccard_frac_0.2,seed range,Nyström
+256,v2_nonnegative,0.7589693110625775,0.7288135593220338,0.7894736842105263,1,3,jaccard_frac_0.2,seed range,CLFS-Clip
+256,v3_nmf,0.7500807102502017,0.7,0.8214285714285714,1,3,jaccard_frac_0.2,seed range,CLFS-Positive
+256,v3_adaptive,0.7500807102502017,0.7,0.8214285714285714,1,3,jaccard_frac_0.2,seed range,CLFS-Probe
+1024,nystrom,0.7123994259212333,0.6790123456790124,0.7510729613733905,1,3,jaccard_frac_0.2,seed range,Nyström
+1024,v2_nonnegative,0.5775939634087136,0.5572519083969466,0.6062992125984252,1,3,jaccard_frac_0.2,seed range,CLFS-Clip
+1024,v3_nmf,0.561320837182906,0.5454545454545454,0.5752895752895753,1,3,jaccard_frac_0.2,seed range,CLFS-Positive
+1024,v3_adaptive,0.561320837182906,0.5454545454545454,0.5752895752895753,1,3,jaccard_frac_0.2,seed range,CLFS-Probe
+4096,nystrom,0.6164519201253059,0.6137931034482759,0.6201780415430267,1,3,jaccard_frac_0.2,seed range,Nyström
+4096,v2_nonnegative,0.3349887144943475,0.3273905996758509,0.3415233415233415,1,3,jaccard_frac_0.2,seed range,CLFS-Clip
+4096,v3_nmf,0.2730808054829423,0.2678018575851393,0.2806880375293197,1,3,jaccard_frac_0.2,seed range,CLFS-Positive
+4096,v3_adaptive,0.2730808054829423,0.2678018575851393,0.2806880375293197,1,3,jaccard_frac_0.2,seed range,CLFS-Probe

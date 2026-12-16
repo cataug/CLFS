@@ -1,0 +1,17 @@
+x,method,mean,lo,hi,datasets,matched_runs,metric,band,method_name
+1.0,nystrom,0.8866666666666667,0.854,0.908,1,3,balanced_accuracy,seed range,Nyström
+1.0,v2_nonnegative,0.8913333333333333,0.862,0.91,1,3,balanced_accuracy,seed range,CLFS-Clip
+1.0,v3_nmf,0.8833333333333333,0.858,0.898,1,3,balanced_accuracy,seed range,CLFS-Positive
+1.0,v3_adaptive,0.8833333333333333,0.858,0.898,1,3,balanced_accuracy,seed range,CLFS-Probe
+5.0,nystrom,0.7405738060154287,0.7096443327265898,0.7566380630435411,1,3,balanced_accuracy,seed range,Nyström
+5.0,v2_nonnegative,0.7317326861402446,0.6975961399555055,0.7686862558146255,1,3,balanced_accuracy,seed range,CLFS-Clip
+5.0,v3_nmf,0.7285352440938815,0.684348906417035,0.7723122706653953,1,3,balanced_accuracy,seed range,CLFS-Positive
+5.0,v3_adaptive,0.7285352440938815,0.684348906417035,0.7723122706653953,1,3,balanced_accuracy,seed range,CLFS-Probe
+10.0,nystrom,0.6140822140822141,0.5655677655677656,0.6655677655677655,1,3,balanced_accuracy,seed range,Nyström
+10.0,v2_nonnegative,0.6218559218559218,0.5777777777777777,0.6444444444444444,1,3,balanced_accuracy,seed range,CLFS-Clip
+10.0,v3_nmf,0.632967032967033,0.6111111111111112,0.6766788766788767,1,3,balanced_accuracy,seed range,CLFS-Positive
+10.0,v3_adaptive,0.632967032967033,0.6111111111111112,0.6766788766788767,1,3,balanced_accuracy,seed range,CLFS-Probe
+50.0,nystrom,0.5,0.5,0.5,1,3,balanced_accuracy,seed range,Nyström
+50.0,v2_nonnegative,0.5,0.5,0.5,1,3,balanced_accuracy,seed range,CLFS-Clip
+50.0,v3_nmf,0.5,0.5,0.5,1,3,balanced_accuracy,seed range,CLFS-Positive
+50.0,v3_adaptive,0.5,0.5,0.5,1,3,balanced_accuracy,seed range,CLFS-Probe

@@ -1,0 +1,33 @@
+{
+  "version": "5.0.0",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "platform": "Linux-6.8.0-110-generic-x86_64-with-glibc2.39",
+  "cpu_count": 32,
+  "ram": 67418521600,
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.14.1",
+    "scikit-learn": "1.5.2",
+    "pandas": "2.2.3",
+    "joblib": "1.5.3",
+    "psutil": "7.2.2",
+    "matplotlib": "3.9.2",
+    "torch": "2.6.0+cu124"
+  },
+  "script_sha256": {
+    "cert_v4.py": "12bd8da93f813b1ebcd3c69025728ab201045ac06e46db315847cdb52d70237a",
+    "core_v4.py": "5b73d01bdc5b6ed6f2fbffec44b781412f1ccaef122964a747dfaf5c2266733b",
+    "plan_v5.py": "0c31bd0abcdacb8a45e221c9ebb55e3253d729a9e600b6d33133317286b757c8",
+    "clfs_v5.py": "43925fa5d4f118c0fc2629b1c68c6a1fcd538f5b5d2d6c364e7662c35d547610",
+    "v2_core_snapshot.py": "c019c3e2855083807c7d43abfba3b96582003d2561418809bffd2165ec0a519a",
+    "core_v5.py": "eece4c00fadb790abb6dfe0b34b8be53181652e86ce5a1605727b5553f887ae5",
+    "core_v3.py": "d933bb4a65cf128ce251dbf62b49b405febf1d2a25a7a278576b9d0b61613bc2",
+    "data_v3.py": "9702d8f4b1d4ed6eef8b2d3436f819a9f9e5c1dbf350507eb482e374a72f2046",
+    "report_v5.py": "0884437079479b0c3c319305b279da968a737921cadb60c057b970797c5eb4db",
+    "selftest_v5.py": "d42cea51575c9910160eb24a59b4c4c81c8180acf55ae7e666797606551a3ee7",
+    "gap_v5.py": "6d360c14a956e69c39873f9567026f907f92fe3a9b204869ad50cfdc7b9508a8"
+  },
+  "certificate": "probabilistic simultaneous empirical Bernstein per run; guarded float64; not deterministic",
+  "evaluation": "previously exposed dataset partition, new fixed seeds, allocation chosen by independent probes",
+  "profiling": "full method wall time, fresh scale workers; memory for stored representation separate from RSS/VRAM"
+}

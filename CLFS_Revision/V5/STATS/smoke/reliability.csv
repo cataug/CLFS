@@ -1,0 +1,12 @@
+method,done,All
+all,1,1
+exact_block,1,1
+nys_cone,2,2
+nys_diag,2,2
+nystrom,1,1
+v3_nmf,1,1
+v4_score,1,1
+v5_adaptive,1,1
+v5_hybrid,6,6
+v5_rank,4,4
+All,20,20

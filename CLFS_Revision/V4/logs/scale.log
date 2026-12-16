@@ -1,0 +1,327 @@
+[18:05:40] scale: 144 pending jobs; workers=1; requested_device=auto
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:05:45] 1/144 | V46 | 23517 | v3_nmf | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:05:50] 2/144 | V46 | synthetic | v4_score | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:05:56] 3/144 | V46 | 23517 | v4_score | done | 
+[18:07:23] 4/144 | V46 | 40927 | nystrom | done | 
+[18:10:13] 5/144 | V46 | 40927 | nystrom | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:12:53] 6/144 | V46 | 40927 | v3_nmf | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:12:57] 7/144 | V46 | synthetic | v3_nmf | done | 
+[18:15:31] 8/144 | V46 | rcv1 | v4_score | done | 
+[18:15:44] 9/144 | V46 | synthetic | nystrom | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:15:54] 10/144 | V46 | 554 | v4_score | done | 
+[18:16:03] 11/144 | V46 | 554 | nystrom | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:16:21] 12/144 | V46 | covertype | v4_score | done | 
+[18:17:03] 13/144 | V46 | rcv1 | v4_score | done | 
+[18:17:26] 14/144 | V46 | 554 | nystrom | failed | ValueError: Nonpositive or nonfinite graph degree
+[18:17:30] 15/144 | V46 | covertype | nystrom | done | 
+[18:17:35] 16/144 | V46 | covertype | nystrom | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:17:41] 17/144 | V46 | 23517 | v3_nmf | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:17:47] 18/144 | V46 | synthetic | v4_score | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:20:27] 19/144 | V46 | 40927 | v3_nmf | done | 
+[18:21:04] 20/144 | V46 | 40996 | nystrom | failed | ValueError: Nonpositive or nonfinite graph degree
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:21:08] 21/144 | V46 | 23517 | v3_nmf | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:21:12] 22/144 | V46 | covertype | v3_nmf | done | 
+[18:23:25] 23/144 | V46 | rcv1 | v4_score | done | 
+[18:23:30] 24/144 | V46 | 23517 | nystrom | done | 
+[18:24:08] 25/144 | V46 | rcv1 | v4_score | done | 
+[18:24:33] 26/144 | V46 | 40927 | nystrom | done | 
+[18:24:56] 27/144 | V46 | 40996 | nystrom | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:27:21] 28/144 | V46 | 40927 | v4_score | done | 
+[18:27:44] 29/144 | V46 | 554 | nystrom | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:27:54] 30/144 | V46 | 40996 | v4_score | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:28:01] 31/144 | V46 | synthetic | v4_score | done | 
+[18:29:39] 32/144 | V46 | 40927 | nystrom | done | 
+[18:30:26] 33/144 | V46 | rcv1 | nystrom | done | 
+[18:30:31] 34/144 | V46 | synthetic | nystrom | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:30:41] 35/144 | V46 | 554 | v3_nmf | done | 
+[18:30:50] 36/144 | V46 | 40996 | nystrom | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:31:25] 37/144 | V46 | 40923 | v3_nmf | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:31:30] 38/144 | V46 | covertype | v4_score | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:32:31] 39/144 | V46 | 40923 | v3_nmf | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:33:00] 40/144 | V46 | 40927 | v4_score | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:33:27] 41/144 | V46 | 40927 | v3_nmf | done | 
+[18:34:13] 42/144 | V46 | rcv1 | v3_nmf | done | 
+[18:34:17] 43/144 | V46 | 23517 | nystrom | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:34:27] 44/144 | V46 | 40996 | v3_nmf | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:34:32] 45/144 | V46 | synthetic | v4_score | done | 
+[18:35:31] 46/144 | V46 | 40923 | nystrom | done | 
+[18:35:35] 47/144 | V46 | 23517 | nystrom | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:36:34] 48/144 | V46 | 40923 | v3_nmf | done | 
+[18:39:26] 49/144 | V46 | rcv1 | nystrom | done | 
+[18:39:51] 50/144 | V46 | 40927 | nystrom | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:41:20] 51/144 | V46 | 40927 | v3_nmf | done | 
+[18:42:00] 52/144 | V46 | 554 | nystrom | failed | ValueError: Nonpositive or nonfinite graph degree
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:43:08] 53/144 | V46 | 40923 | v4_score | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:43:12] 54/144 | V46 | 23517 | v4_score | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:43:54] 55/144 | V46 | 40996 | v4_score | done | 
+[18:44:08] 56/144 | V46 | synthetic | nystrom | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:45:16] 57/144 | V46 | 40923 | v4_score | done | 
+[18:45:34] 58/144 | V46 | rcv1 | v3_nmf | done | 
+[18:45:37] 59/144 | V46 | synthetic | nystrom | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:46:13] 60/144 | V46 | 40923 | v4_score | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:46:44] 61/144 | V46 | 40996 | v4_score | done | 
+[18:46:50] 62/144 | V46 | covertype | nystrom | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:46:54] 63/144 | V46 | 23517 | v3_nmf | done | 
+[18:47:12] 64/144 | V46 | rcv1 | nystrom | done | 
+[18:47:32] 65/144 | V46 | rcv1 | v4_score | done | 
+[18:47:58] 66/144 | V46 | 40996 | nystrom | done | 
+[18:48:38] 67/144 | V46 | 554 | nystrom | failed | ValueError: Nonpositive or nonfinite graph degree
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:48:50] 68/144 | V46 | 40923 | v4_score | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:49:07] 69/144 | V46 | covertype | v3_nmf | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:49:29] 70/144 | V46 | 554 | v4_score | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:49:41] 71/144 | V46 | synthetic | v3_nmf | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:49:48] 72/144 | V46 | 23517 | v4_score | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:50:18] 73/144 | V46 | 40996 | v3_nmf | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:50:25] 74/144 | V46 | covertype | v3_nmf | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:51:26] 75/144 | V46 | 40996 | v3_nmf | done | 
+[18:54:17] 76/144 | V46 | 40927 | nystrom | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:54:41] 77/144 | V46 | 40996 | v3_nmf | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:56:11] 78/144 | V46 | 40927 | v3_nmf | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:56:16] 79/144 | V46 | covertype | v3_nmf | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:59:04] 80/144 | V46 | 40927 | v4_score | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:59:09] 81/144 | V46 | 23517 | v4_score | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:59:18] 82/144 | V46 | 554 | v3_nmf | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:59:23] 83/144 | V46 | 23517 | v4_score | done | 
+[18:59:28] 84/144 | V46 | synthetic | nystrom | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:59:39] 85/144 | V46 | 40923 | v3_nmf | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:00:04] 86/144 | V46 | 554 | v4_score | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:00:32] 87/144 | V46 | 40927 | v4_score | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:01:21] 88/144 | V46 | 40996 | v4_score | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:02:09] 89/144 | V46 | 554 | v4_score | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:02:24] 90/144 | V46 | 40923 | v4_score | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:02:33] 91/144 | V46 | covertype | v4_score | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:02:47] 92/144 | V46 | 554 | v4_score | done | 
+[19:03:36] 93/144 | V46 | 40923 | nystrom | done | 
+[19:04:05] 94/144 | V46 | covertype | nystrom | failed | ValueError: Nonpositive or nonfinite graph degree
+[19:04:17] 95/144 | V46 | 40996 | nystrom | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:05:50] 96/144 | V46 | 40927 | v4_score | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:06:17] 97/144 | V46 | 40927 | v3_nmf | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:06:55] 98/144 | V46 | 40996 | v3_nmf | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:07:12] 99/144 | V46 | covertype | v3_nmf | done | 
+[19:07:22] 100/144 | V46 | 40923 | nystrom | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:07:41] 101/144 | V46 | covertype | v4_score | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:07:45] 102/144 | V46 | synthetic | v3_nmf | done | 
+[19:08:02] 103/144 | V46 | covertype | nystrom | failed | ValueError: Nonpositive or nonfinite graph degree
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:08:07] 104/144 | V46 | covertype | v4_score | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:08:40] 105/144 | V46 | 40923 | v3_nmf | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:08:47] 106/144 | V46 | covertype | v4_score | done | 
+[19:08:58] 107/144 | V46 | 40923 | nystrom | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:09:04] 108/144 | V46 | 23517 | v3_nmf | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:09:43] 109/144 | V46 | 554 | v4_score | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:10:21] 110/144 | V46 | 554 | v3_nmf | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:10:36] 111/144 | V46 | synthetic | v4_score | done | 
+[19:10:40] 112/144 | V46 | synthetic | nystrom | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:10:52] 113/144 | V46 | 40923 | v3_nmf | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:11:02] 114/144 | V46 | 40996 | v4_score | done | 
+[19:11:11] 115/144 | V46 | 554 | nystrom | done | 
+[19:13:49] 116/144 | V46 | rcv1 | v3_nmf | done | 
+[19:14:46] 117/144 | V46 | 40923 | nystrom | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:14:52] 118/144 | V46 | synthetic | v3_nmf | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:15:15] 119/144 | V46 | 554 | v3_nmf | done | 
+[19:15:56] 120/144 | V46 | 40996 | nystrom | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:17:32] 121/144 | V46 | 40927 | v4_score | done | 
+[19:17:36] 122/144 | V46 | 23517 | nystrom | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:18:12] 123/144 | V46 | 40923 | v4_score | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:18:22] 124/144 | V46 | 40996 | v3_nmf | done | 
+[19:18:25] 125/144 | V46 | 23517 | nystrom | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:19:06] 126/144 | V46 | 40996 | v4_score | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:19:20] 127/144 | V46 | synthetic | v3_nmf | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:19:26] 128/144 | V46 | synthetic | v3_nmf | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:19:31] 129/144 | V46 | covertype | v3_nmf | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:19:35] 130/144 | V46 | 23517 | v3_nmf | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:19:50] 131/144 | V46 | synthetic | v4_score | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:20:11] 132/144 | V46 | 554 | v3_nmf | done | 
+[19:20:53] 133/144 | V46 | rcv1 | nystrom | done | 
+[19:20:59] 134/144 | V46 | 23517 | nystrom | done | 
+[19:21:17] 135/144 | V46 | rcv1 | v3_nmf | done | 
+[19:21:22] 136/144 | V46 | covertype | nystrom | done | 
+[19:23:55] 137/144 | V46 | rcv1 | v3_nmf | done | 
+[19:26:22] 138/144 | V46 | rcv1 | nystrom | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:26:26] 139/144 | V46 | 23517 | v4_score | done | 
+[19:26:46] 140/144 | V46 | rcv1 | v4_score | done | 
+[19:27:03] 141/144 | V46 | rcv1 | nystrom | done | 
+[19:27:36] 142/144 | V46 | 40923 | nystrom | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[19:28:16] 143/144 | V46 | 554 | v3_nmf | done | 
+[19:28:57] 144/144 | V46 | rcv1 | v3_nmf | done | 
+
+=== V4 STATUS full ===
+TUNE     done         192
+V41      done         476
+V41      failed         4
+V42      done         264
+V43      done         271
+V43      failed        17
+V44      done         174
+V45      done          90
+V46      done         138
+V46      failed         6
+FAILURE / SKIP SUMMARY
+   27 | ValueError: Nonpositive or nonfinite graph degree

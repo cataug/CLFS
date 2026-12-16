@@ -1,0 +1,6 @@
+x,method,mean,lo,hi,datasets,matched_runs,metric,band,method_name
+50.0,nystrom,0.0714285714285714,0.0,0.1428571428571428,1,2,minority_recall,seed range,Nyström
+50.0,nys_cone,0.0714285714285714,0.0,0.1428571428571428,1,2,minority_recall,seed range,Nyström-Cone
+50.0,v4_score,0.0714285714285714,0.0,0.1428571428571428,1,2,minority_recall,seed range,CLFS-Score
+50.0,v5_rank,0.0714285714285714,0.0,0.1428571428571428,1,2,minority_recall,seed range,CLFS-Rank
+50.0,v5_hybrid,0.0714285714285714,0.0,0.1428571428571428,1,2,minority_recall,seed range,CLFS-Cone

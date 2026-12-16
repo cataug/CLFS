@@ -1,0 +1,13 @@
+x,method,mean,lo,hi,datasets,matched_runs,metric,band,method_name
+0.0,nystrom,1.0,1.0,1.0,1,3,jaccard_frac_0.2,seed range,Nyström
+0.0,v2_nonnegative,0.9487179487179488,0.8461538461538461,1.0,1,3,jaccard_frac_0.2,seed range,CLFS-Clip
+0.0,v3_nmf,0.9487179487179488,0.8461538461538461,1.0,1,3,jaccard_frac_0.2,seed range,CLFS-Positive
+0.0,v3_adaptive,0.9487179487179488,0.8461538461538461,1.0,1,3,jaccard_frac_0.2,seed range,CLFS-Probe
+0.5,nystrom,1.0,1.0,1.0,1,3,jaccard_frac_0.2,seed range,Nyström
+0.5,v2_nonnegative,1.0,1.0,1.0,1,3,jaccard_frac_0.2,seed range,CLFS-Clip
+0.5,v3_nmf,0.9487179487179488,0.8461538461538461,1.0,1,3,jaccard_frac_0.2,seed range,CLFS-Positive
+0.5,v3_adaptive,0.9487179487179488,0.8461538461538461,1.0,1,3,jaccard_frac_0.2,seed range,CLFS-Probe
+1.0,nystrom,1.0,1.0,1.0,1,3,jaccard_frac_0.2,seed range,Nyström
+1.0,v2_nonnegative,0.8974358974358975,0.8461538461538461,1.0,1,3,jaccard_frac_0.2,seed range,CLFS-Clip
+1.0,v3_nmf,0.9487179487179488,0.8461538461538461,1.0,1,3,jaccard_frac_0.2,seed range,CLFS-Positive
+1.0,v3_adaptive,0.9487179487179488,0.8461538461538461,1.0,1,3,jaccard_frac_0.2,seed range,CLFS-Probe

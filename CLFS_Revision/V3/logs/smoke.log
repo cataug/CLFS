@@ -1,0 +1,61 @@
+[08:13:15] all: 31 pending jobs; workers=2; requested_device=auto
+/home/tahiti/CLFS_Revision/scripts/clfs_v3_release_7b08a8fcb0b7883e/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[08:13:17] 1/31 | V31 | synthetic | v3_nmf | done | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v3_release_7b08a8fcb0b7883e/v2_core_snapshot.py:106: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[08:13:18] 2/31 | V31 | synthetic | v2_nonnegative | done | 
+[08:13:18] 3/31 | V31 | synthetic | v3_rbf_factor | done | 
+[08:13:18] 4/31 | V31 | synthetic | v2_fixed | done | 
+[08:13:18] 5/31 | V31 | synthetic | exact_dense | done | 
+[08:13:18] 6/31 | V31 | synthetic | v3_adaptive | done | 
+[08:13:18] 7/31 | V31 | synthetic | v3_full | done | 
+[08:13:18] 8/31 | V31 | synthetic | nystrom | done | 
+[08:13:18] 9/31 | V31 | synthetic | v2_anchor | done | 
+[08:13:18] 10/31 | V31 | synthetic | exact_block | done | 
+[08:13:18] 11/31 | V31 | synthetic | v3_nmf | done | 
+[08:13:19] 12/31 | V31 | synthetic | v2_clfs | done | 
+[08:13:19] 13/31 | V31 | synthetic | v3_clipped | done | 
+[08:13:19] 14/31 | V32 | synthetic | v3_adaptive | done | 
+[08:13:19] 15/31 | V32 | synthetic | v3_adaptive | done | 
+[08:13:19] 16/31 | V32 | synthetic | v3_adaptive | done | 
+[08:13:19] 17/31 | V33 | synthetic | v3_nmf | done | 
+[08:13:19] 18/31 | V33 | synthetic | v3_nmf | done | 
+[08:13:19] 19/31 | V33 | synthetic | v3_nmf | done | 
+[08:13:19] 20/31 | V34 | synthetic | legacy_exact_dense | done | 
+[08:13:19] 21/31 | V34 | synthetic | legacy_exact_block | done | 
+[08:13:19] 22/31 | V35 | synthetic | all | done | 
+[08:13:20] 23/31 | V35 | synthetic | nystrom | done | 
+[08:13:20] 24/31 | V35 | synthetic | v3_adaptive | done | 
+[08:13:21] 25/31 | V35 | synthetic | variance | done | 
+[08:13:21] 26/31 | V35 | synthetic | v3_nmf | done | 
+[08:13:21] 27/31 | V36 | synthetic | v3_nmf | done | 
+[08:13:21] 28/31 | V36 | synthetic | v3_adaptive | done | 
+[08:13:21] 29/31 | V37 | synthetic | v3_nmf | done | 
+[08:13:21] 30/31 | V38 | synthetic | v3_nmf | done | 
+[08:13:21] 31/31 | V39 | synthetic | v3_nmf | done | 
+
+=== V3 STATUS smoke ===
+V31      done          13
+V32      done           3
+V33      done           3
+V34      done           2
+V35      done           5
+V36      done           2
+V37      done           1
+V38      done           1
+V39      done           1
+FAILURE / SKIP SUMMARY
+[17:43:31] all: 0 pending jobs; workers=2; requested_device=auto
+
+=== V3 STATUS smoke ===
+V31      done          13
+V32      done           3
+V33      done           3
+V34      done           2
+V35      done           5
+V36      done           2
+V37      done           1
+V38      done           1
+V39      done           1
+FAILURE / SKIP SUMMARY

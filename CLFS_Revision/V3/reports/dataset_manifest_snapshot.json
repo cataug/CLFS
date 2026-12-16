@@ -1,0 +1,2221 @@
+{
+  "created_utc": "2026-12-14T14:28:28.623085+00:00",
+  "suite": "OpenML-CC18",
+  "tasks": [
+    {
+      "task_id": 3,
+      "data_id": 3,
+      "target": "class"
+    },
+    {
+      "task_id": 6,
+      "data_id": 6,
+      "target": "class"
+    },
+    {
+      "task_id": 11,
+      "data_id": 11,
+      "target": "class"
+    },
+    {
+      "task_id": 12,
+      "data_id": 12,
+      "target": "class"
+    },
+    {
+      "task_id": 14,
+      "data_id": 14,
+      "target": "class"
+    },
+    {
+      "task_id": 15,
+      "data_id": 15,
+      "target": "Class"
+    },
+    {
+      "task_id": 16,
+      "data_id": 16,
+      "target": "class"
+    },
+    {
+      "task_id": 18,
+      "data_id": 18,
+      "target": "class"
+    },
+    {
+      "task_id": 22,
+      "data_id": 22,
+      "target": "class"
+    },
+    {
+      "task_id": 23,
+      "data_id": 23,
+      "target": "Contraceptive_method_used"
+    },
+    {
+      "task_id": 28,
+      "data_id": 28,
+      "target": "class"
+    },
+    {
+      "task_id": 29,
+      "data_id": 29,
+      "target": "class"
+    },
+    {
+      "task_id": 31,
+      "data_id": 31,
+      "target": "class"
+    },
+    {
+      "task_id": 32,
+      "data_id": 32,
+      "target": "class"
+    },
+    {
+      "task_id": 37,
+      "data_id": 37,
+      "target": "class"
+    },
+    {
+      "task_id": 43,
+      "data_id": 44,
+      "target": "class"
+    },
+    {
+      "task_id": 45,
+      "data_id": 46,
+      "target": "Class"
+    },
+    {
+      "task_id": 49,
+      "data_id": 50,
+      "target": "Class"
+    },
+    {
+      "task_id": 53,
+      "data_id": 54,
+      "target": "Class"
+    },
+    {
+      "task_id": 219,
+      "data_id": 151,
+      "target": "class"
+    },
+    {
+      "task_id": 2074,
+      "data_id": 182,
+      "target": "class"
+    },
+    {
+      "task_id": 2079,
+      "data_id": 188,
+      "target": "Utility"
+    },
+    {
+      "task_id": 3021,
+      "data_id": 38,
+      "target": "Class"
+    },
+    {
+      "task_id": 3022,
+      "data_id": 307,
+      "target": "Class"
+    },
+    {
+      "task_id": 3481,
+      "data_id": 300,
+      "target": "class"
+    },
+    {
+      "task_id": 3549,
+      "data_id": 458,
+      "target": "Author"
+    },
+    {
+      "task_id": 3560,
+      "data_id": 469,
+      "target": "Prevention"
+    },
+    {
+      "task_id": 3573,
+      "data_id": 554,
+      "target": "class"
+    },
+    {
+      "task_id": 3902,
+      "data_id": 1049,
+      "target": "c"
+    },
+    {
+      "task_id": 3903,
+      "data_id": 1050,
+      "target": "c"
+    },
+    {
+      "task_id": 3904,
+      "data_id": 1053,
+      "target": "defects"
+    },
+    {
+      "task_id": 3913,
+      "data_id": 1063,
+      "target": "problems"
+    },
+    {
+      "task_id": 3917,
+      "data_id": 1067,
+      "target": "defects"
+    },
+    {
+      "task_id": 3918,
+      "data_id": 1068,
+      "target": "defects"
+    },
+    {
+      "task_id": 7592,
+      "data_id": 1590,
+      "target": "class"
+    },
+    {
+      "task_id": 9910,
+      "data_id": 4134,
+      "target": "target"
+    },
+    {
+      "task_id": 9946,
+      "data_id": 1510,
+      "target": "Class"
+    },
+    {
+      "task_id": 9952,
+      "data_id": 1489,
+      "target": "Class"
+    },
+    {
+      "task_id": 9957,
+      "data_id": 1494,
+      "target": "Class"
+    },
+    {
+      "task_id": 9960,
+      "data_id": 1497,
+      "target": "Class"
+    },
+    {
+      "task_id": 9964,
+      "data_id": 1501,
+      "target": "Class"
+    },
+    {
+      "task_id": 9971,
+      "data_id": 1480,
+      "target": "Class"
+    },
+    {
+      "task_id": 9976,
+      "data_id": 1485,
+      "target": "Class"
+    },
+    {
+      "task_id": 9977,
+      "data_id": 1486,
+      "target": "Class"
+    },
+    {
+      "task_id": 9978,
+      "data_id": 1487,
+      "target": "Class"
+    },
+    {
+      "task_id": 9981,
+      "data_id": 1468,
+      "target": "Class"
+    },
+    {
+      "task_id": 9985,
+      "data_id": 1475,
+      "target": "Class"
+    },
+    {
+      "task_id": 10093,
+      "data_id": 1462,
+      "target": "Class"
+    },
+    {
+      "task_id": 10101,
+      "data_id": 1464,
+      "target": "Class"
+    },
+    {
+      "task_id": 14952,
+      "data_id": 4534,
+      "target": "Result"
+    },
+    {
+      "task_id": 14954,
+      "data_id": 6332,
+      "target": "band_type"
+    },
+    {
+      "task_id": 14965,
+      "data_id": 1461,
+      "target": "Class"
+    },
+    {
+      "task_id": 14969,
+      "data_id": 4538,
+      "target": "Phase"
+    },
+    {
+      "task_id": 14970,
+      "data_id": 1478,
+      "target": "Class"
+    },
+    {
+      "task_id": 125920,
+      "data_id": 23381,
+      "target": "Class"
+    },
+    {
+      "task_id": 125922,
+      "data_id": 40499,
+      "target": "Class"
+    },
+    {
+      "task_id": 146195,
+      "data_id": 40668,
+      "target": "class"
+    },
+    {
+      "task_id": 146800,
+      "data_id": 40966,
+      "target": "class"
+    },
+    {
+      "task_id": 146817,
+      "data_id": 40982,
+      "target": "target"
+    },
+    {
+      "task_id": 146819,
+      "data_id": 40994,
+      "target": "outcome"
+    },
+    {
+      "task_id": 146820,
+      "data_id": 40983,
+      "target": "class"
+    },
+    {
+      "task_id": 146821,
+      "data_id": 40975,
+      "target": "class"
+    },
+    {
+      "task_id": 146822,
+      "data_id": 40984,
+      "target": "class"
+    },
+    {
+      "task_id": 146824,
+      "data_id": 40979,
+      "target": "class"
+    },
+    {
+      "task_id": 146825,
+      "data_id": 40996,
+      "target": "class"
+    },
+    {
+      "task_id": 167119,
+      "data_id": 41027,
+      "target": "class"
+    },
+    {
+      "task_id": 167120,
+      "data_id": 23517,
+      "target": "attribute_21"
+    },
+    {
+      "task_id": 167121,
+      "data_id": 40923,
+      "target": "character"
+    },
+    {
+      "task_id": 167124,
+      "data_id": 40927,
+      "target": "class"
+    },
+    {
+      "task_id": 167125,
+      "data_id": 40978,
+      "target": "class"
+    },
+    {
+      "task_id": 167140,
+      "data_id": 40670,
+      "target": "class"
+    },
+    {
+      "task_id": 167141,
+      "data_id": 40701,
+      "target": "class"
+    }
+  ],
+  "datasets": [
+    {
+      "source": "OpenML",
+      "data_id": 3,
+      "name": "kr-vs-kp",
+      "version": "1",
+      "target": "class",
+      "task_ids": [
+        3
+      ],
+      "task_targets": {
+        "3": "class"
+      },
+      "n_samples": "3196.0",
+      "n_features_including_target": "37.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/3/data.arff",
+      "url": "https://openml.org/data/v1/download/3/kr-vs-kp.arff",
+      "dataset_page": "https://www.openml.org/d/3",
+      "bytes": 489987,
+      "md5": "ad6eb32b7492524d4382a40e23cdbb8e",
+      "sha256": "b22a8a12bd40648400b000bad0545683b8ecd33ac84f2c265dd5c309c832fd69",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 6,
+      "name": "letter",
+      "version": "1",
+      "target": "class",
+      "task_ids": [
+        6
+      ],
+      "task_targets": {
+        "6": "class"
+      },
+      "n_samples": "20000.0",
+      "n_features_including_target": "17.0",
+      "n_classes": "26.0",
+      "path": "datasets/openml/6/data.arff",
+      "url": "https://openml.org/data/v1/download/6/letter.arff",
+      "dataset_page": "https://www.openml.org/d/6",
+      "bytes": 720419,
+      "md5": "9d8a79dccd72f429b67b88387e994db8",
+      "sha256": "a31f2d9ad119a53e182e7371d48981982dbb2b0a5e9f0aa7b73f373857b64e2e",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 11,
+      "name": "balance-scale",
+      "version": "1",
+      "target": "class",
+      "task_ids": [
+        11
+      ],
+      "task_targets": {
+        "11": "class"
+      },
+      "n_samples": "625.0",
+      "n_features_including_target": "5.0",
+      "n_classes": "3.0",
+      "path": "datasets/openml/11/data.arff",
+      "url": "https://openml.org/data/v1/download/11/balance-scale.arff",
+      "dataset_page": "https://www.openml.org/d/11",
+      "bytes": 8724,
+      "md5": "76938608d472f620c170cef9c8c1fa65",
+      "sha256": "87d3943cea423bb376be52b5dfec17f79c63108dddcf40e0a46e5ba7196a5c24",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 12,
+      "name": "mfeat-factors",
+      "version": "1",
+      "target": "class",
+      "task_ids": [
+        12
+      ],
+      "task_targets": {
+        "12": "class"
+      },
+      "n_samples": "2000.0",
+      "n_features_including_target": "217.0",
+      "n_classes": "10.0",
+      "path": "datasets/openml/12/data.arff",
+      "url": "https://openml.org/data/v1/download/12/mfeat-factors.arff",
+      "dataset_page": "https://www.openml.org/d/12",
+      "bytes": 1475655,
+      "md5": "2c55b6bb1ad6eaad86d6e6bc0a1d4e1b",
+      "sha256": "609d8f01dbf3f34a953617cc3586ddbb897d98013eba4ef4a4bf73791205ae5c",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 14,
+      "name": "mfeat-fourier",
+      "version": "1",
+      "target": "class",
+      "task_ids": [
+        14
+      ],
+      "task_targets": {
+        "14": "class"
+      },
+      "n_samples": "2000.0",
+      "n_features_including_target": "77.0",
+      "n_classes": "10.0",
+      "path": "datasets/openml/14/data.arff",
+      "url": "https://openml.org/data/v1/download/14/mfeat-fourier.arff",
+      "dataset_page": "https://www.openml.org/d/14",
+      "bytes": 1680757,
+      "md5": "498da46a7c832efe8914bf52abdfb87b",
+      "sha256": "bc5dd56b0cf2ee0ced33c0cc17d82b855c3eef43e1644b3969e9b44d2b2e3933",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 15,
+      "name": "breast-w",
+      "version": "1",
+      "target": "Class",
+      "task_ids": [
+        15
+      ],
+      "task_targets": {
+        "15": "Class"
+      },
+      "n_samples": "699.0",
+      "n_features_including_target": "10.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/15/data.arff",
+      "url": "https://openml.org/data/v1/download/52350/breast-w.arff",
+      "dataset_page": "https://www.openml.org/d/15",
+      "bytes": 19177,
+      "md5": "88633c065209e7a57323d3d7f2d00546",
+      "sha256": "cb44e7f62f4a962881147264e5f985eacc13256712e7a4b9d1731ced05f3ee9b",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 16,
+      "name": "mfeat-karhunen",
+      "version": "1",
+      "target": "class",
+      "task_ids": [
+        16
+      ],
+      "task_targets": {
+        "16": "class"
+      },
+      "n_samples": "2000.0",
+      "n_features_including_target": "65.0",
+      "n_classes": "10.0",
+      "path": "datasets/openml/16/data.arff",
+      "url": "https://openml.org/data/v1/download/16/mfeat-karhunen.arff",
+      "dataset_page": "https://www.openml.org/d/16",
+      "bytes": 1480772,
+      "md5": "76cd333768169bd895e87f3f90a07d2c",
+      "sha256": "1f9c621a9ee7435e84dfcaf02740e498815b3b626dda54a1d8faa41897c9ea80",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 18,
+      "name": "mfeat-morphological",
+      "version": "1",
+      "target": "class",
+      "task_ids": [
+        18
+      ],
+      "task_targets": {
+        "18": "class"
+      },
+      "n_samples": "2000.0",
+      "n_features_including_target": "7.0",
+      "n_classes": "10.0",
+      "path": "datasets/openml/18/data.arff",
+      "url": "https://openml.org/data/v1/download/18/mfeat-morphological.arff",
+      "dataset_page": "https://www.openml.org/d/18",
+      "bytes": 149465,
+      "md5": "5600bd857927b893e2e4430240b2e74a",
+      "sha256": "0ad5a3afe6ad0a4851d2888980ce099b69c76030801bafab1e0e7e2e284837ea",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 22,
+      "name": "mfeat-zernike",
+      "version": "1",
+      "target": "class",
+      "task_ids": [
+        22
+      ],
+      "task_targets": {
+        "22": "class"
+      },
+      "n_samples": "2000.0",
+      "n_features_including_target": "48.0",
+      "n_classes": "10.0",
+      "path": "datasets/openml/22/data.arff",
+      "url": "https://openml.org/data/v1/download/22/mfeat-zernike.arff",
+      "dataset_page": "https://www.openml.org/d/22",
+      "bytes": 1136136,
+      "md5": "590fe11f6c0eeacd456609f22c4eaf6d",
+      "sha256": "24e10bd4fcec1559b0e9db31a96a3b2cdf0832b2345d00d0c383e459fc6b7db9",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 23,
+      "name": "cmc",
+      "version": "1",
+      "target": "Contraceptive_method_used",
+      "task_ids": [
+        23
+      ],
+      "task_targets": {
+        "23": "Contraceptive_method_used"
+      },
+      "n_samples": "1473.0",
+      "n_features_including_target": "10.0",
+      "n_classes": "3.0",
+      "path": "datasets/openml/23/data.arff",
+      "url": "https://openml.org/data/v1/download/23/cmc.arff",
+      "dataset_page": "https://www.openml.org/d/23",
+      "bytes": 33611,
+      "md5": "3149646ecff276abac3e892d1556655f",
+      "sha256": "9d8694d39e05d9d2963fccbe4f71e2af04c72c13de45f5dcbe775a586f214567",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 28,
+      "name": "optdigits",
+      "version": "1",
+      "target": "class",
+      "task_ids": [
+        28
+      ],
+      "task_targets": {
+        "28": "class"
+      },
+      "n_samples": "5620.0",
+      "n_features_including_target": "65.0",
+      "n_classes": "10.0",
+      "path": "datasets/openml/28/data.arff",
+      "url": "https://openml.org/data/v1/download/28/optdigits.arff",
+      "dataset_page": "https://www.openml.org/d/28",
+      "bytes": 832899,
+      "md5": "d9d357ab8cfb6732853109e472d9cfce",
+      "sha256": "e86f102c957f41c7022b187766b0f9949a54ae8cedc492de1cc29765f060358a",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 29,
+      "name": "credit-approval",
+      "version": "1",
+      "target": "class",
+      "task_ids": [
+        29
+      ],
+      "task_targets": {
+        "29": "class"
+      },
+      "n_samples": "690.0",
+      "n_features_including_target": "16.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/29/data.arff",
+      "url": "https://openml.org/data/v1/download/29/credit-approval.arff",
+      "dataset_page": "https://www.openml.org/d/29",
+      "bytes": 34347,
+      "md5": "a948be968270a823fce432227c1aa36e",
+      "sha256": "ae8e5eadb70e187885ddc6defb7f3e4afa726aa472ac63ebf5e387f0a8467891",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 31,
+      "name": "credit-g",
+      "version": "1",
+      "target": "class",
+      "task_ids": [
+        31
+      ],
+      "task_targets": {
+        "31": "class"
+      },
+      "n_samples": "1000.0",
+      "n_features_including_target": "21.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/31/data.arff",
+      "url": "https://openml.org/data/v1/download/31/credit-g.arff",
+      "dataset_page": "https://www.openml.org/d/31",
+      "bytes": 162291,
+      "md5": "9a475053fed0c26ee95cd4525e50074c",
+      "sha256": "768be84ef749110d5fcac109a6541f2df190e8c6987e1dc432c0a4f29d0642f5",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 32,
+      "name": "pendigits",
+      "version": "1",
+      "target": "class",
+      "task_ids": [
+        32
+      ],
+      "task_targets": {
+        "32": "class"
+      },
+      "n_samples": "10992.0",
+      "n_features_including_target": "17.0",
+      "n_classes": "10.0",
+      "path": "datasets/openml/32/data.arff",
+      "url": "https://openml.org/data/v1/download/32/pendigits.arff",
+      "dataset_page": "https://www.openml.org/d/32",
+      "bytes": 742221,
+      "md5": "6e472ab352f3f62cc4087dc78eda8d3d",
+      "sha256": "5be0ce5f618a248a15e953bb63bd2c6bd99c1b9cdcd59c0a6abf06ae58758bca",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 37,
+      "name": "diabetes",
+      "version": "1",
+      "target": "class",
+      "task_ids": [
+        37
+      ],
+      "task_targets": {
+        "37": "class"
+      },
+      "n_samples": "768.0",
+      "n_features_including_target": "9.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/37/data.arff",
+      "url": "https://openml.org/data/v1/download/37/diabetes.arff",
+      "dataset_page": "https://www.openml.org/d/37",
+      "bytes": 37419,
+      "md5": "3cbaa3e54586aa88cf6aacb4033e4470",
+      "sha256": "4eddd5b2b64679e8888348e306520a393d6a28e1ddc9643cfb76fc5d912d6d40",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 38,
+      "name": "sick",
+      "version": "1",
+      "target": "Class",
+      "task_ids": [
+        3021
+      ],
+      "task_targets": {
+        "3021": "Class"
+      },
+      "n_samples": "3772.0",
+      "n_features_including_target": "30.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/38/data.arff",
+      "url": "https://openml.org/data/v1/download/38/sick.arff",
+      "dataset_page": "https://www.openml.org/d/38",
+      "bytes": 305843,
+      "md5": "ee5cb4b7f41a5f44b0cd234f675ab492",
+      "sha256": "85c39615380ca4c05c17a53c3faad9523924958d1e9bc5af0dcbefc6339e7800",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 44,
+      "name": "spambase",
+      "version": "1",
+      "target": "class",
+      "task_ids": [
+        43
+      ],
+      "task_targets": {
+        "43": "class"
+      },
+      "n_samples": "4601.0",
+      "n_features_including_target": "58.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/44/data.arff",
+      "url": "https://openml.org/data/v1/download/44/spambase.arff",
+      "dataset_page": "https://www.openml.org/d/44",
+      "bytes": 706994,
+      "md5": "d9ace01aeac3461e326a8e1b2d53fd84",
+      "sha256": "f0f6ccd8e8c6b1feeb09c0565ac691d7906cca5373959981512b9934ab4112a6",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 46,
+      "name": "splice",
+      "version": "1",
+      "target": "Class",
+      "task_ids": [
+        45
+      ],
+      "task_targets": {
+        "45": "Class"
+      },
+      "n_samples": "3190.0",
+      "n_features_including_target": "61.0",
+      "n_classes": "3.0",
+      "path": "datasets/openml/46/data.arff",
+      "url": "https://openml.org/data/v1/download/46/splice.arff",
+      "dataset_page": "https://www.openml.org/d/46",
+      "bytes": 524138,
+      "md5": "21a60c8d1b14bbf0f146b4afeda39287",
+      "sha256": "4b22fd2fc0564f0b5af59a5a40ee0dd77476835ba48b717960d85d095be53036",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 50,
+      "name": "tic-tac-toe",
+      "version": "1",
+      "target": "Class",
+      "task_ids": [
+        49
+      ],
+      "task_targets": {
+        "49": "Class"
+      },
+      "n_samples": "958.0",
+      "n_features_including_target": "10.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/50/data.arff",
+      "url": "https://openml.org/data/v1/download/50/tic-tac-toe.arff",
+      "dataset_page": "https://www.openml.org/d/50",
+      "bytes": 29762,
+      "md5": "34b2992c41e5e23c42769817e96305ac",
+      "sha256": "09cb4ceb7d410dc7663a5ae8a4d9da6d82270468bdfa5d73a4161204cbb90133",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 54,
+      "name": "vehicle",
+      "version": "1",
+      "target": "Class",
+      "task_ids": [
+        53
+      ],
+      "task_targets": {
+        "53": "Class"
+      },
+      "n_samples": "846.0",
+      "n_features_including_target": "19.0",
+      "n_classes": "4.0",
+      "path": "datasets/openml/54/data.arff",
+      "url": "https://openml.org/data/v1/download/54/vehicle.arff",
+      "dataset_page": "https://www.openml.org/d/54",
+      "bytes": 63838,
+      "md5": "fbba18157b188f309d772f9ca4e578f5",
+      "sha256": "727ab4eb1bf76c0f01adccea696a07c690b5f1e25e15b3defc68c015360edf36",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 151,
+      "name": "electricity",
+      "version": "1",
+      "target": "class",
+      "task_ids": [
+        219
+      ],
+      "task_targets": {
+        "219": "class"
+      },
+      "n_samples": "45312.0",
+      "n_features_including_target": "9.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/151/data.arff",
+      "url": "https://openml.org/data/v1/download/2419/electricity.arff",
+      "dataset_page": "https://www.openml.org/d/151",
+      "bytes": 3092013,
+      "md5": "8ca97867d960ae029ae3a9ac2c923d34",
+      "sha256": "2d86fbc74c69a5c04bcde0119bce280dd6d8efa0115987edc75b77ccf024d7f2",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 182,
+      "name": "satimage",
+      "version": "1",
+      "target": "class",
+      "task_ids": [
+        2074
+      ],
+      "task_targets": {
+        "2074": "class"
+      },
+      "n_samples": "6430.0",
+      "n_features_including_target": "37.0",
+      "n_classes": "6.0",
+      "path": "datasets/openml/182/data.arff",
+      "url": "https://openml.org/data/v1/download/3619/satimage.arff",
+      "dataset_page": "https://www.openml.org/d/182",
+      "bytes": 2218190,
+      "md5": "72857195d1f6c4c2171c386594f870b2",
+      "sha256": "85a02ca850ecd8a005f746fa4d4dfe543250d8da51ef90590ba9db0f31546850",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 188,
+      "name": "eucalyptus",
+      "version": "1",
+      "target": "Utility",
+      "task_ids": [
+        2079
+      ],
+      "task_targets": {
+        "2079": "Utility"
+      },
+      "n_samples": "736.0",
+      "n_features_including_target": "20.0",
+      "n_classes": "5.0",
+      "path": "datasets/openml/188/data.arff",
+      "url": "https://openml.org/data/v1/download/3625/eucalyptus.arff",
+      "dataset_page": "https://www.openml.org/d/188",
+      "bytes": 78938,
+      "md5": "adaf2938bd76922c010d3d32592bdb80",
+      "sha256": "59a2fe2cb13540ea64a01faba34048209e096bb75a105b9c053950df4f6d678c",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 300,
+      "name": "isolet",
+      "version": "1",
+      "target": "class",
+      "task_ids": [
+        3481
+      ],
+      "task_targets": {
+        "3481": "class"
+      },
+      "n_samples": "7797.0",
+      "n_features_including_target": "618.0",
+      "n_classes": "26.0",
+      "path": "datasets/openml/300/data.arff",
+      "url": "https://openml.org/data/v1/download/52405/isolet.arff",
+      "dataset_page": "https://www.openml.org/d/300",
+      "bytes": 31485310,
+      "md5": "7c00e71486690813d4a60181bcbca7f6",
+      "sha256": "b18b12257017ab9fac7015f93cfefaee0291b28c6bcbdc11520c0ac2aa1a9ee2",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 307,
+      "name": "vowel",
+      "version": "2",
+      "target": "Class",
+      "task_ids": [
+        3022
+      ],
+      "task_targets": {
+        "3022": "Class"
+      },
+      "n_samples": "990.0",
+      "n_features_including_target": "13.0",
+      "n_classes": "11.0",
+      "path": "datasets/openml/307/data.arff",
+      "url": "https://openml.org/data/v1/download/52210/vowel.arff",
+      "dataset_page": "https://www.openml.org/d/307",
+      "bytes": 78659,
+      "md5": "9c82432df30166fc62353fe4f8bb237a",
+      "sha256": "a0526fad8f69a04a9b8844b756046ab0dca5a97954e14b5af08d0c85e74e7e72",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 458,
+      "name": "analcatdata_authorship",
+      "version": "1",
+      "target": "Author",
+      "task_ids": [
+        3549
+      ],
+      "task_targets": {
+        "3549": "Author"
+      },
+      "n_samples": "841.0",
+      "n_features_including_target": "71.0",
+      "n_classes": "4.0",
+      "path": "datasets/openml/458/data.arff",
+      "url": "https://openml.org/data/v1/download/52570/analcatdata_authorship.arff",
+      "dataset_page": "https://www.openml.org/d/458",
+      "bytes": 145060,
+      "md5": "bc8ba9aaf1615e1f0659bd4399a0f151",
+      "sha256": "8674a81705440cfcb458e481300185293c1fe75576c2d86d426b0be8148d4506",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 469,
+      "name": "analcatdata_dmft",
+      "version": "1",
+      "target": "Prevention",
+      "task_ids": [
+        3560
+      ],
+      "task_targets": {
+        "3560": "Prevention"
+      },
+      "n_samples": "797.0",
+      "n_features_including_target": "5.0",
+      "n_classes": "6.0",
+      "path": "datasets/openml/469/data.arff",
+      "url": "https://openml.org/data/v1/download/52581/analcatdata_dmft.arff",
+      "dataset_page": "https://www.openml.org/d/469",
+      "bytes": 23321,
+      "md5": "ad86226880052117a3e95479cf61faf6",
+      "sha256": "d1fce1e52ef3e29c3cb8af6fc8215dd2982f829c0bfcd18a8be39269db4df501",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 554,
+      "name": "mnist_784",
+      "version": "1",
+      "target": "class",
+      "task_ids": [
+        3573
+      ],
+      "task_targets": {
+        "3573": "class"
+      },
+      "n_samples": "70000.0",
+      "n_features_including_target": "785.0",
+      "n_classes": "10.0",
+      "path": "datasets/openml/554/data.arff",
+      "url": "https://openml.org/data/v1/download/52667/mnist_784.arff",
+      "dataset_page": "https://www.openml.org/d/554",
+      "bytes": 127888265,
+      "md5": "0298d579eb1b86163de7723944c7e495",
+      "sha256": "418c0a60d2b4abc95db2e2bbf676f3af93ddaf18f79ba3f640624ab57007fb4b",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 1049,
+      "name": "pc4",
+      "version": "1",
+      "target": "c",
+      "task_ids": [
+        3902
+      ],
+      "task_targets": {
+        "3902": "c"
+      },
+      "n_samples": "1458.0",
+      "n_features_including_target": "38.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/1049/data.arff",
+      "url": "https://openml.org/data/v1/download/53932/pc4.arff",
+      "dataset_page": "https://www.openml.org/d/1049",
+      "bytes": 184294,
+      "md5": "907e332da09127c2b25620051ff7dbd3",
+      "sha256": "a257bbf9d05df9b6a12675e5a74da2b138c59591f24bc3866c68f8abc67624c1",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 1050,
+      "name": "pc3",
+      "version": "1",
+      "target": "c",
+      "task_ids": [
+        3903
+      ],
+      "task_targets": {
+        "3903": "c"
+      },
+      "n_samples": "1563.0",
+      "n_features_including_target": "38.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/1050/data.arff",
+      "url": "https://openml.org/data/v1/download/53933/pc3.arff",
+      "dataset_page": "https://www.openml.org/d/1050",
+      "bytes": 204104,
+      "md5": "a93c30f6c357d3ee74bccb247b10ef68",
+      "sha256": "2ef1d5e4712544e44213a23532cf5fd8e8515ad22fa428b9f3443e4190a8e57e",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 1053,
+      "name": "jm1",
+      "version": "1",
+      "target": "defects",
+      "task_ids": [
+        3904
+      ],
+      "task_targets": {
+        "3904": "defects"
+      },
+      "n_samples": "10885.0",
+      "n_features_including_target": "22.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/1053/data.arff",
+      "url": "https://openml.org/data/v1/download/53936/jm1.arff",
+      "dataset_page": "https://www.openml.org/d/1053",
+      "bytes": 861589,
+      "md5": "0c19aefce52ccb955d0de57e4c0fe8bf",
+      "sha256": "8f3795e84e8755f1b21b4820c9f3286e60843d3f0a9751c595e0c47e786a7b52",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 1063,
+      "name": "kc2",
+      "version": "1",
+      "target": "problems",
+      "task_ids": [
+        3913
+      ],
+      "task_targets": {
+        "3913": "problems"
+      },
+      "n_samples": "522.0",
+      "n_features_including_target": "22.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/1063/data.arff",
+      "url": "https://openml.org/data/v1/download/53946/kc2.arff",
+      "dataset_page": "https://www.openml.org/d/1063",
+      "bytes": 55315,
+      "md5": "99e1aabb687c9bc20225f2899746832f",
+      "sha256": "832b27ed0b34faddd8d4b3c23cdc65e5118bd7694f016b449f3d0b70c8575fd5",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 1067,
+      "name": "kc1",
+      "version": "1",
+      "target": "defects",
+      "task_ids": [
+        3917
+      ],
+      "task_targets": {
+        "3917": "defects"
+      },
+      "n_samples": "2109.0",
+      "n_features_including_target": "22.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/1067/data.arff",
+      "url": "https://openml.org/data/v1/download/53950/kc1.arff",
+      "dataset_page": "https://www.openml.org/d/1067",
+      "bytes": 167423,
+      "md5": "bcc004464934075ecaf54d84e45c427a",
+      "sha256": "fe0ea9ab3977bf3d2411dc72eefed2462ef4bf750a77668bdcf2acbb351c521d",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 1068,
+      "name": "pc1",
+      "version": "1",
+      "target": "defects",
+      "task_ids": [
+        3918
+      ],
+      "task_targets": {
+        "3918": "defects"
+      },
+      "n_samples": "1109.0",
+      "n_features_including_target": "22.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/1068/data.arff",
+      "url": "https://openml.org/data/v1/download/53951/pc1.arff",
+      "dataset_page": "https://www.openml.org/d/1068",
+      "bytes": 105904,
+      "md5": "32f17b71c893473d8e0645d268796794",
+      "sha256": "a22470def91454aa442e54104e2856c53725e8c9108bdfaac867504982483f97",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 1461,
+      "name": "bank-marketing",
+      "version": "1",
+      "target": "Class",
+      "task_ids": [
+        14965
+      ],
+      "task_targets": {
+        "14965": "Class"
+      },
+      "n_samples": "45211.0",
+      "n_features_including_target": "17.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/1461/data.arff",
+      "url": "https://openml.org/data/v1/download/1586218/bank-marketing.arff",
+      "dataset_page": "https://www.openml.org/d/1461",
+      "bytes": 3660226,
+      "md5": "b29d2eb78e508569fd41172c97bda00e",
+      "sha256": "7381f5eec0cfcd20b70e70988ead1cff758fa1e9402e1f800ee8a4b59529e4b2",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 1462,
+      "name": "banknote-authentication",
+      "version": "1",
+      "target": "Class",
+      "task_ids": [
+        10093
+      ],
+      "task_targets": {
+        "10093": "Class"
+      },
+      "n_samples": "1372.0",
+      "n_features_including_target": "5.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/1462/data.arff",
+      "url": "https://openml.org/data/v1/download/1586223/banknote-authentication.arff",
+      "dataset_page": "https://www.openml.org/d/1462",
+      "bytes": 46233,
+      "md5": "baa2dc5b745775a943ebeb9c276401f8",
+      "sha256": "ba23e986caffafbdce29c651278bb0455cdae5c2274e86afe4716c47a4fb278d",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 1464,
+      "name": "blood-transfusion-service-center",
+      "version": "1",
+      "target": "Class",
+      "task_ids": [
+        10101
+      ],
+      "task_targets": {
+        "10101": "Class"
+      },
+      "n_samples": "748.0",
+      "n_features_including_target": "5.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/1464/data.arff",
+      "url": "https://openml.org/data/v1/download/1586225/blood-transfusion-service-center.arff",
+      "dataset_page": "https://www.openml.org/d/1464",
+      "bytes": 14143,
+      "md5": "c3242468edab8c2e7a907674122dc851",
+      "sha256": "ee1304cac4a650ac31afe7395a100536a165f935bbe718a4643757c1a842316a",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 1468,
+      "name": "cnae-9",
+      "version": "1",
+      "target": "Class",
+      "task_ids": [
+        9981
+      ],
+      "task_targets": {
+        "9981": "Class"
+      },
+      "n_samples": "1080.0",
+      "n_features_including_target": "857.0",
+      "n_classes": "9.0",
+      "path": "datasets/openml/1468/data.arff",
+      "url": "https://openml.org/data/v1/download/1586233/cnae-9.arff",
+      "dataset_page": "https://www.openml.org/d/1468",
+      "bytes": 1871624,
+      "md5": "76e93d20cebbeb462d01358a94a464e2",
+      "sha256": "5bff41d9dc6ab5a11059d4c9fbb09564739d2f98f836b6b90005ab8c7e45b420",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 1475,
+      "name": "first-order-theorem-proving",
+      "version": "1",
+      "target": "Class",
+      "task_ids": [
+        9985
+      ],
+      "task_targets": {
+        "9985": "Class"
+      },
+      "n_samples": "6118.0",
+      "n_features_including_target": "52.0",
+      "n_classes": "6.0",
+      "path": "datasets/openml/1475/data.arff",
+      "url": "https://openml.org/data/v1/download/1587932/first-order-theorem-proving.arff",
+      "dataset_page": "https://www.openml.org/d/1475",
+      "bytes": 2685554,
+      "md5": "18085f8fa7a64f3870327ae4d9ff4123",
+      "sha256": "8ada14230e4df0a3eb12aafd9af2bff99ee83bbb539c97d4fef169d981ca8c51",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 1478,
+      "name": "har",
+      "version": "1",
+      "target": "Class",
+      "task_ids": [
+        14970
+      ],
+      "task_targets": {
+        "14970": "Class"
+      },
+      "n_samples": "10299.0",
+      "n_features_including_target": "562.0",
+      "n_classes": "6.0",
+      "path": "datasets/openml/1478/data.arff",
+      "url": "https://openml.org/data/v1/download/1589271/har.arff",
+      "dataset_page": "https://www.openml.org/d/1478",
+      "bytes": 55364318,
+      "md5": "7b1e71116a88aa1d88b43e697f7c67ee",
+      "sha256": "16e55052cbf8a3f9d7bc769501e4cb1c7909f50fd3947b8457f5a8c1f75fef4b",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 1480,
+      "name": "ilpd",
+      "version": "1",
+      "target": "Class",
+      "task_ids": [
+        9971
+      ],
+      "task_targets": {
+        "9971": "Class"
+      },
+      "n_samples": "583.0",
+      "n_features_including_target": "11.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/1480/data.arff",
+      "url": "https://openml.org/data/v1/download/1590565/ilpd.arff",
+      "dataset_page": "https://www.openml.org/d/1480",
+      "bytes": 23485,
+      "md5": "155295549a459387fb71312caf1b8360",
+      "sha256": "62b65e434ad612e1fa4cbd34888811f5f89d39e3f2744de5bd2a6a77b9926ddd",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 1485,
+      "name": "madelon",
+      "version": "1",
+      "target": "Class",
+      "task_ids": [
+        9976
+      ],
+      "task_targets": {
+        "9976": "Class"
+      },
+      "n_samples": "2600.0",
+      "n_features_including_target": "501.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/1485/data.arff",
+      "url": "https://openml.org/data/v1/download/1590986/madelon.arff",
+      "dataset_page": "https://www.openml.org/d/1485",
+      "bytes": 5217140,
+      "md5": "9a4a0c7fa94e6f824962b4c6fbd1812c",
+      "sha256": "ac33b79e8849b0e2e0417c62c50a421237b3dd522c2b344f8da3c0f72a80ad7c",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 1486,
+      "name": "nomao",
+      "version": "1",
+      "target": "Class",
+      "task_ids": [
+        9977
+      ],
+      "task_targets": {
+        "9977": "Class"
+      },
+      "n_samples": "34465.0",
+      "n_features_including_target": "119.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/1486/data.arff",
+      "url": "https://openml.org/data/v1/download/1592278/nomao.arff",
+      "dataset_page": "https://www.openml.org/d/1486",
+      "bytes": 20200787,
+      "md5": "8fc1ac73fbe5236892e166f9f24d7221",
+      "sha256": "94b4e6229e434d04fb61f081e547c95ec0bfa99e9ea9e880acd5276d13b972e6",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 1487,
+      "name": "ozone-level-8hr",
+      "version": "1",
+      "target": "Class",
+      "task_ids": [
+        9978
+      ],
+      "task_targets": {
+        "9978": "Class"
+      },
+      "n_samples": "2534.0",
+      "n_features_including_target": "73.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/1487/data.arff",
+      "url": "https://openml.org/data/v1/download/1592279/ozone-level-8hr.arff",
+      "dataset_page": "https://www.openml.org/d/1487",
+      "bytes": 901788,
+      "md5": "6e6b7aeb382e30ae79149e4e5845cf2d",
+      "sha256": "2d5cd15a541f72a46ececf2332e611944752cce78a79d1a3311bec8fbb51d10e",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 1489,
+      "name": "phoneme",
+      "version": "1",
+      "target": "Class",
+      "task_ids": [
+        9952
+      ],
+      "task_targets": {
+        "9952": "Class"
+      },
+      "n_samples": "5404.0",
+      "n_features_including_target": "6.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/1489/data.arff",
+      "url": "https://openml.org/data/v1/download/1592281/phoneme.arff",
+      "dataset_page": "https://www.openml.org/d/1489",
+      "bytes": 267467,
+      "md5": "902ff27649dbfb512f3fb01fc05c6b24",
+      "sha256": "8dcd1c5236cea66cdc4e75cb84fbb4da7a4b1e8b1fe5ad5cd3fd825a1ae4c48b",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 1494,
+      "name": "qsar-biodeg",
+      "version": "1",
+      "target": "Class",
+      "task_ids": [
+        9957
+      ],
+      "task_targets": {
+        "9957": "Class"
+      },
+      "n_samples": "1055.0",
+      "n_features_including_target": "42.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/1494/data.arff",
+      "url": "https://openml.org/data/v1/download/1592286/qsar-biodeg.arff",
+      "dataset_page": "https://www.openml.org/d/1494",
+      "bytes": 154166,
+      "md5": "a2c189cd65511103fa540d7186155c24",
+      "sha256": "959bdf9d436405525d63b01c85d8d5f6f9d5f8ff90f9b1d163ef8b5d7255722c",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 1497,
+      "name": "wall-robot-navigation",
+      "version": "1",
+      "target": "Class",
+      "task_ids": [
+        9960
+      ],
+      "task_targets": {
+        "9960": "Class"
+      },
+      "n_samples": "5456.0",
+      "n_features_including_target": "25.0",
+      "n_classes": "4.0",
+      "path": "datasets/openml/1497/data.arff",
+      "url": "https://openml.org/data/v1/download/1592289/wall-robot-navigation.arff",
+      "dataset_page": "https://www.openml.org/d/1497",
+      "bytes": 712551,
+      "md5": "05d4fd7921f662a911dc41eafb5a5183",
+      "sha256": "a7facd7720353055e1ef0af024448e002c551d0fd5defe0fc651661b7c187b3b",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 1501,
+      "name": "semeion",
+      "version": "1",
+      "target": "Class",
+      "task_ids": [
+        9964
+      ],
+      "task_targets": {
+        "9964": "Class"
+      },
+      "n_samples": "1593.0",
+      "n_features_including_target": "257.0",
+      "n_classes": "10.0",
+      "path": "datasets/openml/1501/data.arff",
+      "url": "https://openml.org/data/v1/download/1592293/semeion.arff",
+      "dataset_page": "https://www.openml.org/d/1501",
+      "bytes": 825064,
+      "md5": "0fb35a1d7db2f76c8587f9125abcf048",
+      "sha256": "3a0bfdb44b8a11647d9ada08ceadac8523b220d880aff266d7321e605576246e",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 1510,
+      "name": "wdbc",
+      "version": "1",
+      "target": "Class",
+      "task_ids": [
+        9946
+      ],
+      "task_targets": {
+        "9946": "Class"
+      },
+      "n_samples": "569.0",
+      "n_features_including_target": "31.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/1510/data.arff",
+      "url": "https://openml.org/data/v1/download/1592318/wdbc.arff",
+      "dataset_page": "https://www.openml.org/d/1510",
+      "bytes": 120617,
+      "md5": "7aa183d3657e364911ced0cbd6b272bd",
+      "sha256": "e850cb4cc32dacf29d3fa639d0029cb45582d4838a62322e7b3fbac1b8452f1d",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 1590,
+      "name": "adult",
+      "version": "2",
+      "target": "class",
+      "task_ids": [
+        7592
+      ],
+      "task_targets": {
+        "7592": "class"
+      },
+      "n_samples": "48842.0",
+      "n_features_including_target": "15.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/1590/data.arff",
+      "url": "https://openml.org/data/v1/download/1595261/adult.arff",
+      "dataset_page": "https://www.openml.org/d/1590",
+      "bytes": 5962724,
+      "md5": "bb6510925e5d4b23d136715febb2cdf5",
+      "sha256": "77aa1703717a29f0b5642e94c3ba1defd2486f0b34d4d8eccc1b37a5f7d226b0",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 4134,
+      "name": "Bioresponse",
+      "version": "1",
+      "target": "target",
+      "task_ids": [
+        9910
+      ],
+      "task_targets": {
+        "9910": "target"
+      },
+      "n_samples": "3751.0",
+      "n_features_including_target": "1777.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/4134/data.arff",
+      "url": "https://openml.org/data/v1/download/1681097/Bioresponse.arff",
+      "dataset_page": "https://www.openml.org/d/4134",
+      "bytes": 30223214,
+      "md5": "f34816f743ec2f535dd92b8e5e01bb59",
+      "sha256": "b8fbe587f40c8f48d1f30003b0b40f085cd32997f7167898228178c5a0919d92",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 4534,
+      "name": "PhishingWebsites",
+      "version": "1",
+      "target": "Result",
+      "task_ids": [
+        14952
+      ],
+      "task_targets": {
+        "14952": "Result"
+      },
+      "n_samples": "11055.0",
+      "n_features_including_target": "31.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/4534/data.arff",
+      "url": "https://openml.org/data/v1/download/1798106/PhishingWebsites.arff",
+      "dataset_page": "https://www.openml.org/d/4534",
+      "bytes": 800920,
+      "md5": "fa52215c3e8caba4b765afa33bc92657",
+      "sha256": "3bcf93b1612306537ee2737751f1bac185b2a77886ab376644c3bf0c7f7cb3e6",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 4538,
+      "name": "GesturePhaseSegmentationProcessed",
+      "version": "1",
+      "target": "Phase",
+      "task_ids": [
+        14969
+      ],
+      "task_targets": {
+        "14969": "Phase"
+      },
+      "n_samples": "9873.0",
+      "n_features_including_target": "33.0",
+      "n_classes": "5.0",
+      "path": "datasets/openml/4538/data.arff",
+      "url": "https://openml.org/data/v1/download/1798765/GesturePhaseSegmentationProcessed.arff",
+      "dataset_page": "https://www.openml.org/d/4538",
+      "bytes": 3506053,
+      "md5": "31a6e4f8cdae2b8141c1f754e0366007",
+      "sha256": "939a5a0dda808213908be1f2385fc1bbb13e9df68ca7d64d1466f2da3f9824e2",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 6332,
+      "name": "cylinder-bands",
+      "version": "2",
+      "target": "band_type",
+      "task_ids": [
+        14954
+      ],
+      "task_targets": {
+        "14954": "band_type"
+      },
+      "n_samples": "540.0",
+      "n_features_including_target": "40.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/6332/data.arff",
+      "url": "https://openml.org/data/v1/download/1854224/cylinder-bands.arff",
+      "dataset_page": "https://www.openml.org/d/6332",
+      "bytes": 113973,
+      "md5": "59ec3d17d1fb9fa79c3108a7a5a9bc5e",
+      "sha256": "6e792f09b2d59d0500a2ba9a5975b31b5eef9534b98f5bf87ab8047452e4c45e",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 23381,
+      "name": "dresses-sales",
+      "version": "2",
+      "target": "Class",
+      "task_ids": [
+        125920
+      ],
+      "task_targets": {
+        "125920": "Class"
+      },
+      "n_samples": "500.0",
+      "n_features_including_target": "13.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/23381/data.arff",
+      "url": "https://openml.org/data/v1/download/1910507/dresses-sales.arff",
+      "dataset_page": "https://www.openml.org/d/23381",
+      "bytes": 37842,
+      "md5": "996f7aacb2eab289cc1a968e263f5281",
+      "sha256": "44057bb677eb4a144d01816262fc164f923a46fdda019a026e83e0c44b58ee95",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 23517,
+      "name": "numerai28.6",
+      "version": "2",
+      "target": "attribute_21",
+      "task_ids": [
+        167120
+      ],
+      "task_targets": {
+        "167120": "attribute_21"
+      },
+      "n_samples": "96320.0",
+      "n_features_including_target": "22.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/23517/data.arff",
+      "url": "https://openml.org/data/v1/download/2160285/numerai28.6.arff",
+      "dataset_page": "https://www.openml.org/d/23517",
+      "bytes": 36585642,
+      "md5": "2a24bac4b82d3455436f6bcc328946a3",
+      "sha256": "df837470119d913b9291342efe4b19abcb302c80bb86b5e372ededc4591b9d14",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 40499,
+      "name": "texture",
+      "version": "1",
+      "target": "Class",
+      "task_ids": [
+        125922
+      ],
+      "task_targets": {
+        "125922": "Class"
+      },
+      "n_samples": "5500.0",
+      "n_features_including_target": "41.0",
+      "n_classes": "11.0",
+      "path": "datasets/openml/40499/data.arff",
+      "url": "https://openml.org/data/v1/download/4535764/texture.arff",
+      "dataset_page": "https://www.openml.org/d/40499",
+      "bytes": 1524277,
+      "md5": "47abf0594dbe574a3b04347e89e88a7a",
+      "sha256": "9143690415c61a8d9c33ededf947126fa71cced8f91d50642f06621f84e3e9bd",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 40668,
+      "name": "connect-4",
+      "version": "2",
+      "target": "class",
+      "task_ids": [
+        146195
+      ],
+      "task_targets": {
+        "146195": "class"
+      },
+      "n_samples": "67557.0",
+      "n_features_including_target": "43.0",
+      "n_classes": "3.0",
+      "path": "datasets/openml/40668/data.arff",
+      "url": "https://openml.org/data/v1/download/4965243/connect-4.arff",
+      "dataset_page": "https://www.openml.org/d/40668",
+      "bytes": 5811167,
+      "md5": "1e84a44f5994bc14039544917cca265e",
+      "sha256": "430cc660591a281550b4270886776a7c0a7f8047bbdbbcc6ee428f223369e219",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 40670,
+      "name": "dna",
+      "version": "1",
+      "target": "class",
+      "task_ids": [
+        167140
+      ],
+      "task_targets": {
+        "167140": "class"
+      },
+      "n_samples": "3186.0",
+      "n_features_including_target": "181.0",
+      "n_classes": "3.0",
+      "path": "datasets/openml/40670/data.arff",
+      "url": "https://openml.org/data/v1/download/4965245/dna.arff",
+      "dataset_page": "https://www.openml.org/d/40670",
+      "bytes": 1157517,
+      "md5": "b17662de56a4f897f9b89514ebf56aa8",
+      "sha256": "bcd958ef5021e769e73dce7e629878a56338213a18bc108fef638c78b5b6941c",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 40701,
+      "name": "churn",
+      "version": "1",
+      "target": "class",
+      "task_ids": [
+        167141
+      ],
+      "task_targets": {
+        "167141": "class"
+      },
+      "n_samples": "5000.0",
+      "n_features_including_target": "21.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/40701/data.arff",
+      "url": "https://openml.org/data/v1/download/4965302/churn.arff",
+      "dataset_page": "https://www.openml.org/d/40701",
+      "bytes": 412293,
+      "md5": "607c0c779ce118bcd68b7668b01582c2",
+      "sha256": "6245b866e90138c5cdda040d2295c12c03fce552e881043ad0f6eed5feb63335",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 40923,
+      "name": "Devnagari-Script",
+      "version": "1",
+      "target": "character",
+      "task_ids": [
+        167121
+      ],
+      "task_targets": {
+        "167121": "character"
+      },
+      "n_samples": "92000.0",
+      "n_features_including_target": "1025.0",
+      "n_classes": "46.0",
+      "path": "datasets/openml/40923/data.arff",
+      "url": "https://openml.org/data/v1/download/16789311/Devnagari-Script.arff",
+      "dataset_page": "https://www.openml.org/d/40923",
+      "bytes": 246543075,
+      "md5": "38908e5675e2c8dc7ae72cd39dbe037d",
+      "sha256": "510272ec12dd3e0149e6da8a7ef41deff409517a5dbda33a11fdfd112ab0e007",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 40927,
+      "name": "CIFAR_10",
+      "version": "1",
+      "target": "class",
+      "task_ids": [
+        167124
+      ],
+      "task_targets": {
+        "167124": "class"
+      },
+      "n_samples": "60000.0",
+      "n_features_including_target": "3073.0",
+      "n_classes": "10.0",
+      "path": "datasets/openml/40927/data.arff",
+      "url": "https://openml.org/data/v1/download/16797613/CIFAR_10.arff",
+      "dataset_page": "https://www.openml.org/d/40927",
+      "bytes": 659335052,
+      "md5": "556e01684912de400da7557c57155b97",
+      "sha256": "d28aa6ec1ac50109b54d58c45a4d31be6f9c406b36af81733e09bf9a55b73961",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 40966,
+      "name": "MiceProtein",
+      "version": "4",
+      "target": "class",
+      "task_ids": [
+        146800
+      ],
+      "task_targets": {
+        "146800": "class"
+      },
+      "n_samples": "1080.0",
+      "n_features_including_target": "82.0",
+      "n_classes": "8.0",
+      "path": "datasets/openml/40966/data.arff",
+      "url": "https://openml.org/data/v1/download/17928620/MiceProtein.arff",
+      "dataset_page": "https://www.openml.org/d/40966",
+      "bytes": 1034699,
+      "md5": "3c479a6885bfa0438971388283a1ce32",
+      "sha256": "f48ced98ecfe8ff056d8ea3507e067258c82f29199a1af2261b516010827cc4d",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 40975,
+      "name": "car",
+      "version": "3",
+      "target": "class",
+      "task_ids": [
+        146821
+      ],
+      "task_targets": {
+        "146821": "class"
+      },
+      "n_samples": "1728.0",
+      "n_features_including_target": "7.0",
+      "n_classes": "4.0",
+      "path": "datasets/openml/40975/data.arff",
+      "url": "https://openml.org/data/v1/download/18116966/car.arff",
+      "dataset_page": "https://www.openml.org/d/40975",
+      "bytes": 76395,
+      "md5": "baf70f94f550c2ba489422bb742c54ae",
+      "sha256": "0a9d54851efdfd38878c900ca46d959e911d3ef118ab7999c4eae8ff62eb2ba4",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 40978,
+      "name": "Internet-Advertisements",
+      "version": "2",
+      "target": "class",
+      "task_ids": [
+        167125
+      ],
+      "task_targets": {
+        "167125": "class"
+      },
+      "n_samples": "3279.0",
+      "n_features_including_target": "1559.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/40978/data.arff",
+      "url": "https://openml.org/data/v1/download/18140371/Internet-Advertisements.arff",
+      "dataset_page": "https://www.openml.org/d/40978",
+      "bytes": 20513635,
+      "md5": "4f8829d20c886c86de4bc06c4eeb5cc6",
+      "sha256": "853b895fb12183ee665de29559d8aab1dc77abcf24602e4c3132b23b035b9a09",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 40979,
+      "name": "mfeat-pixel",
+      "version": "3",
+      "target": "class",
+      "task_ids": [
+        146824
+      ],
+      "task_targets": {
+        "146824": "class"
+      },
+      "n_samples": "2000.0",
+      "n_features_including_target": "241.0",
+      "n_classes": "10.0",
+      "path": "datasets/openml/40979/data.arff",
+      "url": "https://openml.org/data/v1/download/18142224/mfeat-pixel.arff",
+      "dataset_page": "https://www.openml.org/d/40979",
+      "bytes": 974896,
+      "md5": "4dc9be71811b6d67afdd6961edb1883d",
+      "sha256": "ae523df64623b01b98a9be1e32b61b5eb870f9d76c92a33617fa3ceacf32620a",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 40982,
+      "name": "steel-plates-fault",
+      "version": "3",
+      "target": "target",
+      "task_ids": [
+        146817
+      ],
+      "task_targets": {
+        "146817": "target"
+      },
+      "n_samples": "1941.0",
+      "n_features_including_target": "28.0",
+      "n_classes": "7.0",
+      "path": "datasets/openml/40982/data.arff",
+      "url": "https://openml.org/data/v1/download/18151921/steel-plates-fault.arff",
+      "dataset_page": "https://www.openml.org/d/40982",
+      "bytes": 294160,
+      "md5": "7ccdabeb01749cce9fa3b1d4a702fb8c",
+      "sha256": "635644c094456648c14501b2b565df6eb4bf436f63145ce7bf0421ee2b7f9531",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 40983,
+      "name": "wilt",
+      "version": "2",
+      "target": "class",
+      "task_ids": [
+        146820
+      ],
+      "task_targets": {
+        "146820": "class"
+      },
+      "n_samples": "4839.0",
+      "n_features_including_target": "6.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/40983/data.arff",
+      "url": "https://openml.org/data/v1/download/18151926/wilt.arff",
+      "dataset_page": "https://www.openml.org/d/40983",
+      "bytes": 256523,
+      "md5": "aa7c0aaf3fd671f06bbf6a68be4754f7",
+      "sha256": "e29d2b9c08fbd21fe7104df37f16eed8fd0d3a9c782cbb8efada0cf7ebb8d6bb",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 40984,
+      "name": "segment",
+      "version": "3",
+      "target": "class",
+      "task_ids": [
+        146822
+      ],
+      "task_targets": {
+        "146822": "class"
+      },
+      "n_samples": "2310.0",
+      "n_features_including_target": "20.0",
+      "n_classes": "7.0",
+      "path": "datasets/openml/40984/data.arff",
+      "url": "https://openml.org/data/v1/download/18151937/segment.arff",
+      "dataset_page": "https://www.openml.org/d/40984",
+      "bytes": 307693,
+      "md5": "dc39e654f66a5a4007012e74ef3f1435",
+      "sha256": "b76c6dd73f9fdbf0cbc9cf76faacd65847bd7dc16a79894cc0a554dbf9210297",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 40994,
+      "name": "climate-model-simulation-crashes",
+      "version": "4",
+      "target": "outcome",
+      "task_ids": [
+        146819
+      ],
+      "task_targets": {
+        "146819": "outcome"
+      },
+      "n_samples": "540.0",
+      "n_features_including_target": "21.0",
+      "n_classes": "2.0",
+      "path": "datasets/openml/40994/data.arff",
+      "url": "https://openml.org/data/v1/download/18237248/climate-model-simulation-crashes.arff",
+      "dataset_page": "https://www.openml.org/d/40994",
+      "bytes": 180762,
+      "md5": "f7c55d9a11782a5ff980cee371787edd",
+      "sha256": "5be0901079f4d3317631ad9e955cd5e45d5eb8c753565b197e49e461524085b8",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 40996,
+      "name": "Fashion-MNIST",
+      "version": "1",
+      "target": "class",
+      "task_ids": [
+        146825
+      ],
+      "task_targets": {
+        "146825": "class"
+      },
+      "n_samples": "70000.0",
+      "n_features_including_target": "785.0",
+      "n_classes": "10.0",
+      "path": "datasets/openml/40996/data.arff",
+      "url": "https://openml.org/data/v1/download/18238735/Fashion-MNIST.arff",
+      "dataset_page": "https://www.openml.org/d/40996",
+      "bytes": 155225241,
+      "md5": "cdfc9c58cb9fe86ffaa76af247ae2ef2",
+      "sha256": "eec7a5978c3b7fb8ddd5aa4e12974e86a54337e69a21035f069f1ed4b992a1f7",
+      "status": "downloaded"
+    },
+    {
+      "source": "OpenML",
+      "data_id": 41027,
+      "name": "jungle_chess_2pcs_raw_endgame_complete",
+      "version": "1",
+      "target": "class",
+      "task_ids": [
+        167119
+      ],
+      "task_targets": {
+        "167119": "class"
+      },
+      "n_samples": "44819.0",
+      "n_features_including_target": "7.0",
+      "n_classes": "3.0",
+      "path": "datasets/openml/41027/data.arff",
+      "url": "https://openml.org/data/v1/download/18631418/jungle_chess_2pcs_raw_endgame_complete.arff",
+      "dataset_page": "https://www.openml.org/d/41027",
+      "bytes": 627769,
+      "md5": "25ca110c24c9dc3ffdcb5c2453382778",
+      "sha256": "647f9cded1b34558bd4587106bfabcb908e706194e78d3014fea6d594e909d75",
+      "status": "downloaded"
+    },
+    {
+      "source": "scikit-learn / RCV1-v2",
+      "name": "rcv1",
+      "n_samples": 804414,
+      "n_features": 47236,
+      "n_labels": 103,
+      "nnz_X": 60915113,
+      "nnz_y": 2606875,
+      "multilabel": true,
+      "format": "CSR",
+      "official_train_samples": 23149,
+      "official_test_samples": 781265,
+      "path": "datasets/large/rcv1",
+      "files": [
+        {
+          "name": "X.npz",
+          "bytes": 554396451,
+          "sha256": "0123d036dd58b36a022d89adfa32bd4ed42274dd7ad3c81e4f0f82dcc9d42def"
+        },
+        {
+          "name": "y.npz",
+          "bytes": 2546088,
+          "sha256": "7f54fdcf0e101fe385f632eba875120e748f1c67a714842db8f74f34ea54093e"
+        },
+        {
+          "name": "sample_ids.npy",
+          "bytes": 3217784,
+          "sha256": "054a8f245695c1246e3b32f9b1df6dfd76e7bd0a919e7a8e1666bdcb49c0f6bd"
+        },
+        {
+          "name": "target_names.npy",
+          "bytes": 2188,
+          "sha256": "3912c56185c78fe3054713349a33368eba234702b11b9db39c61b8be650e7859"
+        }
+      ],
+      "status": "downloaded"
+    },
+    {
+      "source": "scikit-learn / UCI",
+      "name": "covertype",
+      "n_samples": 581012,
+      "n_features": 54,
+      "n_classes": 7,
+      "path": "datasets/large/covertype/data.npz",
+      "bytes": 15754523,
+      "sha256": "957b169e11e2d465d64573b3376573831ec71aa8ac71e293a6030c548966316e",
+      "status": "downloaded"
+    }
+  ],
+  "failures": [],
+  "official_task_ids": [
+    3,
+    6,
+    11,
+    12,
+    14,
+    15,
+    16,
+    18,
+    22,
+    23,
+    28,
+    29,
+    31,
+    32,
+    37,
+    43,
+    45,
+    49,
+    53,
+    219,
+    2074,
+    2079,
+    3021,
+    3022,
+    3481,
+    3549,
+    3560,
+    3573,
+    3902,
+    3903,
+    3904,
+    3913,
+    3917,
+    3918,
+    7592,
+    9910,
+    9946,
+    9952,
+    9957,
+    9960,
+    9964,
+    9971,
+    9976,
+    9977,
+    9978,
+    9981,
+    9985,
+    10093,
+    10101,
+    14952,
+    14954,
+    14965,
+    14969,
+    14970,
+    125920,
+    125922,
+    146195,
+    146800,
+    146817,
+    146819,
+    146820,
+    146821,
+    146822,
+    146824,
+    146825,
+    167119,
+    167120,
+    167121,
+    167124,
+    167125,
+    167140,
+    167141
+  ],
+  "resolved_cc18_data_ids": [
+    3,
+    6,
+    11,
+    12,
+    14,
+    15,
+    16,
+    18,
+    22,
+    23,
+    28,
+    29,
+    31,
+    32,
+    37,
+    38,
+    44,
+    46,
+    50,
+    54,
+    151,
+    182,
+    188,
+    300,
+    307,
+    458,
+    469,
+    554,
+    1049,
+    1050,
+    1053,
+    1063,
+    1067,
+    1068,
+    1461,
+    1462,
+    1464,
+    1468,
+    1475,
+    1478,
+    1480,
+    1485,
+    1486,
+    1487,
+    1489,
+    1494,
+    1497,
+    1501,
+    1510,
+    1590,
+    4134,
+    4534,
+    4538,
+    6332,
+    23381,
+    23517,
+    40499,
+    40668,
+    40670,
+    40701,
+    40923,
+    40927,
+    40966,
+    40975,
+    40978,
+    40979,
+    40982,
+    40983,
+    40984,
+    40994,
+    40996,
+    41027
+  ]
+}

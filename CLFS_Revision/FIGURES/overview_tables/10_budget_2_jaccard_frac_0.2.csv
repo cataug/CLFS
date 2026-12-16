@@ -1,0 +1,15 @@
+x,method,mean,lo,hi,datasets,matched_runs,metric,band,method_name
+64.0,nystrom,0.965985552115583,0.8979566563467494,1.0,5,10,jaccard_frac_0.2,dataset bootstrap 95%,Nyström
+64.0,nys_diag,0.9692436974789918,0.9077310924369748,1.0,5,10,jaccard_frac_0.2,dataset bootstrap 95%,Nyström-Diag
+64.0,nys_cone,0.8110019392372333,0.636289592760181,0.9681447963800907,5,10,jaccard_frac_0.2,dataset bootstrap 95%,Nyström-Cone
+64.0,v4_score,0.8583421497617303,0.7083597826185244,1.0,5,10,jaccard_frac_0.2,dataset bootstrap 95%,CLFS-Score
+64.0,v5_rank,0.7999952491804836,0.6285666777519122,0.9714285714285715,5,10,jaccard_frac_0.2,dataset bootstrap 95%,CLFS-Rank
+64.0,v5_hybrid,0.6571588188347965,0.47619047619047616,0.8428571428571429,5,10,jaccard_frac_0.2,dataset bootstrap 95%,CLFS-Cone
+64.0,v5_adaptive,0.7640692640692641,0.5545454545454545,0.9545454545454545,5,10,jaccard_frac_0.2,dataset bootstrap 95%,CLFS-Allocate
+128.0,nystrom,0.8775400659458631,0.6553178437236409,1.0,6,12,jaccard_frac_0.2,dataset bootstrap 95%,Nyström
+128.0,nys_diag,0.8765432098765432,0.654320987654321,1.0,6,12,jaccard_frac_0.2,dataset bootstrap 95%,Nyström-Diag
+128.0,nys_cone,0.7079193014152363,0.48569707919301414,0.9023637458596809,6,12,jaccard_frac_0.2,dataset bootstrap 95%,Nyström-Cone
+128.0,v4_score,0.8229519176536942,0.6910779751833052,0.9444444444444445,6,12,jaccard_frac_0.2,dataset bootstrap 95%,CLFS-Score
+128.0,v5_rank,0.7734272417518491,0.6262195628687776,0.9166666666666666,6,12,jaccard_frac_0.2,dataset bootstrap 95%,CLFS-Rank
+128.0,v5_hybrid,0.6097907647907648,0.42043650793650794,0.7943511904761903,6,12,jaccard_frac_0.2,dataset bootstrap 95%,CLFS-Cone
+128.0,v5_adaptive,0.6931240981240981,0.46534505772005774,0.9047619047619048,6,12,jaccard_frac_0.2,dataset bootstrap 95%,CLFS-Allocate

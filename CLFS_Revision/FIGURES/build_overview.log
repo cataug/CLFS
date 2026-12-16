@@ -1,0 +1,29 @@
+[READ ONLY] /home/tahiti/CLFS_Revision [OUTPUT] /home/tahiti/CLFS_Revision/FIGURES [PROFILE] full
+[INPUT] V2: 23386 result rows, 23386 queue records
+[INPUT] V3: 6434 result rows, 6434 queue records
+[INPUT] V4: 1632 result rows, 1632 queue records
+[INPUT] V5: 594 result rows, 594 queue records
+/home/tahiti/CLFS_Revision/build_clfs_overview.py:544: FutureWarning: Series.__getitem__ treating keys as positions is deprecated. In a future version, integer keys will always be treated as labels (consistent with DataFrame behavior). To access a value by position, use `ser.iloc[pos]`
+  if t>=7:number_tag(ax[1],left[i]+t/2,i,f'{t:.0f}%',fontsize=12.6,ha='center',gid='clfs-share')
+[FIGURE] 01_experimental_coverage
+[FIGURE] 02_benchmark_atlas
+[FIGURE] 03_matched_ranking_effects
+[FIGURE] 04_accuracy_resource_frontier
+[FIGURE] 05_landmark_selection
+[FIGURE] 06_graph_component_ablation
+[FIGURE] 07_refinement_and_optimization
+[FIGURE] 08_parameter_sensitivity
+[FIGURE] 09_joint_design_and_bandwidth
+[FIGURE] 10_equal_storage_tradeoffs
+[FIGURE] 11_runtime_scaling
+[FIGURE] 12_full_dataset_resources
+[FIGURE] 13_high_dimensional_robustness
+[FIGURE] 14_noise_and_clean_reference
+[FIGURE] 15_irregular_geometry
+[FIGURE] 16_downstream_classifier_effects
+[FIGURE] 17_clustering_and_multilabel
+[FIGURE] 18_minority_class_utility
+[LAYOUT WARNING] 19_bounds_proxies_reference_audit crowded x ticks, crowded y ticks
+[FIGURE] 19_bounds_proxies_reference_audit
+[FIGURE] 20_certification_budget_and_abstention
+[FINISHED] 20 figure pairs, 0 errors. /home/tahiti/CLFS_Revision/FIGURES

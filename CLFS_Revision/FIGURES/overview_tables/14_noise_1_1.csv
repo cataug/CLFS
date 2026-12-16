@@ -1,0 +1,17 @@
+x,method,mean,lo,hi,datasets,matched_runs,metric,band,method_name
+0.0,exact_block,1.0,1.0,1.0,8,35,clean_agreement_spearman,dataset bootstrap 95%,Exact LS
+0.0,nystrom,0.7517739235819381,0.47465699595931565,0.969351220026982,8,35,clean_agreement_spearman,dataset bootstrap 95%,Nyström
+0.0,anchor,0.5960970829621242,0.30556575955901666,0.8303030893214215,8,35,clean_agreement_spearman,dataset bootstrap 95%,Anchor
+0.0,clfs,0.6314001497432409,0.3327243981411569,0.88552227350063,8,35,clean_agreement_spearman,dataset bootstrap 95%,CLFS-Sens
+0.1,exact_block,0.9927855829820571,0.9811050532353139,0.9992903714215194,7,35,clean_agreement_spearman,dataset bootstrap 95%,Exact LS
+0.1,nystrom,0.6826981478144456,0.3034040742232152,0.9692854221323511,7,35,clean_agreement_spearman,dataset bootstrap 95%,Nyström
+0.1,anchor,0.6040343591252244,0.2602296215815035,0.873913997988102,7,35,clean_agreement_spearman,dataset bootstrap 95%,Anchor
+0.1,clfs,0.6309563256796235,0.28635975274553827,0.8929771471452246,7,35,clean_agreement_spearman,dataset bootstrap 95%,CLFS-Sens
+0.3,exact_block,0.9793362830765435,0.9533455953683626,0.9965279932600377,8,38,clean_agreement_spearman,dataset bootstrap 95%,Exact LS
+0.3,nystrom,0.694013069168278,0.3333511473840747,0.956318064387323,8,38,clean_agreement_spearman,dataset bootstrap 95%,Nyström
+0.3,anchor,0.6252027357207997,0.34656472675057304,0.8522592507646294,8,38,clean_agreement_spearman,dataset bootstrap 95%,Anchor
+0.3,clfs,0.6296592307652631,0.3367422238129414,0.8759511357820224,8,38,clean_agreement_spearman,dataset bootstrap 95%,CLFS-Sens
+0.5,exact_block,0.9637145605809182,0.9222262286285879,0.9932821486113109,8,40,clean_agreement_spearman,dataset bootstrap 95%,Exact LS
+0.5,nystrom,0.6841380209998286,0.31927849190057034,0.9473987027887243,8,40,clean_agreement_spearman,dataset bootstrap 95%,Nyström
+0.5,anchor,0.6151700363191501,0.326989264198144,0.8499521362233214,8,40,clean_agreement_spearman,dataset bootstrap 95%,Anchor
+0.5,clfs,0.6324331221018451,0.34899694985945107,0.8738344078135978,8,40,clean_agreement_spearman,dataset bootstrap 95%,CLFS-Sens

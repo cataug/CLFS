@@ -1,0 +1,4 @@
+metric,base,other,matched_pairs,datasets,mean_delta,median_delta,ci95_low,ci95_high,wins,ties,losses,p,p_holm
+delta_spearman,sensitivity / gated=True,distance / gated=True,40,8,0.0,0.0,0.0,0.0,0,8,0,1.0,1.0
+delta_spearman,sensitivity / gated=True,random / gated=True,40,8,0.0,0.0,0.0,0.0,0,8,0,1.0,1.0
+delta_spearman,sensitivity / gated=True,sensitivity / gated=False,40,8,-0.00014212444866746335,0.0,-0.0025149496784661303,0.0017308193769566271,3,3,2,0.892738400944348,1.0

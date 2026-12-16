@@ -1,0 +1,13 @@
+x,method,mean,lo,hi,datasets,matched_runs,metric,band,method_name
+64.0,nystrom,0.4438671710802858,0.0,0.923076923076923,3,6,jaccard_frac_0.2,dataset bootstrap 95%,Nyström
+64.0,v3_nmf,0.28417645613882986,0.0,0.45588235294117646,3,6,jaccard_frac_0.2,dataset bootstrap 95%,CLFS-Positive
+64.0,v3_adaptive,0.28417645613882986,0.0,0.45588235294117646,3,6,jaccard_frac_0.2,dataset bootstrap 95%,CLFS-Probe
+128.0,nystrom,0.4438671710802858,0.0,0.923076923076923,3,6,jaccard_frac_0.2,dataset bootstrap 95%,Nyström
+128.0,v3_nmf,0.3884339344865661,0.0263157894736842,0.7230769230769231,3,6,jaccard_frac_0.2,dataset bootstrap 95%,CLFS-Positive
+128.0,v3_adaptive,0.20891845282089183,0.0,0.4666666666666666,3,6,jaccard_frac_0.2,dataset bootstrap 95%,CLFS-Probe
+256.0,nystrom,0.5092526135122485,0.18823529411764706,0.923076923076923,3,6,jaccard_frac_0.2,dataset bootstrap 95%,Nyström
+256.0,v3_nmf,0.46890916652886555,0.2310924369747899,0.7230769230769231,3,6,jaccard_frac_0.2,dataset bootstrap 95%,CLFS-Positive
+256.0,v3_adaptive,0.2988823384917711,0.0,0.5,3,6,jaccard_frac_0.2,dataset bootstrap 95%,CLFS-Probe
+512.0,nystrom,0.9002756367719872,0.8008269103159614,1.0,3,6,jaccard_frac_0.2,dataset bootstrap 95%,Nyström
+512.0,v3_nmf,0.5875894024674513,0.48829268292682926,0.673076923076923,3,6,jaccard_frac_0.2,dataset bootstrap 95%,CLFS-Positive
+512.0,v3_adaptive,0.5875894024674513,0.48829268292682926,0.673076923076923,3,6,jaccard_frac_0.2,dataset bootstrap 95%,CLFS-Probe

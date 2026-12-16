@@ -1,0 +1,71 @@
+[18:26:03] RAW 31 (1000, 20)
+[18:26:04] RAW 44 (4601, 57)
+[18:26:26] RAW 554 (70000, 784)
+[18:26:27] RUN profile=smoke small=50 heavy=3 workers=2 CUDA=True
+[18:26:28] 1/53 6272c2604c723daf332a2e86 | done | E01 | 31 | clfs | 
+[18:26:28] 2/53 1475dfb0ff194e44fc1b3b0c | done | E01 | 44 | clfs | 
+[18:26:29] 3/53 ddb6ab188fb7de5420a47a90 | done | E05 | 31 | clfs | 
+[18:26:29] 4/53 160e462ef1946ad7dd0aaa70 | done | E01 | synthetic | anchor | 
+[18:26:29] 5/53 f98a792500c7eb522c194f75 | done | E01 | synthetic | bipartite_adapt | 
+[18:26:29] 6/53 1aadbfd1cd5db0329763bf1f | done | E05 | 44 | clfs | 
+[18:26:29] 7/53 b18ef932238a4acd433d58c8 | done | E01 | synthetic | clfs | 
+[18:26:29] 8/53 4daccf350ac164dfb87f6cdb | done | E01 | synthetic | clfs_fixed | 
+[18:26:29] 9/53 a7c9ba82b3ea9881133dc11e | done | E01 | synthetic | clfs_nonnegative | 
+[18:26:29] 10/53 732151e3f42f3517a9a87bbe | done | E01 | synthetic | clfs_random | 
+[18:26:29] 11/53 14d69777d61cb559b76bc26c | done | E01 | synthetic | clfs_uniform | 
+[18:26:29] 12/53 184123ab2e6aac6654224e73 | done | E01 | synthetic | dispersion_adapt | 
+[18:26:29] 13/53 f01b7548bce3889861c747d3 | done | E01 | synthetic | exact_block | 
+[18:26:29] 14/53 b61a27db2a3b7225ce7a7f8a | done | E01 | synthetic | exact_dense | 
+[18:26:29] 15/53 73968337ce27b578be78546c | done | E01 | synthetic | gravity_adapt | 
+[18:26:29] 16/53 a1075667c5af7c80d5ef743d | done | E01 | synthetic | knn | 
+[18:26:29] 17/53 6e51eb51e84d5b361e97c1a3 | done | E01 | synthetic | rep_knn_adapt | 
+[18:26:29] 18/53 2451707da8034ddef79e5a6f | done | E01 | synthetic | self_tuned_knn | 
+[18:26:29] 19/53 315b2e2636c1e8d29cf4cd94 | done | E01 | synthetic | structural_adapt | 
+[18:26:29] 20/53 45b020b5b1a629aa8f8599d9 | done | E01 | synthetic | nystrom | 
+[18:26:29] 21/53 0bf1d8600810527b42903a9c | done | E02 | synthetic | clfs | 
+[18:26:29] 22/53 0e31e977dde020fdd6906477 | done | E02 | synthetic | clfs | 
+[18:26:29] 23/53 1982356d1eaa76a8942840c6 | done | E02 | synthetic | clfs | 
+[18:26:29] 24/53 2b09ccd10231b89cffa6b6bd | done | E02 | synthetic | clfs | 
+[18:26:29] 25/53 1eb0a5b654eaae7aaa1dda14 | done | E02 | synthetic | clfs | 
+[18:26:29] 26/53 993a9b502865436ee3c27bfe | done | E02 | synthetic | clfs | 
+[18:26:29] 27/53 cb2b10337b4fd4d28fa9ce7c | done | E02 | synthetic | clfs | 
+[18:26:29] 28/53 02a0c16b2964374ee9402fd3 | done | E03 | synthetic | anchor | 
+[18:26:29] 29/53 ee055607244247fca3b0dbad | done | E03 | synthetic | clfs | 
+[18:26:29] 30/53 68b537f5f92ee1bebbb2351c | done | E03 | synthetic | anchor_adaptive | 
+[18:26:29] 31/53 4128b4606e72efd54052b878 | done | E03 | synthetic | clfs_fixed | 
+[18:26:29] 32/53 2dba4c65bbcd04299d051c67 | done | E03 | synthetic | clfs_nonnegative | 
+[18:26:29] 33/53 c3e685184e361c82d30ff5cf | done | E03 | synthetic | clfs_uniform | 
+[18:26:29] 34/53 fb434d1497305214feef1a58 | done | E04 | synthetic | clfs | 
+[18:26:29] 35/53 e66ccc7a8a6e48b8f32b3625 | done | E04 | synthetic | anchor | 
+[18:26:29] 36/53 59090fc5e3cd4d1cd785a8d1 | done | E04 | synthetic | clfs_fixed | 
+[18:26:29] 37/53 1f34602ed21d3ba48340fabb | done | E04 | synthetic | clfs_nonnegative | 
+[18:26:29] 38/53 70107064784bc62c1f36c8b6 | done | E04 | synthetic | nystrom | 
+[18:26:29] 39/53 a4ae167768d5fb7009ad6e25 | done | E05 | synthetic | all | 
+[18:26:30] 40/53 76b5ff9222ddbbfb5a42370e | done | E05 | synthetic | clfs | 
+[18:26:30] 41/53 52eac8e050cbb0aa27c061fe | done | E05 | synthetic | exact_block | 
+[18:26:30] 42/53 bde57dc016b3d7dfa9bd3cb1 | done | E05 | synthetic | fisher | 
+[18:26:30] 43/53 1a4f558465370cd86f1e5669 | done | E05 | synthetic | random | 
+[18:26:30] 44/53 5f5894db85c30ffe854c9047 | done | E07 | synthetic | clfs | 
+[18:26:30] 45/53 a124ef36c364f523ec650a3f | done | E08 | synthetic | clfs | 
+[18:26:31] 46/53 b7e1fe606108c7ad6c939a71 | done | E05 | synthetic | variance | 
+[18:26:31] 47/53 24b5d98dea39946c54dae060 | done | E10 | synthetic | clfs | 
+[18:26:31] 48/53 94cf19d515f3f3c1c1c873bd | done | E11 | synthetic | clfs | 
+[18:26:31] 49/53 c82404735f116396c95771c0 | done | E12 | synthetic | clfs | 
+[18:26:31] 50/53 3497cdba9ab4c6fdcb9ac6e6 | done | E09 | synthetic | clfs | 
+/home/tahiti/CLFS_Revision/scripts/clfs_v2_core.py:106: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[18:26:32] 51/53 ece7ab2fbaf6b37bb50904b2 | done | E06 | 554 | clfs | 
+[18:26:36] 52/53 ac74f7ddefeb3e0e6eca8300 | done | E06 | rcv1 | clfs | 
+[18:26:36] 53/53 b61b9c006b4cb866dab5134e | done | E06 | synthetic | clfs | 
+[18:26:36] E01: 18/18 {'done': 18}
+[18:26:36] E02: 7/7 {'done': 7}
+[18:26:36] E03: 6/6 {'done': 6}
+[18:26:36] E04: 5/5 {'done': 5}
+[18:26:36] E05: 8/8 {'done': 8}
+[18:26:36] E06: 3/3 {'done': 3}
+[18:26:36] E07: 1/1 {'done': 1}
+[18:26:36] E08: 1/1 {'done': 1}
+[18:26:36] E09: 1/1 {'done': 1}
+[18:26:36] E10: 1/1 {'done': 1}
+[18:26:36] E11: 1/1 {'done': 1}
+[18:26:36] E12: 1/1 {'done': 1}

@@ -1,0 +1,40 @@
+{
+  "version": "3.0.0",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "platform": "Linux-6.8.0-110-generic-x86_64-with-glibc2.39",
+  "cpu_count": 32,
+  "ram": 67418521600,
+  "gpus": [
+    {
+      "name": "NVIDIA A100-PCIE-40GB",
+      "memory": 42285268992
+    }
+  ],
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.14.1",
+    "scikit-learn": "1.5.2",
+    "pandas": "2.2.3",
+    "joblib": "1.5.3",
+    "psutil": "7.2.2",
+    "matplotlib": "3.9.2",
+    "torch": "2.6.0+cu124"
+  },
+  "script_sha256": {
+    "v2_core_snapshot.py": "c019c3e2855083807c7d43abfba3b96582003d2561418809bffd2165ec0a519a",
+    "core_v3.py": "d933bb4a65cf128ce251dbf62b49b405febf1d2a25a7a278576b9d0b61613bc2",
+    "clfs_v3.py": "d712ba7dd6ebf012f7df12b13de2d47fdb0f7e8ad125cd1df6a9e6b817f8ce33",
+    "data_v3.py": "227860bb7912adf4b603c3f711cf67abaf3f50deaf3f72d9d417883b70778a67",
+    "selftest_v3.py": "f104ef5b5a252a98e7d5f61af4d504b265dfc6f5ed81af4d3ee3631fdb979c52"
+  },
+  "threads": {
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "OPENBLAS_NUM_THREADS": "2"
+  },
+  "exact_convention": "dense RBF including diagonal W_ii=1; common seed-derived median-distance kernel; no rank/selection cache; exact reference cache excluded from method time",
+  "certificate": "analytic triangle inequality bounds in real arithmetic; floating point guard is not directed-rounding interval arithmetic; exact-assisted tiers reported separately",
+  "timing": "synchronized fresh method call including bandwidth, representatives, kernels, factorization, scores and refinement; preprocessing and CUDA initialization excluded; profiling stages sequential fresh workers",
+  "downstream": "split before preprocessing and feature selection; labels not used by graph methods; feature fractions fixed; RCV1 existing chronological split",
+  "source": "V2 readers and baseline core copied from saved original V2 source; V2 files unchanged"
+}

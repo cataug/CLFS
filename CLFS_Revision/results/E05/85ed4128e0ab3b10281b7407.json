@@ -1,0 +1,179 @@
+{
+  "run_id": "85ed4128e0ab3b10281b7407",
+  "bandwidth_multiplier": 1.0,
+  "dataset": "31",
+  "downstream": [
+    {
+      "classifier": "logistic",
+      "fraction": 0.1,
+      "selected_features": 6,
+      "accuracy": 0.728,
+      "macro_f1": 0.6037296037296037,
+      "balanced_accuracy": 0.6000000000000001,
+      "minority_recall": 0.28,
+      "runtime": 0.006814909167587757
+    },
+    {
+      "classifier": "random_forest",
+      "fraction": 0.1,
+      "selected_features": 6,
+      "accuracy": 0.736,
+      "macro_f1": 0.646105010295127,
+      "balanced_accuracy": 0.6361904761904762,
+      "minority_recall": 0.38666666666666666,
+      "runtime": 0.1263106649275869
+    },
+    {
+      "classifier": "knn5",
+      "fraction": 0.1,
+      "selected_features": 6,
+      "accuracy": 0.728,
+      "macro_f1": 0.6500329380764163,
+      "balanced_accuracy": 0.6419047619047619,
+      "minority_recall": 0.4266666666666667,
+      "runtime": 0.014348291093483567
+    },
+    {
+      "classifier": "kmeans",
+      "fraction": 0.1,
+      "selected_features": 6,
+      "cluster_accuracy": 0.672,
+      "nmi": 0.02404956006493863,
+      "ari": 0.07481680950778075
+    },
+    {
+      "classifier": "logistic",
+      "fraction": 0.25,
+      "selected_features": 15,
+      "accuracy": 0.756,
+      "macro_f1": 0.6512771260661773,
+      "balanced_accuracy": 0.6390476190476191,
+      "minority_recall": 0.3466666666666667,
+      "runtime": 0.008758838986977935
+    },
+    {
+      "classifier": "random_forest",
+      "fraction": 0.25,
+      "selected_features": 15,
+      "accuracy": 0.796,
+      "macro_f1": 0.7335924277565349,
+      "balanced_accuracy": 0.7171428571428571,
+      "minority_recall": 0.52,
+      "runtime": 0.1475453139282763
+    },
+    {
+      "classifier": "knn5",
+      "fraction": 0.25,
+      "selected_features": 15,
+      "accuracy": 0.748,
+      "macro_f1": 0.6741761310742878,
+      "balanced_accuracy": 0.6638095238095238,
+      "minority_recall": 0.4533333333333333,
+      "runtime": 0.01659961696714163
+    },
+    {
+      "classifier": "kmeans",
+      "fraction": 0.25,
+      "selected_features": 15,
+      "cluster_accuracy": 0.68,
+      "nmi": 0.0334988641307223,
+      "ari": 0.09152952689999742
+    },
+    {
+      "classifier": "logistic",
+      "fraction": 0.5,
+      "selected_features": 30,
+      "accuracy": 0.776,
+      "macro_f1": 0.6929824561403508,
+      "balanced_accuracy": 0.6761904761904762,
+      "minority_recall": 0.4266666666666667,
+      "runtime": 0.01102877501398325
+    },
+    {
+      "classifier": "random_forest",
+      "fraction": 0.5,
+      "selected_features": 30,
+      "accuracy": 0.772,
+      "macro_f1": 0.6991830444786895,
+      "balanced_accuracy": 0.6847619047619047,
+      "minority_recall": 0.4666666666666667,
+      "runtime": 0.15427014394663274
+    },
+    {
+      "classifier": "knn5",
+      "fraction": 0.5,
+      "selected_features": 30,
+      "accuracy": 0.752,
+      "macro_f1": 0.6600877192982456,
+      "balanced_accuracy": 0.6476190476190476,
+      "minority_recall": 0.38666666666666666,
+      "runtime": 0.014871954917907715
+    },
+    {
+      "classifier": "kmeans",
+      "fraction": 0.5,
+      "selected_features": 30,
+      "cluster_accuracy": 0.684,
+      "nmi": 0.035962204550572946,
+      "ari": 0.09642655388857953
+    },
+    {
+      "classifier": "logistic",
+      "fraction": 0.75,
+      "selected_features": 45,
+      "accuracy": 0.768,
+      "macro_f1": 0.6820175438596492,
+      "balanced_accuracy": 0.6666666666666667,
+      "minority_recall": 0.41333333333333333,
+      "runtime": 0.012364831054583192
+    },
+    {
+      "classifier": "random_forest",
+      "fraction": 0.75,
+      "selected_features": 45,
+      "accuracy": 0.76,
+      "macro_f1": 0.6710526315789473,
+      "balanced_accuracy": 0.6571428571428571,
+      "minority_recall": 0.4,
+      "runtime": 0.1607138270046562
+    },
+    {
+      "classifier": "knn5",
+      "fraction": 0.75,
+      "selected_features": 45,
+      "accuracy": 0.76,
+      "macro_f1": 0.6710526315789473,
+      "balanced_accuracy": 0.6571428571428571,
+      "minority_recall": 0.4,
+      "runtime": 0.01565610710531473
+    },
+    {
+      "classifier": "kmeans",
+      "fraction": 0.75,
+      "selected_features": 45,
+      "cluster_accuracy": 0.668,
+      "nmi": 0.025199035026410882,
+      "ari": 0.0752849186618408
+    }
+  ],
+  "k0": 8,
+  "kmax": 20,
+  "landmarks": 256,
+  "method": "fisher",
+  "n": 2500,
+  "rank": 64,
+  "seed": 0,
+  "stage": "E05",
+  "strategy": "minibatch",
+  "tolerance": 0.005,
+  "version": "CLFS-REVISION-1.0",
+  "device": "cpu",
+  "status": "done",
+  "n_actual": 1000,
+  "ranking_runtime": 0.0005801541265100241,
+  "n_train": 750,
+  "n_test": 250,
+  "n_features": 61,
+  "runtime_total": 0.8050815789029002,
+  "peak_rss_bytes": 218210304
+}

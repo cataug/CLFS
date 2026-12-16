@@ -1,0 +1,34 @@
+[20:11:16] all: 20 pending jobs; workers=2; requested_device=auto
+/home/tahiti/CLFS_Revision/scripts/clfs_v5_release_427f5295ec77eefb/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+/home/tahiti/CLFS_Revision/scripts/clfs_v5_release_427f5295ec77eefb/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[20:11:19] 1/20 | V51 | synthetic | v5_rank | done | 
+[20:11:19] 2/20 | V51 | synthetic | v5_hybrid | done | 
+[20:11:19] 3/20 | V51 | synthetic | nys_diag | done | 
+[20:11:19] 4/20 | V51 | synthetic | nys_cone | done | 
+[20:11:19] 5/20 | V51 | synthetic | v4_score | done | 
+[20:11:19] 6/20 | V51 | synthetic | v3_nmf | done | 
+[20:11:19] 7/20 | V51 | synthetic | exact_block | done | 
+[20:11:19] 8/20 | V51 | synthetic | nystrom | done | 
+[20:11:19] 9/20 | V52 | synthetic | v5_hybrid | done | 
+[20:11:19] 10/20 | V52 | synthetic | v5_rank | done | 
+[20:11:19] 11/20 | V52 | synthetic | v5_adaptive | done | 
+[20:11:19] 12/20 | V52 | synthetic | nys_diag | done | 
+[20:11:19] 13/20 | V53 | synthetic | v5_rank | done | 
+[20:11:20] 14/20 | V53 | synthetic | v5_hybrid | done | 
+[20:11:20] 15/20 | V54 | synthetic | v5_hybrid | done | 
+[20:11:20] 16/20 | V54 | synthetic | all | done | 
+[20:11:20] 17/20 | V54 | synthetic | v5_rank | done | 
+[20:11:20] 18/20 | V55 | synthetic | v5_hybrid | done | 
+[20:11:20] 19/20 | V55 | synthetic | nys_cone | done | 
+[20:11:20] 20/20 | V56 | synthetic | v5_hybrid | done | 
+
+=== V5 STATUS smoke ===
+V51      done           8
+V52      done           4
+V53      done           2
+V54      done           3
+V55      done           2
+V56      done           1
+FAILURE / SKIP SUMMARY

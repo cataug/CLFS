@@ -1,0 +1,17 @@
+method,x,nominal,mean,lo,hi,datasets,matched_runs,metric,method_name
+hierarchical,0.0,0.0,0.0,0.0,0.0,12,48,decision_fraction_0.2,hierarchical
+hierarchical,1.9936824882686994,0.02,0.0,0.0,0.0,12,48,decision_fraction_0.2,hierarchical
+hierarchical,9.700910250715816,0.1,0.0,0.0,0.0,12,48,decision_fraction_0.2,hierarchical
+hierarchical,18.868245344607573,0.2,0.0,0.0,0.0,12,48,decision_fraction_0.2,hierarchical
+legacy_v3,0.0,0.0,0.0,0.0,0.0,12,24,decision_fraction_0.2,Static intervals
+legacy_v3,1.9999427839199366,0.02,0.0,0.0,0.0,12,24,decision_fraction_0.2,Static intervals
+legacy_v3,9.709140330147997,0.1,0.0,0.0,0.0,12,24,decision_fraction_0.2,Static intervals
+legacy_v3,18.87578553681731,0.2,0.0,0.0,0.0,12,24,decision_fraction_0.2,Static intervals
+probabilistic,0.19996644180751,0.002,0.0,0.0,0.0,12,24,decision_fraction_0.2,Uniform sampling
+probabilistic,0.9999666447028174,0.01,0.0,0.0,0.0,12,24,decision_fraction_0.2,Uniform sampling
+probabilistic,4.999971332773941,0.05,0.0,0.0,0.0,12,24,decision_fraction_0.2,Uniform sampling
+probabilistic,13.521962388932437,0.2,0.009259259259259259,0.0,0.027777777777777776,12,24,decision_fraction_0.2,Uniform sampling
+probabilistic_cv,0.19996644180751,0.002,0.0,0.0,0.0,12,24,decision_fraction_0.2,Residual CV
+probabilistic_cv,0.9999666447028174,0.01,0.0,0.0,0.0,12,24,decision_fraction_0.2,Residual CV
+probabilistic_cv,4.999971332773941,0.05,0.0730385823580078,0.0,0.17964197953083041,12,24,decision_fraction_0.2,Residual CV
+probabilistic_cv,13.521962388932437,0.2,0.21880041838080597,0.07569190002925578,0.39052109638047106,12,24,decision_fraction_0.2,Residual CV

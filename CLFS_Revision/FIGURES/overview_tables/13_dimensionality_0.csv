@@ -1,0 +1,25 @@
+x,method,mean,lo,hi,datasets,matched_runs,metric,band,method_name
+16.0,exact_block,1.0,1.0,1.0,1,3,jaccard_frac_0.2,seed range,Exact LS
+16.0,nystrom,1.0,1.0,1.0,1,3,jaccard_frac_0.2,seed range,Nyström
+16.0,anchor,0.8333333333333334,0.5,1.0,1,3,jaccard_frac_0.2,seed range,Anchor
+16.0,clfs,1.0,1.0,1.0,1,3,jaccard_frac_0.2,seed range,CLFS-Sens
+64.0,exact_block,1.0,1.0,1.0,1,3,jaccard_frac_0.2,seed range,Exact LS
+64.0,nystrom,0.8974358974358975,0.8461538461538461,1.0,1,3,jaccard_frac_0.2,seed range,Nyström
+64.0,anchor,0.8021978021978021,0.7142857142857143,0.8461538461538461,1,3,jaccard_frac_0.2,seed range,Anchor
+64.0,clfs,0.8974358974358975,0.8461538461538461,1.0,1,3,jaccard_frac_0.2,seed range,CLFS-Sens
+256.0,exact_block,1.0,1.0,1.0,1,3,jaccard_frac_0.2,seed range,Exact LS
+256.0,nystrom,0.8573459601436179,0.7586206896551724,0.9245283018867924,1,3,jaccard_frac_0.2,seed range,Nyström
+256.0,anchor,0.8001253132832081,0.7894736842105263,0.8214285714285714,1,3,jaccard_frac_0.2,seed range,Anchor
+256.0,clfs,0.7799052716537105,0.7288135593220338,0.8214285714285714,1,3,jaccard_frac_0.2,seed range,CLFS-Sens
+512.0,exact_block,1.0,1.0,1.0,1,3,jaccard_frac_0.2,seed range,Exact LS
+512.0,nystrom,0.8272856588646063,0.7894736842105263,0.8545454545454545,1,3,jaccard_frac_0.2,seed range,Nyström
+512.0,anchor,0.6913249498815381,0.6451612903225806,0.7288135593220338,1,3,jaccard_frac_0.2,seed range,Anchor
+512.0,clfs,0.7192918192918193,0.7,0.7435897435897436,1,3,jaccard_frac_0.2,seed range,CLFS-Sens
+1024.0,exact_block,1.0,1.0,1.0,1,3,jaccard_frac_0.2,seed range,Exact LS
+1024.0,nystrom,0.7191896325876562,0.7071129707112971,0.7361702127659574,1,3,jaccard_frac_0.2,seed range,Nyström
+1024.0,anchor,0.5840169342114868,0.5454545454545454,0.6190476190476191,1,3,jaccard_frac_0.2,seed range,Anchor
+1024.0,clfs,0.623553099430236,0.6,0.6451612903225806,1,3,jaccard_frac_0.2,seed range,CLFS-Sens
+4096.0,exact_block,1.0,1.0,1.0,1,3,jaccard_frac_0.2,seed range,Exact LS
+4096.0,nystrom,0.6298647123522905,0.6233894945490585,0.6347305389221557,1,3,jaccard_frac_0.2,seed range,Nyström
+4096.0,anchor,0.3305453555386755,0.2989690721649484,0.3695652173913043,1,3,jaccard_frac_0.2,seed range,Anchor
+4096.0,clfs,0.43195084636247766,0.4181818181818181,0.4508414526129318,1,3,jaccard_frac_0.2,seed range,CLFS-Sens

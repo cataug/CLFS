@@ -1,0 +1,10 @@
+method,n,cert_large,cert_fraction,independent_cert_top20,gap_cert_top20,independent_identified_top20,gap_identified_top20,gap_violation,independent_violation,gap_membership_violation,independent_membership_violation,runs
+v5_hybrid,1500,False,0.01,0,0,0,0,0,0,0,0,16
+v5_hybrid,1500,False,0.05,0,0,0,0,0,0,0,0,16
+v5_hybrid,1500,False,0.2,0,0,0,0,0,0,0,0,16
+v5_hybrid,10000,True,0.002,0,0,0,0,0,0,0,0,4
+v5_hybrid,10000,True,0.01,0,0,0,0,0,0,0,0,4
+v5_hybrid,10000,True,0.05,0,0,0,0,0,0,0,0,4
+v5_rank,1500,False,0.01,0,0,0,0,0,0,0,0,16
+v5_rank,1500,False,0.05,0,0,0,0,0,0,0,0,16
+v5_rank,1500,False,0.2,0,2,0,2,0,0,0,0,16

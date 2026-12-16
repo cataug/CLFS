@@ -1,0 +1,2 @@
+dataset,d,method,spearman,kendall,jaccard_frac_0.2,score_mae,relative_l2,runtime_method,stored_graph_bytes,peak_rss_bytes,peak_vram_bytes,common_features,valid_reference,delta_spearman,runs
+synthetic,12,v4_score,0.9580419580419581,0.8787878787878787,1.0,0.07705237866716838,0.09136969361907261,0.049902254017069936,5764.0,963919872.0,,12.0,12.0,0.07692307692307687,1

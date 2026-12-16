@@ -1,0 +1,1646 @@
+{
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "python_executable": "/home/tahiti/Malashin_Projects/.venv_a100/bin/python",
+  "platform": "Linux-6.8.0-110-generic-x86_64-with-glibc2.39",
+  "cpu_count": 32,
+  "libraries": {
+    "numpy": {
+      "available": true,
+      "version": "1.26.4"
+    },
+    "scipy": {
+      "available": true,
+      "version": "1.14.1"
+    },
+    "pandas": {
+      "available": true,
+      "version": "2.2.3"
+    },
+    "sklearn": {
+      "available": true,
+      "version": "1.5.2"
+    },
+    "torch": {
+      "available": true,
+      "version": "2.6.0+cu124"
+    },
+    "cupy": {
+      "available": false,
+      "error": "not installed"
+    },
+    "cuml": {
+      "available": false,
+      "error": "not installed"
+    },
+    "faiss": {
+      "available": false,
+      "error": "not installed"
+    },
+    "joblib": {
+      "available": true,
+      "version": "1.5.3"
+    },
+    "psutil": {
+      "available": true,
+      "version": "7.2.2"
+    },
+    "threadpoolctl": {
+      "available": true,
+      "version": "3.6.0"
+    },
+    "matplotlib": {
+      "available": true,
+      "version": "3.9.2"
+    },
+    "statsmodels": {
+      "available": true,
+      "version": "0.14.6"
+    },
+    "pyarrow": {
+      "available": true,
+      "version": "17.0.0"
+    },
+    "openml": {
+      "available": false,
+      "error": "not installed"
+    },
+    "arff": {
+      "available": false,
+      "error": "not installed"
+    },
+    "liac_arff": {
+      "available": false,
+      "error": "not installed"
+    },
+    "networkx": {
+      "available": true,
+      "version": "3.6.1"
+    },
+    "numba": {
+      "available": true,
+      "version": "0.65.1"
+    },
+    "h5py": {
+      "available": false,
+      "error": "not installed"
+    }
+  },
+  "datasets": [
+    {
+      "rows": 3196,
+      "dense_rows": 3196,
+      "sparse_rows": 0,
+      "attributes": 37,
+      "attribute_types": {
+        "nominal": 37
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 489987,
+      "data_id": "3",
+      "name": "kr-vs-kp",
+      "target": "class",
+      "task_ids": [
+        3
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/3/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 20000,
+      "dense_rows": 20000,
+      "sparse_rows": 0,
+      "attributes": 17,
+      "attribute_types": {
+        "numeric": 16,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 720419,
+      "data_id": "6",
+      "name": "letter",
+      "target": "class",
+      "task_ids": [
+        6
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/6/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 625,
+      "dense_rows": 625,
+      "sparse_rows": 0,
+      "attributes": 5,
+      "attribute_types": {
+        "numeric": 4,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 8724,
+      "data_id": "11",
+      "name": "balance-scale",
+      "target": "class",
+      "task_ids": [
+        11
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/11/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 2000,
+      "dense_rows": 2000,
+      "sparse_rows": 0,
+      "attributes": 217,
+      "attribute_types": {
+        "numeric": 216,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 1475655,
+      "data_id": "12",
+      "name": "mfeat-factors",
+      "target": "class",
+      "task_ids": [
+        12
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/12/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 2000,
+      "dense_rows": 2000,
+      "sparse_rows": 0,
+      "attributes": 77,
+      "attribute_types": {
+        "numeric": 76,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 1680757,
+      "data_id": "14",
+      "name": "mfeat-fourier",
+      "target": "class",
+      "task_ids": [
+        14
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/14/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 699,
+      "dense_rows": 699,
+      "sparse_rows": 0,
+      "attributes": 10,
+      "attribute_types": {
+        "numeric": 9,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 16,
+      "header_valid": true,
+      "bytes": 19177,
+      "data_id": "15",
+      "name": "breast-w",
+      "target": "Class",
+      "task_ids": [
+        15
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/15/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 2000,
+      "dense_rows": 2000,
+      "sparse_rows": 0,
+      "attributes": 65,
+      "attribute_types": {
+        "numeric": 64,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 1480772,
+      "data_id": "16",
+      "name": "mfeat-karhunen",
+      "target": "class",
+      "task_ids": [
+        16
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/16/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 2000,
+      "dense_rows": 2000,
+      "sparse_rows": 0,
+      "attributes": 7,
+      "attribute_types": {
+        "numeric": 6,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 149465,
+      "data_id": "18",
+      "name": "mfeat-morphological",
+      "target": "class",
+      "task_ids": [
+        18
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/18/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 2000,
+      "dense_rows": 2000,
+      "sparse_rows": 0,
+      "attributes": 48,
+      "attribute_types": {
+        "numeric": 47,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 1136136,
+      "data_id": "22",
+      "name": "mfeat-zernike",
+      "target": "class",
+      "task_ids": [
+        22
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/22/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 1473,
+      "dense_rows": 1473,
+      "sparse_rows": 0,
+      "attributes": 10,
+      "attribute_types": {
+        "numeric": 2,
+        "nominal": 8
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 33611,
+      "data_id": "23",
+      "name": "cmc",
+      "target": "Contraceptive_method_used",
+      "task_ids": [
+        23
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/23/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 5620,
+      "dense_rows": 5620,
+      "sparse_rows": 0,
+      "attributes": 65,
+      "attribute_types": {
+        "numeric": 64,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 832899,
+      "data_id": "28",
+      "name": "optdigits",
+      "target": "class",
+      "task_ids": [
+        28
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/28/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 690,
+      "dense_rows": 690,
+      "sparse_rows": 0,
+      "attributes": 16,
+      "attribute_types": {
+        "nominal": 10,
+        "numeric": 6
+      },
+      "rows_with_possible_missing": 37,
+      "header_valid": true,
+      "bytes": 34347,
+      "data_id": "29",
+      "name": "credit-approval",
+      "target": "class",
+      "task_ids": [
+        29
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/29/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 1000,
+      "dense_rows": 1000,
+      "sparse_rows": 0,
+      "attributes": 21,
+      "attribute_types": {
+        "nominal": 14,
+        "numeric": 7
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 162291,
+      "data_id": "31",
+      "name": "credit-g",
+      "target": "class",
+      "task_ids": [
+        31
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/31/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 10992,
+      "dense_rows": 10992,
+      "sparse_rows": 0,
+      "attributes": 17,
+      "attribute_types": {
+        "numeric": 16,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 742221,
+      "data_id": "32",
+      "name": "pendigits",
+      "target": "class",
+      "task_ids": [
+        32
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/32/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 768,
+      "dense_rows": 768,
+      "sparse_rows": 0,
+      "attributes": 9,
+      "attribute_types": {
+        "numeric": 8,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 37419,
+      "data_id": "37",
+      "name": "diabetes",
+      "target": "class",
+      "task_ids": [
+        37
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/37/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 3772,
+      "dense_rows": 3772,
+      "sparse_rows": 0,
+      "attributes": 30,
+      "attribute_types": {
+        "numeric": 7,
+        "nominal": 23
+      },
+      "rows_with_possible_missing": 3772,
+      "header_valid": true,
+      "bytes": 305843,
+      "data_id": "38",
+      "name": "sick",
+      "target": "Class",
+      "task_ids": [
+        3021
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/38/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 4601,
+      "dense_rows": 4601,
+      "sparse_rows": 0,
+      "attributes": 58,
+      "attribute_types": {
+        "numeric": 57,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 706994,
+      "data_id": "44",
+      "name": "spambase",
+      "target": "class",
+      "task_ids": [
+        43
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/44/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 3190,
+      "dense_rows": 3190,
+      "sparse_rows": 0,
+      "attributes": 62,
+      "attribute_types": {
+        "nominal": 62
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 524138,
+      "data_id": "46",
+      "name": "splice",
+      "target": "Class",
+      "task_ids": [
+        45
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/46/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 958,
+      "dense_rows": 958,
+      "sparse_rows": 0,
+      "attributes": 10,
+      "attribute_types": {
+        "nominal": 10
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 29762,
+      "data_id": "50",
+      "name": "tic-tac-toe",
+      "target": "Class",
+      "task_ids": [
+        49
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/50/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 846,
+      "dense_rows": 846,
+      "sparse_rows": 0,
+      "attributes": 19,
+      "attribute_types": {
+        "numeric": 18,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 63838,
+      "data_id": "54",
+      "name": "vehicle",
+      "target": "Class",
+      "task_ids": [
+        53
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/54/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 45312,
+      "dense_rows": 45312,
+      "sparse_rows": 0,
+      "attributes": 9,
+      "attribute_types": {
+        "numeric": 7,
+        "nominal": 2
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 3092013,
+      "data_id": "151",
+      "name": "electricity",
+      "target": "class",
+      "task_ids": [
+        219
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/151/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 6430,
+      "dense_rows": 6430,
+      "sparse_rows": 0,
+      "attributes": 37,
+      "attribute_types": {
+        "numeric": 36,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 2218190,
+      "data_id": "182",
+      "name": "satimage",
+      "target": "class",
+      "task_ids": [
+        2074
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/182/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 736,
+      "dense_rows": 736,
+      "sparse_rows": 0,
+      "attributes": 20,
+      "attribute_types": {
+        "nominal": 6,
+        "numeric": 14
+      },
+      "rows_with_possible_missing": 95,
+      "header_valid": true,
+      "bytes": 78938,
+      "data_id": "188",
+      "name": "eucalyptus",
+      "target": "Utility",
+      "task_ids": [
+        2079
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/188/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 7797,
+      "dense_rows": 7797,
+      "sparse_rows": 0,
+      "attributes": 618,
+      "attribute_types": {
+        "numeric": 617,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 31485310,
+      "data_id": "300",
+      "name": "isolet",
+      "target": "class",
+      "task_ids": [
+        3481
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/300/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 990,
+      "dense_rows": 990,
+      "sparse_rows": 0,
+      "attributes": 13,
+      "attribute_types": {
+        "nominal": 3,
+        "numeric": 10
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 78659,
+      "data_id": "307",
+      "name": "vowel",
+      "target": "Class",
+      "task_ids": [
+        3022
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/307/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 841,
+      "dense_rows": 841,
+      "sparse_rows": 0,
+      "attributes": 71,
+      "attribute_types": {
+        "numeric": 70,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 145060,
+      "data_id": "458",
+      "name": "analcatdata_authorship",
+      "target": "Author",
+      "task_ids": [
+        3549
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/458/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 797,
+      "dense_rows": 797,
+      "sparse_rows": 0,
+      "attributes": 5,
+      "attribute_types": {
+        "nominal": 5
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 23321,
+      "data_id": "469",
+      "name": "analcatdata_dmft",
+      "target": "Prevention",
+      "task_ids": [
+        3560
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/469/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 70000,
+      "dense_rows": 70000,
+      "sparse_rows": 0,
+      "attributes": 785,
+      "attribute_types": {
+        "numeric": 784,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 127888265,
+      "data_id": "554",
+      "name": "mnist_784",
+      "target": "class",
+      "task_ids": [
+        3573
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/554/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 1458,
+      "dense_rows": 1458,
+      "sparse_rows": 0,
+      "attributes": 38,
+      "attribute_types": {
+        "numeric": 37,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 184294,
+      "data_id": "1049",
+      "name": "pc4",
+      "target": "c",
+      "task_ids": [
+        3902
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/1049/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 1563,
+      "dense_rows": 1563,
+      "sparse_rows": 0,
+      "attributes": 38,
+      "attribute_types": {
+        "numeric": 37,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 204104,
+      "data_id": "1050",
+      "name": "pc3",
+      "target": "c",
+      "task_ids": [
+        3903
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/1050/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 10885,
+      "dense_rows": 10885,
+      "sparse_rows": 0,
+      "attributes": 22,
+      "attribute_types": {
+        "numeric": 21,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 5,
+      "header_valid": true,
+      "bytes": 861589,
+      "data_id": "1053",
+      "name": "jm1",
+      "target": "defects",
+      "task_ids": [
+        3904
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/1053/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 522,
+      "dense_rows": 522,
+      "sparse_rows": 0,
+      "attributes": 22,
+      "attribute_types": {
+        "numeric": 21,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 55315,
+      "data_id": "1063",
+      "name": "kc2",
+      "target": "problems",
+      "task_ids": [
+        3913
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/1063/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 2109,
+      "dense_rows": 2109,
+      "sparse_rows": 0,
+      "attributes": 22,
+      "attribute_types": {
+        "numeric": 21,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 167423,
+      "data_id": "1067",
+      "name": "kc1",
+      "target": "defects",
+      "task_ids": [
+        3917
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/1067/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 1109,
+      "dense_rows": 1109,
+      "sparse_rows": 0,
+      "attributes": 22,
+      "attribute_types": {
+        "numeric": 21,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 105904,
+      "data_id": "1068",
+      "name": "pc1",
+      "target": "defects",
+      "task_ids": [
+        3918
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/1068/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 45211,
+      "dense_rows": 45211,
+      "sparse_rows": 0,
+      "attributes": 17,
+      "attribute_types": {
+        "numeric": 7,
+        "nominal": 10
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 3660226,
+      "data_id": "1461",
+      "name": "bank-marketing",
+      "target": "Class",
+      "task_ids": [
+        14965
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/1461/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 1372,
+      "dense_rows": 1372,
+      "sparse_rows": 0,
+      "attributes": 5,
+      "attribute_types": {
+        "numeric": 4,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 46233,
+      "data_id": "1462",
+      "name": "banknote-authentication",
+      "target": "Class",
+      "task_ids": [
+        10093
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/1462/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 748,
+      "dense_rows": 748,
+      "sparse_rows": 0,
+      "attributes": 5,
+      "attribute_types": {
+        "numeric": 4,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 14143,
+      "data_id": "1464",
+      "name": "blood-transfusion-service-center",
+      "target": "Class",
+      "task_ids": [
+        10101
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/1464/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 1080,
+      "dense_rows": 1080,
+      "sparse_rows": 0,
+      "attributes": 857,
+      "attribute_types": {
+        "numeric": 856,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 1871624,
+      "data_id": "1468",
+      "name": "cnae-9",
+      "target": "Class",
+      "task_ids": [
+        9981
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/1468/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 6118,
+      "dense_rows": 6118,
+      "sparse_rows": 0,
+      "attributes": 52,
+      "attribute_types": {
+        "numeric": 51,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 2685554,
+      "data_id": "1475",
+      "name": "first-order-theorem-proving",
+      "target": "Class",
+      "task_ids": [
+        9985
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/1475/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 10299,
+      "dense_rows": 10299,
+      "sparse_rows": 0,
+      "attributes": 562,
+      "attribute_types": {
+        "numeric": 561,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 55364318,
+      "data_id": "1478",
+      "name": "har",
+      "target": "Class",
+      "task_ids": [
+        14970
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/1478/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 583,
+      "dense_rows": 583,
+      "sparse_rows": 0,
+      "attributes": 11,
+      "attribute_types": {
+        "numeric": 9,
+        "nominal": 2
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 23485,
+      "data_id": "1480",
+      "name": "ilpd",
+      "target": "Class",
+      "task_ids": [
+        9971
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/1480/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 2600,
+      "dense_rows": 2600,
+      "sparse_rows": 0,
+      "attributes": 501,
+      "attribute_types": {
+        "numeric": 500,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 5217140,
+      "data_id": "1485",
+      "name": "madelon",
+      "target": "Class",
+      "task_ids": [
+        9976
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/1485/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 34465,
+      "dense_rows": 34465,
+      "sparse_rows": 0,
+      "attributes": 119,
+      "attribute_types": {
+        "numeric": 89,
+        "nominal": 30
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 20200787,
+      "data_id": "1486",
+      "name": "nomao",
+      "target": "Class",
+      "task_ids": [
+        9977
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/1486/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 2534,
+      "dense_rows": 2534,
+      "sparse_rows": 0,
+      "attributes": 73,
+      "attribute_types": {
+        "numeric": 72,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 901788,
+      "data_id": "1487",
+      "name": "ozone-level-8hr",
+      "target": "Class",
+      "task_ids": [
+        9978
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/1487/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 5404,
+      "dense_rows": 5404,
+      "sparse_rows": 0,
+      "attributes": 6,
+      "attribute_types": {
+        "numeric": 5,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 267467,
+      "data_id": "1489",
+      "name": "phoneme",
+      "target": "Class",
+      "task_ids": [
+        9952
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/1489/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 1055,
+      "dense_rows": 1055,
+      "sparse_rows": 0,
+      "attributes": 42,
+      "attribute_types": {
+        "numeric": 41,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 154166,
+      "data_id": "1494",
+      "name": "qsar-biodeg",
+      "target": "Class",
+      "task_ids": [
+        9957
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/1494/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 5456,
+      "dense_rows": 5456,
+      "sparse_rows": 0,
+      "attributes": 25,
+      "attribute_types": {
+        "numeric": 24,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 712551,
+      "data_id": "1497",
+      "name": "wall-robot-navigation",
+      "target": "Class",
+      "task_ids": [
+        9960
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/1497/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 1593,
+      "dense_rows": 1593,
+      "sparse_rows": 0,
+      "attributes": 257,
+      "attribute_types": {
+        "numeric": 256,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 825064,
+      "data_id": "1501",
+      "name": "semeion",
+      "target": "Class",
+      "task_ids": [
+        9964
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/1501/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 569,
+      "dense_rows": 569,
+      "sparse_rows": 0,
+      "attributes": 31,
+      "attribute_types": {
+        "numeric": 30,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 120617,
+      "data_id": "1510",
+      "name": "wdbc",
+      "target": "Class",
+      "task_ids": [
+        9946
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/1510/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 48842,
+      "dense_rows": 48842,
+      "sparse_rows": 0,
+      "attributes": 15,
+      "attribute_types": {
+        "numeric": 6,
+        "nominal": 9
+      },
+      "rows_with_possible_missing": 3620,
+      "header_valid": true,
+      "bytes": 5962724,
+      "data_id": "1590",
+      "name": "adult",
+      "target": "class",
+      "task_ids": [
+        7592
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/1590/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 3751,
+      "dense_rows": 3751,
+      "sparse_rows": 0,
+      "attributes": 1777,
+      "attribute_types": {
+        "numeric": 1776,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 30223214,
+      "data_id": "4134",
+      "name": "Bioresponse",
+      "target": "target",
+      "task_ids": [
+        9910
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/4134/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 11055,
+      "dense_rows": 11055,
+      "sparse_rows": 0,
+      "attributes": 31,
+      "attribute_types": {
+        "nominal": 31
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 800920,
+      "data_id": "4534",
+      "name": "PhishingWebsites",
+      "target": "Result",
+      "task_ids": [
+        14952
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/4534/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 9873,
+      "dense_rows": 9873,
+      "sparse_rows": 0,
+      "attributes": 33,
+      "attribute_types": {
+        "numeric": 32,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 3506053,
+      "data_id": "4538",
+      "name": "GesturePhaseSegmentationProcessed",
+      "target": "Phase",
+      "task_ids": [
+        14969
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/4538/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 540,
+      "dense_rows": 540,
+      "sparse_rows": 0,
+      "attributes": 40,
+      "attribute_types": {
+        "nominal": 22,
+        "numeric": 18
+      },
+      "rows_with_possible_missing": 263,
+      "header_valid": true,
+      "bytes": 113973,
+      "data_id": "6332",
+      "name": "cylinder-bands",
+      "target": "band_type",
+      "task_ids": [
+        14954
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/6332/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 500,
+      "dense_rows": 500,
+      "sparse_rows": 0,
+      "attributes": 13,
+      "attribute_types": {
+        "nominal": 12,
+        "numeric": 1
+      },
+      "rows_with_possible_missing": 401,
+      "header_valid": true,
+      "bytes": 37842,
+      "data_id": "23381",
+      "name": "dresses-sales",
+      "target": "Class",
+      "task_ids": [
+        125920
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/23381/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 96320,
+      "dense_rows": 96320,
+      "sparse_rows": 0,
+      "attributes": 22,
+      "attribute_types": {
+        "numeric": 21,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 36585642,
+      "data_id": "23517",
+      "name": "numerai28.6",
+      "target": "attribute_21",
+      "task_ids": [
+        167120
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/23517/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 5500,
+      "dense_rows": 5500,
+      "sparse_rows": 0,
+      "attributes": 41,
+      "attribute_types": {
+        "numeric": 40,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 1524277,
+      "data_id": "40499",
+      "name": "texture",
+      "target": "Class",
+      "task_ids": [
+        125922
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/40499/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 67557,
+      "dense_rows": 67557,
+      "sparse_rows": 0,
+      "attributes": 43,
+      "attribute_types": {
+        "nominal": 43
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 5811167,
+      "data_id": "40668",
+      "name": "connect-4",
+      "target": "class",
+      "task_ids": [
+        146195
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/40668/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 3186,
+      "dense_rows": 3186,
+      "sparse_rows": 0,
+      "attributes": 181,
+      "attribute_types": {
+        "nominal": 181
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 1157517,
+      "data_id": "40670",
+      "name": "dna",
+      "target": "class",
+      "task_ids": [
+        167140
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/40670/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 5000,
+      "dense_rows": 5000,
+      "sparse_rows": 0,
+      "attributes": 21,
+      "attribute_types": {
+        "numeric": 16,
+        "nominal": 5
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 412293,
+      "data_id": "40701",
+      "name": "churn",
+      "target": "class",
+      "task_ids": [
+        167141
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/40701/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 92000,
+      "dense_rows": 92000,
+      "sparse_rows": 0,
+      "attributes": 1025,
+      "attribute_types": {
+        "numeric": 1024,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 246543075,
+      "data_id": "40923",
+      "name": "Devnagari-Script",
+      "target": "character",
+      "task_ids": [
+        167121
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/40923/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 60000,
+      "dense_rows": 60000,
+      "sparse_rows": 0,
+      "attributes": 3073,
+      "attribute_types": {
+        "numeric": 3072,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 659335052,
+      "data_id": "40927",
+      "name": "CIFAR_10",
+      "target": "class",
+      "task_ids": [
+        167124
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/40927/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 1080,
+      "dense_rows": 1080,
+      "sparse_rows": 0,
+      "attributes": 82,
+      "attribute_types": {
+        "nominal": 5,
+        "numeric": 77
+      },
+      "rows_with_possible_missing": 528,
+      "header_valid": true,
+      "bytes": 1034699,
+      "data_id": "40966",
+      "name": "MiceProtein",
+      "target": "class",
+      "task_ids": [
+        146800
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/40966/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 1728,
+      "dense_rows": 1728,
+      "sparse_rows": 0,
+      "attributes": 7,
+      "attribute_types": {
+        "nominal": 7
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 76395,
+      "data_id": "40975",
+      "name": "car",
+      "target": "class",
+      "task_ids": [
+        146821
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/40975/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 3279,
+      "dense_rows": 3279,
+      "sparse_rows": 0,
+      "attributes": 1559,
+      "attribute_types": {
+        "numeric": 3,
+        "nominal": 1556
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 20513635,
+      "data_id": "40978",
+      "name": "Internet-Advertisements",
+      "target": "class",
+      "task_ids": [
+        167125
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/40978/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 2000,
+      "dense_rows": 2000,
+      "sparse_rows": 0,
+      "attributes": 241,
+      "attribute_types": {
+        "nominal": 1,
+        "numeric": 240
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 974896,
+      "data_id": "40979",
+      "name": "mfeat-pixel",
+      "target": "class",
+      "task_ids": [
+        146824
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/40979/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 1941,
+      "dense_rows": 1941,
+      "sparse_rows": 0,
+      "attributes": 28,
+      "attribute_types": {
+        "numeric": 27,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 294160,
+      "data_id": "40982",
+      "name": "steel-plates-fault",
+      "target": "target",
+      "task_ids": [
+        146817
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/40982/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 4839,
+      "dense_rows": 4839,
+      "sparse_rows": 0,
+      "attributes": 6,
+      "attribute_types": {
+        "numeric": 5,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 256523,
+      "data_id": "40983",
+      "name": "wilt",
+      "target": "class",
+      "task_ids": [
+        146820
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/40983/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 2310,
+      "dense_rows": 2310,
+      "sparse_rows": 0,
+      "attributes": 20,
+      "attribute_types": {
+        "numeric": 19,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 307693,
+      "data_id": "40984",
+      "name": "segment",
+      "target": "class",
+      "task_ids": [
+        146822
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/40984/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 540,
+      "dense_rows": 540,
+      "sparse_rows": 0,
+      "attributes": 21,
+      "attribute_types": {
+        "numeric": 20,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 180762,
+      "data_id": "40994",
+      "name": "climate-model-simulation-crashes",
+      "target": "outcome",
+      "task_ids": [
+        146819
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/40994/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 70000,
+      "dense_rows": 70000,
+      "sparse_rows": 0,
+      "attributes": 785,
+      "attribute_types": {
+        "numeric": 784,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 155225241,
+      "data_id": "40996",
+      "name": "Fashion-MNIST",
+      "target": "class",
+      "task_ids": [
+        146825
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/40996/data.arff",
+      "source": "openml"
+    },
+    {
+      "rows": 44819,
+      "dense_rows": 44819,
+      "sparse_rows": 0,
+      "attributes": 7,
+      "attribute_types": {
+        "numeric": 6,
+        "nominal": 1
+      },
+      "rows_with_possible_missing": 0,
+      "header_valid": true,
+      "bytes": 627769,
+      "data_id": "41027",
+      "name": "jungle_chess_2pcs_raw_endgame_complete",
+      "target": "class",
+      "task_ids": [
+        167119
+      ],
+      "path": "/home/tahiti/CLFS_Revision/datasets/openml/41027/data.arff",
+      "source": "openml"
+    },
+    {
+      "name": "covertype",
+      "source": "large",
+      "rows": 581012,
+      "features": 54,
+      "dtype": "float64",
+      "class_counts": {
+        "1": 211840,
+        "2": 283301,
+        "3": 35754,
+        "4": 2747,
+        "5": 9493,
+        "6": 17367,
+        "7": 20510
+      },
+      "finite": true,
+      "path": "/home/tahiti/CLFS_Revision/datasets/large/covertype/data.npz"
+    },
+    {
+      "name": "rcv1",
+      "source": "large",
+      "rows": 804414,
+      "features": 47236,
+      "labels": 103,
+      "multilabel": true,
+      "nnz": 60915113,
+      "density": 0.0016031432095051593,
+      "csr_bytes": 734199016,
+      "dense_float32_gib": 141.55097195506096,
+      "finite": true,
+      "path": "/home/tahiti/CLFS_Revision/datasets/large/rcv1"
+    }
+  ],
+  "errors": [],
+  "cuda": {
+    "available": true,
+    "devices": [
+      {
+        "index": 0,
+        "name": "NVIDIA A100-PCIE-40GB",
+        "total_gib": 39.3812255859375,
+        "free_gib": 38.9549560546875
+      }
+    ]
+  },
+  "disk": {
+    "total_gib": 11086.20643234253,
+    "free_gib": 5220.28950881958
+  },
+  "ram": {
+    "total_gib": 62.78839111328125,
+    "available_gib": 59.80059814453125
+  }
+}

@@ -1,0 +1,2 @@
+dataset,n_actual,device,method,runtime_method,stored_graph_MiB,peak_rss_MiB,peak_vram_MiB,candidate_buffer_MiB,peak_rss_increment_bytes,runs
+synthetic,96,cuda,v4_score,0.019694581860676408,0.005496978759765625,919.28125,8.1708984375,0.00439453125,4096.0,1

@@ -1,0 +1,10 @@
+method,x,nominal,mean,lo,hi,datasets,matched_runs,metric,method_name
+nystrom,0.0,0.0,0.0,0.0,0.0,6,18,cert_top_0.2,Nyström
+nystrom,1.9999387760044558,0.02,0.0,0.0,0.0,6,18,cert_top_0.2,Nyström
+nystrom,19.99992727190638,0.2,0.0,0.0,0.0,6,18,cert_top_0.2,Nyström
+v3_adaptive,0.0,0.0,0.0,0.0,0.0,6,18,cert_top_0.2,CLFS-Probe
+v3_adaptive,1.9999387760044558,0.02,0.0,0.0,0.0,6,18,cert_top_0.2,CLFS-Probe
+v3_adaptive,19.99992727190638,0.2,0.0,0.0,0.0,6,18,cert_top_0.2,CLFS-Probe
+v3_nmf,0.0,0.0,0.0,0.0,0.0,6,18,cert_top_0.2,CLFS-Positive
+v3_nmf,1.9999387760044558,0.02,0.0,0.0,0.0,6,18,cert_top_0.2,CLFS-Positive
+v3_nmf,19.99992727190638,0.2,0.0,0.0,0.0,6,18,cert_top_0.2,CLFS-Positive

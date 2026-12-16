@@ -1,0 +1,13 @@
+x,method,mean,lo,hi,datasets,matched_runs,metric,band,method_name
+0.0,exact_block,1.0,1.0,1.0,1,5,jaccard_frac_0.2,seed range,Exact LS
+0.0,anchor,0.18819145049324076,0.0434782608695652,0.4117647058823529,1,5,jaccard_frac_0.2,seed range,Anchor
+0.0,clfs,1.0,1.0,1.0,1,5,jaccard_frac_0.2,seed range,CLFS-Sens
+0.25,exact_block,1.0,1.0,1.0,1,5,jaccard_frac_0.2,seed range,Exact LS
+0.25,anchor,0.11677613004844123,0.0434782608695652,0.2631578947368421,1,5,jaccard_frac_0.2,seed range,Anchor
+0.25,clfs,0.9692307692307691,0.8461538461538461,1.0,1,5,jaccard_frac_0.2,seed range,CLFS-Sens
+0.5,exact_block,1.0,1.0,1.0,1,5,jaccard_frac_0.2,seed range,Exact LS
+0.5,anchor,0.1861757159697663,0.0434782608695652,0.3333333333333333,1,5,jaccard_frac_0.2,seed range,Anchor
+0.5,clfs,0.9692307692307693,0.8461538461538461,1.0,1,5,jaccard_frac_0.2,seed range,CLFS-Sens
+1.0,exact_block,1.0,1.0,1.0,1,5,jaccard_frac_0.2,seed range,Exact LS
+1.0,anchor,0.33192982456140346,0.2,0.6,1,5,jaccard_frac_0.2,seed range,Anchor
+1.0,clfs,0.9076923076923077,0.8461538461538461,1.0,1,5,jaccard_frac_0.2,seed range,CLFS-Sens

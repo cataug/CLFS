@@ -1,0 +1,19 @@
+{
+  "m": 512,
+  "q": 128,
+  "k0": 8,
+  "kmax": 20,
+  "temp": 0.15,
+  "nmf_steps": 50,
+  "steps": 4,
+  "probes": 12000,
+  "gate": 1e-05,
+  "se_multiplier": 1.0,
+  "target_bandwidth": 1.0,
+  "strategy": "minibatch",
+  "assignment": "kernel_nnls",
+  "tune_config": 20,
+  "validation_runs": 36,
+  "validation_successes": 36,
+  "validation_selection": "mean Jaccard with missing/failed runs assigned zero; tie: penalized Spearman then storage; >=80% finite coverage"
+}

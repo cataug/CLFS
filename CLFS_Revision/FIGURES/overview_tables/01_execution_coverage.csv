@@ -1,0 +1,10 @@
+theme,done,failed,skipped,pending,running
+Equal storage budgets,756,44,0,0,0
+Representative selection,840,0,0,0,0
+Certification & verification,1085,7,0,0,0
+Components & refinement,1400,0,0,0,0
+Sample-size scaling,1755,48,754,0,0
+Parameter selection,2937,9,0,0,0
+Robustness & dimension,3063,77,20,0,0
+Downstream learning,4066,17,0,0,0
+Ranking & score fidelity,15135,33,0,0,0

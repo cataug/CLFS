@@ -1,0 +1,64 @@
+[17:53:29] RUN jobs=49 workers=2 device=cpu
+[17:53:31] 1/49 17ce6017858a8edf1f8ca3ca | E01 | 31 | clfs_global | done
+[17:53:31] 2/49 1fbe9481ac34c77271fbbac4 | E01 | 31 | anchor | done
+[17:53:31] 3/49 328ad46bb523b86dfa3d9ad3 | E01 | 31 | clfs | done
+[17:53:31] 4/49 429478145a3f9a4d55f57cff | E01 | 31 | clfs_fixed | done
+[17:53:31] 5/49 734150670e88f596367ee818 | E01 | 31 | exact | done
+[17:53:31] 6/49 73dd0f270c97a2ba0e7cea8f | E01 | 31 | knn | done
+[17:53:32] 7/49 90a6d94faea3a9b6f7a27866 | E01 | 31 | clfs_random | done
+[17:53:32] 8/49 bbf669a1697588a06ec30c2d | E01 | 31 | nystrom | done
+[17:53:32] 9/49 45acb9383b1448fca945e74b | E02 | 31 | clfs | done
+[17:53:32] 10/49 005643b7182d2a6b8a49ac1b | E03 | 31 | clfs_fixed | done
+[17:53:32] 11/49 1f2557fb7fa5690c11c56ba2 | E03 | 31 | anchor | done
+[17:53:32] 12/49 36d1469d3ef4fcf747623507 | E03 | 31 | clfs_global | done
+[17:53:33] 13/49 497cd6fb3487aefd9e7d385f | E03 | 31 | anchor_adaptive | done
+[17:53:33] 14/49 70a075ba25c2613b43d62a72 | E03 | 31 | clfs_random | done
+[17:53:33] 15/49 7c8189317e9b8fe8f5ed0726 | E03 | 31 | clfs | done
+[17:53:33] 16/49 0efd5d9f02067b88d52763e1 | E04 | 44 | clfs_fixed | done
+[17:53:33] 17/49 2808adea090eb5f38886a037 | E04 | 44 | clfs | done
+[17:53:34] 18/49 c75d716e6b94d51d565ad4c1 | E04 | 44 | anchor | done
+[17:53:34] 19/49 6a1192505563faf2d6e96a2a | E04 | 44 | nystrom | done
+[17:53:35] 20/49 0e38799a67aa5986c5048670 | E05 | 31 | variance | done
+[17:53:35] 21/49 1b332c392ab59412d4cb6cfc | E05 | 31 | all | done
+[17:53:35] 22/49 1b2b910fad9052d086c51bfa | E05 | 31 | anchor | done
+[17:53:36] 23/49 499a3375512ebaf53944c328 | E05 | 31 | clfs | done
+[17:53:36] 24/49 50f2862b9dd481a396382a32 | E05 | 31 | nystrom | done
+[17:53:37] 25/49 6a19492f55b8615d3a522b30 | E05 | 31 | random | done
+[17:53:37] 26/49 85ed4128e0ab3b10281b7407 | E05 | 31 | fisher | done
+[17:53:38] 27/49 9262a910eb8df9efd56e2ba0 | E05 | 31 | exact | done
+[17:53:59] 28/49 6650c6423d6e155e6f4700e3 | E06 | 554 | exact | done
+[17:54:01] 29/49 72f3b9052aff909fde7b5533 | E06 | 554 | anchor | done
+[17:54:23] 30/49 99ef1fbe7629997859819291 | E06 | 554 | clfs | done
+[17:54:23] 31/49 ad8528faa598775ec1dc2a8a | E06 | 554 | nystrom | done
+[17:54:24] 32/49 32712dfeb6a256199487ccd6 | E07 | synthetic | clfs | done
+[17:54:24] 33/49 32c3a91c76388814bf069613 | E07 | synthetic | nystrom | done
+[17:54:24] 34/49 b7be4a305ad00ca4e0994f5c | E07 | synthetic | exact | done
+[17:54:24] 35/49 0e15eaa81f51e5040503f99f | E08 | 31 | exact | done
+[17:54:24] 36/49 900d6b0cce6470df7fbe63f0 | E07 | synthetic | anchor | done
+[17:54:24] 37/49 746404dca25e5f3476e3d363 | E08 | 31 | nystrom | done
+[17:54:25] 38/49 ad71408756f0fde3b21fd9ff | E08 | 31 | anchor | done
+[17:54:25] 39/49 d84d0a8c05700433dc3cfc3f | E08 | 31 | clfs | done
+[17:54:28] 40/49 281ebe94c852eb01038648b3 | E09 | synthetic | exact | done
+[17:54:29] 41/49 30cc9ea3eea5db2d0637ac2a | E09 | synthetic | nystrom | done
+[17:54:32] 42/49 f8838d8979653639e78770d3 | E09 | synthetic | clfs | done
+[17:54:32] 43/49 fc8aa710ba1609881f89fe8d | E09 | synthetic | anchor | done
+[17:54:33] 44/49 120d028f8fabd3a722bc1f8a | E10 | synthetic | nystrom | done
+[17:54:33] 45/49 1ee2f18e2ca74ce793fc2715 | E10 | synthetic | anchor | done
+[17:54:33] 46/49 6665c3868a5e50dea0728928 | E10 | synthetic | exact | done
+[17:54:34] 47/49 c889b3aaebe679c5128ad1a7 | E11 | 31 | clfs | done
+[17:54:34] 48/49 264b5359129f84466900e410 | E10 | synthetic | clfs | done
+[17:54:34] 49/49 4ed29fd12d5554b446c2807c | E12 | 31 | clfs | done
+[17:54:34] ======================================================================
+[17:54:34] E01: 8/8 done | {'done': 8}
+[17:54:34] E02: 1/1 done | {'done': 1}
+[17:54:34] E03: 6/6 done | {'done': 6}
+[17:54:34] E04: 4/4 done | {'done': 4}
+[17:54:34] E05: 8/8 done | {'done': 8}
+[17:54:34] E06: 4/4 done | {'done': 4}
+[17:54:34] E07: 4/4 done | {'done': 4}
+[17:54:34] E08: 4/4 done | {'done': 4}
+[17:54:34] E09: 4/4 done | {'done': 4}
+[17:54:34] E10: 4/4 done | {'done': 4}
+[17:54:34] E11: 1/1 done | {'done': 1}
+[17:54:34] E12: 1/1 done | {'done': 1}
+[17:54:34] ======================================================================

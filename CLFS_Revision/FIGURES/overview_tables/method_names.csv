@@ -1,0 +1,73 @@
+method_id,method_name
+nystrom,Nyström
+nys_diag,Nyström-Diag
+nys_cone,Nyström-Cone
+exact,Exact LS
+exact_block,Exact LS
+exact_dense,Exact dense
+legacy_exact_dense,Dense LS (legacy)
+legacy_exact_block,Blocked LS (legacy)
+anchor,Anchor
+v2_anchor,Anchor
+anchor_adaptive,Anchor-Adaptive
+knn,kNN graph
+self_tuned_knn,Self-tuned kNN
+clfs,CLFS-Sens
+v2_clfs,CLFS-Sens
+clfs_fixed,CLFS-Fixed
+v2_fixed,CLFS-Fixed
+clfs_uniform,CLFS-Uniform
+clfs_random,CLFS-Random
+clfs_global,CLFS-Global
+v2_global,CLFS-Global
+clfs_nonnegative,CLFS-Clip
+v2_nonnegative,CLFS-Clip
+bipartite_adapt,Bipartite graph
+rep_knn_adapt,Rep-kNN
+structural_adapt,Structural graph
+gravity_adapt,Gravity graph
+dispersion_adapt,Dispersion graph
+v3_full,CLFS-Full
+v3_clipped,CLFS-SpectralClip
+v3_rbf_factor,CLFS-RBF
+v3_nmf,CLFS-Positive
+v3_adaptive,CLFS-Probe
+v4_score,CLFS-Score
+v4_ungated,CLFS-ScoreFree
+v5_rank,CLFS-Rank
+v5_hybrid,CLFS-Cone
+v5_adaptive,CLFS-Allocate
+all,All features
+random,Random
+variance,Variance
+fisher,Fisher
+lloyd_random,Lloyd (random)
+lloyd_plus,Lloyd (+ +)
+kmeans++,k-means++
+farthest,Farthest-first
+probcover_adapt,ProbCover-style
+fermat_cover_adapt,Fermat-style
+minibatch,Mini-batch k-means
+random_strategy,Random
+distance,Distance
+residual,Residual
+sensitivity,Sensitivity
+probe_sensitivity,Sensitivity + gate
+probe_distance,Distance + gate
+probe_random,Random + gate
+probe_ungated,"Sensitivity, no gate"
+probe_fixed,Fixed positive
+hierarchical_boundary,Boundary hierarchy
+hierarchical_geometric,Geometric hierarchy
+legacy_v3,Static intervals
+probabilistic,Uniform sampling
+probabilistic_cv,Residual CV
+individual_rank,Rank: individual
+gap_rank,Rank: gap-aware
+individual_hybrid,Cone: individual
+gap_hybrid,Cone: gap-aware
+logistic,LR
+random_forest,RF
+knn5,5-NN
+kmeans,k-means
+ovr_logistic,OvR logistic

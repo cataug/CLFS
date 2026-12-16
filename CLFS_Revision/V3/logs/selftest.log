@@ -1,0 +1,4 @@
+PASS cpu: exact/dense/sparse, explicit quadratic forms, NMF, NNLS, interval containment and adaptive gate
+/home/tahiti/CLFS_Revision/scripts/clfs_v3_release_7b08a8fcb0b7883e/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+PASS cuda: exact/dense/sparse, explicit quadratic forms, NMF, NNLS, interval containment and adaptive gate

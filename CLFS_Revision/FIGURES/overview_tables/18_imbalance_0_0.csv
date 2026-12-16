@@ -1,0 +1,17 @@
+x,method,mean,lo,hi,datasets,matched_runs,metric,band,method_name
+1.0,exact_block,0.8479478021978022,0.753300251831502,0.942887248168498,7,31,minority_recall,dataset bootstrap 95%,Exact LS
+1.0,nystrom,0.8432756410256411,0.7416153846153846,0.9439467719780219,7,31,minority_recall,dataset bootstrap 95%,Nyström
+1.0,anchor,0.8579358974358975,0.7448021978021978,0.9615934065934066,7,31,minority_recall,dataset bootstrap 95%,Anchor
+1.0,clfs,0.839992673992674,0.7309450549450548,0.9455528388278387,7,31,minority_recall,dataset bootstrap 95%,CLFS-Sens
+5.0,exact_block,0.49718560886800856,0.22960592921135084,0.7907509157509158,7,31,minority_recall,dataset bootstrap 95%,Exact LS
+5.0,nystrom,0.48512178023134955,0.22684155775377804,0.7663514568071762,7,31,minority_recall,dataset bootstrap 95%,Nyström
+5.0,anchor,0.5361623259127563,0.23328131836608598,0.8361904761904763,7,31,minority_recall,dataset bootstrap 95%,Anchor
+5.0,clfs,0.4809846897015305,0.22186539407236477,0.7585258433270216,7,31,minority_recall,dataset bootstrap 95%,CLFS-Sens
+10.0,exact_block,0.3632523148148148,0.1074074074074074,0.6211935763888883,6,29,minority_recall,dataset bootstrap 95%,Exact LS
+10.0,nystrom,0.366889880952381,0.11807043650793653,0.618812624007936,6,29,minority_recall,dataset bootstrap 95%,Nyström
+10.0,anchor,0.39903273809523804,0.10605158730158727,0.6920138888888889,6,29,minority_recall,dataset bootstrap 95%,Anchor
+10.0,clfs,0.35793650793650783,0.10793650793650793,0.6079365079365079,6,29,minority_recall,dataset bootstrap 95%,CLFS-Sens
+50.0,exact_block,0.205,0.0,0.605,5,24,minority_recall,dataset bootstrap 95%,Exact LS
+50.0,nystrom,0.21000000000000002,0.005,0.61,5,24,minority_recall,dataset bootstrap 95%,Nyström
+50.0,anchor,0.195,0.005,0.55,5,24,minority_recall,dataset bootstrap 95%,Anchor
+50.0,clfs,0.195,0.0,0.5549999999999999,5,24,minority_recall,dataset bootstrap 95%,CLFS-Sens

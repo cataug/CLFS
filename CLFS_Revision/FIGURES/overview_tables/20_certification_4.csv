@@ -1,0 +1,13 @@
+method,x,nominal,mean,lo,hi,datasets,matched_runs,metric,method_name
+gap_hybrid,0.9999499670542262,0.01,0.0,0.0,0.0,8,16,value,Cone: gap-aware
+gap_hybrid,4.999956999160911,0.05,0.0,0.0,0.0,8,16,value,Cone: gap-aware
+gap_hybrid,10.433817803376776,0.2,0.0,0.0,0.0,8,16,value,Cone: gap-aware
+gap_rank,0.9999499670542262,0.01,0.0,0.0,0.0,8,16,value,Rank: gap-aware
+gap_rank,4.999956999160911,0.05,0.0,0.0,0.0,8,16,value,Rank: gap-aware
+gap_rank,10.433817803376776,0.2,0.125,0.0,0.375,8,16,value,Rank: gap-aware
+independent_hybrid,0.9999499670542262,0.01,0.0,0.0,0.0,8,16,value,independent hybrid
+independent_hybrid,4.999956999160911,0.05,0.0,0.0,0.0,8,16,value,independent hybrid
+independent_hybrid,10.433817803376776,0.2,0.0,0.0,0.0,8,16,value,independent hybrid
+independent_rank,0.9999499670542262,0.01,0.0,0.0,0.0,8,16,value,independent rank
+independent_rank,4.999956999160911,0.05,0.0,0.0,0.0,8,16,value,independent rank
+independent_rank,10.433817803376776,0.2,0.0,0.0,0.0,8,16,value,independent rank

@@ -1,0 +1,40 @@
+{
+  "version": "CLFS-V2.0.0",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "platform": "Linux-6.8.0-110-generic-x86_64-with-glibc2.39",
+  "numpy": "1.26.4",
+  "scipy": "1.14.1",
+  "sklearn": "1.5.2",
+  "hashes": {
+    "clfs_v2_core.py": "c019c3e2855083807c7d43abfba3b96582003d2561418809bffd2165ec0a519a",
+    "clfs_v2_selftest.py": "d844afde302ae0214c595d85c958583df015c1f342a6e569ac1e3fe3743a152f",
+    "clfs_v2.py": "a261bc53061303f9070bdcf345ef5c90fb8b260f7f2b895809400f45347adf06"
+  },
+  "manifest_sha256": "4707a24ad10980491d2ac36b1796090c228e67fe5aedf1658e07dc75c14d82df",
+  "settings": {
+    "exact_reference": "dense RBF including self-loops",
+    "preprocessing": "training-only median imputation/one-hot/standardize; sparse numeric missing set to zero; variance before scaling",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "landmarks": 256,
+    "large_minibatch_fit_pool_cap": 50000,
+    "rank": 64,
+    "initial_k": 8,
+    "max_k": 20,
+    "coverage": "label-free adaptations of radius coverage and Fermat p=2 path distance",
+    "named_external_methods": "adapted graph families only, not verified paper reproductions",
+    "certificate": "analytic anchor radius sufficient bound and reference-assisted numerical subspace verification",
+    "timing": "method runtime cached separately; sampled peak process RSS for fresh results",
+    "sparse_backend": "CPU CSR, no complete densification"
+  }
+}

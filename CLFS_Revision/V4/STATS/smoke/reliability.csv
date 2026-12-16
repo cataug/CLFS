@@ -1,0 +1,11 @@
+method,done,All
+all,1,1
+exact_block,1,1
+nystrom,2,2
+random,1,1
+v3_full,1,1
+v3_nmf,2,2
+v4_score,10,10
+v4_ungated,1,1
+variance,1,1
+All,20,20

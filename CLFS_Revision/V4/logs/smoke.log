@@ -1,0 +1,34 @@
+[17:44:35] all: 20 pending jobs; workers=2; requested_device=auto
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+/home/tahiti/CLFS_Revision/scripts/clfs_v4_release_1a3d87cb7b7c13e1/core_v3.py:62: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  zt=Z.T.tocsr(); T=torch.sparse_csr_tensor(torch.as_tensor(zt.indptr.astype(np.int64),device='cuda'),torch.as_tensor(zt.indices.astype(np.int64),device='cuda'),torch.as_tensor(zt.data,dtype=torch.float64,device='cuda'),size=zt.shape)
+[17:44:38] 1/20 | V41 | synthetic | v4_score | done | 
+[17:44:38] 2/20 | V41 | synthetic | v3_nmf | done | 
+[17:44:38] 3/20 | V41 | synthetic | nystrom | done | 
+[17:44:38] 4/20 | V41 | synthetic | v4_ungated | done | 
+[17:44:38] 5/20 | V41 | synthetic | exact_block | done | 
+[17:44:38] 6/20 | V41 | synthetic | v3_full | done | 
+[17:44:38] 7/20 | V42 | synthetic | v4_score | done | 
+[17:44:38] 8/20 | V42 | synthetic | v4_score | done | 
+[17:44:38] 9/20 | V42 | synthetic | v4_score | done | 
+[17:44:38] 10/20 | V42 | synthetic | v4_score | done | 
+[17:44:39] 11/20 | V43 | synthetic | v3_nmf | done | 
+[17:44:39] 12/20 | V43 | synthetic | v4_score | done | 
+[17:44:39] 13/20 | V43 | synthetic | nystrom | done | 
+[17:44:39] 14/20 | V44 | synthetic | all | done | 
+[17:44:40] 15/20 | V44 | synthetic | v4_score | done | 
+[17:44:40] 16/20 | V42 | synthetic | v4_score | done | 
+[17:44:40] 17/20 | V44 | synthetic | variance | done | 
+[17:44:40] 18/20 | V45 | synthetic | v4_score | done | 
+[17:44:40] 19/20 | V46 | synthetic | v4_score | done | 
+[17:44:40] 20/20 | V44 | synthetic | random | done | 
+
+=== V4 STATUS smoke ===
+V41      done           6
+V42      done           5
+V43      done           3
+V44      done           4
+V45      done           1
+V46      done           1
+FAILURE / SKIP SUMMARY

@@ -1,0 +1,17 @@
+x,method,mean,lo,hi,datasets,matched_runs,metric,band,method_name
+0.0,exact_block,1.0,1.0,1.0,8,35,spearman,dataset bootstrap 95%,Exact LS
+0.0,nystrom,0.7517739235819381,0.47465699595931565,0.969351220026982,8,35,spearman,dataset bootstrap 95%,Nyström
+0.0,anchor,0.5960970829621242,0.30556575955901666,0.8303030893214215,8,35,spearman,dataset bootstrap 95%,Anchor
+0.0,clfs,0.6314001497432409,0.3327243981411569,0.88552227350063,8,35,spearman,dataset bootstrap 95%,CLFS-Sens
+0.1,exact_block,1.0,1.0,1.0,7,35,spearman,dataset bootstrap 95%,Exact LS
+0.1,nystrom,0.6940044323310789,0.31885650323994563,0.977227135599365,7,35,spearman,dataset bootstrap 95%,Nyström
+0.1,anchor,0.6307200523302778,0.30122832404567085,0.8863312772888383,7,35,spearman,dataset bootstrap 95%,Anchor
+0.1,clfs,0.6432265374109976,0.30177731870932994,0.9036649229116195,7,35,spearman,dataset bootstrap 95%,CLFS-Sens
+0.3,exact_block,1.0,1.0,1.0,8,38,spearman,dataset bootstrap 95%,Exact LS
+0.3,nystrom,0.7020185308165825,0.35889564367520227,0.9565645599387219,8,38,spearman,dataset bootstrap 95%,Nyström
+0.3,anchor,0.6647447866966103,0.3946143317135028,0.8813154950724001,8,38,spearman,dataset bootstrap 95%,Anchor
+0.3,clfs,0.6434735864619142,0.3565479419591887,0.87919032552888,8,38,spearman,dataset bootstrap 95%,CLFS-Sens
+0.5,exact_block,1.0,1.0,1.0,8,40,spearman,dataset bootstrap 95%,Exact LS
+0.5,nystrom,0.7032308363216886,0.3671286169131129,0.9546754854077171,8,40,spearman,dataset bootstrap 95%,Nyström
+0.5,anchor,0.6565621116972387,0.3832917874815587,0.8782854457769633,8,40,spearman,dataset bootstrap 95%,Anchor
+0.5,clfs,0.6341630571955377,0.343917653830434,0.8739733814014617,8,40,spearman,dataset bootstrap 95%,CLFS-Sens

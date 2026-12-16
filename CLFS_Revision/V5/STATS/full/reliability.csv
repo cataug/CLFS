@@ -1,0 +1,14 @@
+method,done,failed,All
+all,12,0,12
+exact_block,12,0,12
+nys_cone,70,0,70
+nys_diag,64,0,64
+nystrom,68,14,82
+random,12,0,12
+v3_nmf,24,0,24
+v4_score,82,0,82
+v5_adaptive,32,0,32
+v5_hybrid,102,0,102
+v5_rank,90,0,90
+variance,12,0,12
+All,580,14,594
